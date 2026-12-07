@@ -1,0 +1,45 @@
+name: Build radar.json
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "weeks/**"
+      - "tools/**"
+      - ".github/workflows/build.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-radar
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Importar las semanas ya publicadas en la web (solo si weeks/ está vacío)
+        run: |
+          if ! ls weeks/*.json >/dev/null 2>&1; then
+            curl -fsSL -A "dintea-radar-import" https://dinteaconsulting.com/assets/radar.json -o /tmp/site.json
+            python3 tools/import_site.py /tmp/site.json
+          fi
+
+      - name: Validar y generar radar.json
+        run: python3 tools/build.py
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "dintea-radar-bot"
+          git config user.email "dintea-radar-bot@users.noreply.github.com"
+          git add weeks radar.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Build radar.json"
+            git push
+          fi
