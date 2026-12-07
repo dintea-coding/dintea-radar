@@ -1,0 +1,131 @@
+{
+ "w": "44 · 2026",
+ "d_en": "1 November 2026",
+ "d_es": "1 de noviembre de 2026",
+ "en": [
+  {
+   "id": "w44-uk-einvoicing-roadmap",
+   "cat": "reg",
+   "t": "UK publishes its roadmap for mandatory VAT e-invoicing from 1 April 2029",
+   "what": "On 28 October 2026, alongside the Budget, HMRC and the Department for Business and Trade published the roadmap for e-invoicing implementation. From 1 April 2029 VAT-registered businesses and public bodies must be able to issue and receive VAT invoices as e-invoices for taxable supplies between VAT-registered entities, with Peppol as the core interoperability framework; sales to consumers and non-VAT-registered buyers are out of scope, and overseas businesses registered for UK VAT follow the same rules. Technical consultations on UK standards and Access Point certification are planned for spring 2027, key requirements (scope, exemptions, standards, business identifiers, service providers) will be published between October 2027 and April 2028, primary legislation is expected in Finance Bill 2026, and HMRC opened a separate, exploratory consultation on e-invoice digital reporting.",
+   "who": "Spanish and EU retail, fashion and beauty groups with a UK subsidiary or UK VAT registration that invoice UK business customers or buy from UK suppliers, and their ERP and e-invoicing providers.",
+   "chg": "The UK joins Spain, France, Germany and Belgium in moving B2B invoicing to structured e-invoices, so the UK entity needs a place in the group e-invoicing design. The model is Peppol exchange through certified Access Points, with possible future reporting to HMRC still open. Retail sales to consumers stay outside the mandate and cross-border invoices need not be e-invoices, but domestic UK invoices to VAT-registered customers (wholesale, franchise or between UK group entities) are in scope.",
+   "act": [
+    "Map UK invoice flows in and out (wholesale, franchise, suppliers, intercompany) and their volumes",
+    "Ask your ERP and e-invoicing providers about their Peppol Access Point plans for the UK",
+    "Diary the spring 2027 technical consultations and the April 2028 publication of requirements"
+   ],
+   "s": [
+    "GOV.UK (HMRC and DBT) · Roadmap for e-invoicing implementation",
+    "https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation"
+   ]
+  },
+  {
+   "id": "w44-netsuite-suiteworld",
+   "cat": "tech",
+   "t": "NetSuite launches 45+ AI skills and an Autonomous Close workspace at SuiteWorld",
+   "what": "On 26 October 2026, at SuiteWorld in Las Vegas, Oracle NetSuite presented its vision of an 'Autonomous Suite' and released more than 45 SuiteSkills, prebuilt skills that can be used through Ask Oracle or, via the NetSuite AI Connector Service, with the customer's preferred large language model. Examples include resolving issues that delay the financial close, finding potential revenue leakage and handling inventory and fulfilment exceptions, and a new Autonomous Close workspace aims at a 'zero-day close' by detecting and fixing accounting issues continuously. Access and actions follow NetSuite roles and permissions; SuiteSkills, AI Portlets, AI Workspaces and some industry SuiteAgents are available now where NetSuite Next is available, while other Autonomous Suite capabilities are planned for a future release.",
+   "who": "Retail, fashion and beauty groups running NetSuite, especially controllers and accounting teams responsible for month-end close, reconciliations and billing.",
+   "chg": "AI moves from a separate assistant to skills that work inside the ERP's permissions, which makes it easier to pilot on close tasks while limiting new access risks. Close blockers and revenue-leakage checks are exactly where finance teams spend time, so a measurable pilot is realistic. 'Zero-day close' remains a direction, and part of the suite is announced for future releases, so plans should be based on what is available today.",
+   "act": [
+    "Pick two close tasks (for example flux analysis and bank reconciliation differences) for a SuiteSkills pilot",
+    "Review NetSuite roles and permissions before enabling AI skills or connecting an external model",
+    "Measure close days and manual hours before and after the pilot"
+   ],
+   "s": [
+    "Oracle NetSuite (via PR Newswire / Webull) · NetSuite Advances Vision for an Autonomous Suite",
+    "https://www.webull.com/news/15814430728966144"
+   ]
+  },
+  {
+   "id": "w44-puig-vision-2032",
+   "cat": "retail",
+   "t": "Puig targets over €8bn in sales and an EBITDA margin above 22.5% by 2032",
+   "what": "On 28 October 2026, at its first Capital Markets Day as a listed company, Puig presented its Vision 2032 plan: net sales above €8 billion in 2032, almost 59% more than the €5.04 billion of 2025, and an adjusted EBITDA margin above 22.5% (20.7% in 2025), equivalent to more than €1.8 billion of adjusted EBITDA. The group targets free cash flow conversion above 50% of EBITDA (more than €900 million) and a dividend payout of 40% of net profit, with margin gains from operating leverage in SG&A, operational efficiency and portfolio synergies, while advertising and promotion stays within its historical range. Puig will complete the acquisition of Isdin, aims to double Uriage by 2032 and to take dermo-cosmetics, with Apivita, above €1 billion of pro forma sales.",
+   "who": "Spanish and European beauty and fashion groups, their finance and strategy teams, and suppliers and distributors of the Puig portfolio.",
+   "chg": "Puig commits publicly to cash conversion and SG&A leverage, not only to sales growth, which is the kind of target finance teams must be able to track monthly. Integrating Isdin and growing dermo-cosmetics means more consolidation, purchase price allocation and synergy tracking work. For peers, the plan is a benchmark for how a Spanish listed beauty group frames margin and cash targets.",
+   "act": [
+    "Benchmark your EBITDA margin and cash conversion against Puig's 2025 base and 2032 targets",
+    "Build SG&A-to-sales and cash conversion KPIs into the monthly management pack",
+    "Prepare a synergy-tracking template for acquisitions that separates one-off costs from run-rate savings"
+   ],
+   "s": [
+    "FashionUnited · Puig unveils Vision 2032 strategy targeting 8 billion euros in net sales",
+    "https://fashionunited.com/news/business/puig-unveils-vision-2032-strategy-targeting-8-billion-euros-in-net-sales/2026102875435"
+   ]
+  }
+ ],
+ "es": [
+  {
+   "id": "w44-uk-einvoicing-roadmap",
+   "cat": "reg",
+   "t": "Reino Unido fija su hoja de ruta para la factura electrónica obligatoria en abril de 2029",
+   "what": "El 28 de octubre de 2026, junto con los Presupuestos, HMRC y el Departamento de Empresa y Comercio publicaron la hoja de ruta para implantar la factura electrónica. Desde el 1 de abril de 2029, los empresarios registrados a efectos de IVA y los organismos públicos deberán poder emitir y recibir sus facturas como facturas electrónicas en las operaciones sujetas entre empresas registradas en el IVA, con Peppol como marco central de interoperabilidad; las ventas a consumidores y a compradores no registrados quedan fuera, y las empresas extranjeras registradas en el IVA británico siguen las mismas reglas. Para la primavera de 2027 se prevén consultas técnicas sobre los estándares británicos y la certificación de Access Points; entre octubre de 2027 y abril de 2028 se publicarán los requisitos clave (ámbito, exenciones, estándares, identificadores y proveedores de servicios); la ley principal irá en el Finance Bill 2026, y HMRC ha abierto además una consulta exploratoria sobre el reporte de datos de las facturas electrónicas.",
+   "who": "Grupos españoles y europeos de retail, moda y belleza con filial o registro de IVA en el Reino Unido que facturan a clientes empresariales británicos o compran a proveedores británicos, y sus proveedores de ERP y de factura electrónica.",
+   "chg": "El Reino Unido se suma a España, Francia, Alemania y Bélgica en el paso a la factura electrónica estructurada B2B, así que la filial británica debe entrar en el diseño de facturación electrónica del grupo. El modelo es el intercambio por Peppol a través de Access Points certificados, y queda abierta una posible comunicación futura de datos a HMRC. Las ventas a consumidores quedan fuera y las facturas transfronterizas no tienen por qué ser electrónicas, pero sí entran las facturas nacionales británicas a clientes registrados en el IVA (mayorista, franquicias o entre sociedades británicas del grupo).",
+   "act": [
+    "Mapear los flujos de facturas del Reino Unido, emitidas y recibidas (mayorista, franquicias, proveedores, intragrupo), y sus volúmenes",
+    "Preguntar al proveedor de ERP y de factura electrónica por sus planes de Access Point Peppol para el Reino Unido",
+    "Anotar en el calendario las consultas técnicas de la primavera de 2027 y la publicación de requisitos de abril de 2028"
+   ],
+   "s": [
+    "GOV.UK (HMRC y DBT) · Roadmap for e-invoicing implementation",
+    "https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation"
+   ]
+  },
+  {
+   "id": "w44-netsuite-suiteworld",
+   "cat": "tech",
+   "t": "NetSuite lanza más de 45 habilidades de IA y un espacio de cierre autónomo en SuiteWorld",
+   "what": "El 26 de octubre de 2026, en SuiteWorld (Las Vegas), Oracle NetSuite presentó su visión de una 'Autonomous Suite' y lanzó más de 45 SuiteSkills, habilidades preconfiguradas que pueden utilizarse desde Ask Oracle o, mediante el NetSuite AI Connector Service, con el modelo de lenguaje que prefiera el cliente. Entre los ejemplos figuran resolver las incidencias que retrasan el cierre contable, detectar posibles fugas de ingresos y gestionar excepciones de inventario y de preparación de pedidos; además, un nuevo espacio de trabajo Autonomous Close persigue un 'cierre en día cero' detectando y corrigiendo incidencias contables de forma continua. El acceso y las acciones respetan los roles y permisos de NetSuite; SuiteSkills, AI Portlets, AI Workspaces y algunos SuiteAgents sectoriales ya están disponibles donde lo está NetSuite Next, mientras que otras funcionalidades llegarán en versiones futuras.",
+   "who": "Grupos de retail, moda y belleza que trabajan con NetSuite, en especial los equipos de control y contabilidad responsables del cierre mensual, las conciliaciones y la facturación.",
+   "chg": "La IA deja de ser un asistente aparte y pasa a funcionar dentro de los permisos del ERP, lo que facilita probarla en tareas de cierre limitando los nuevos riesgos de acceso. Las incidencias que bloquean el cierre y la detección de fugas de ingresos son justo donde se les va el tiempo a los equipos financieros, así que un piloto medible es realista. El 'cierre en día cero' sigue siendo una dirección y parte de la suite se anuncia para más adelante, por lo que conviene planificar con lo que ya está disponible.",
+   "act": [
+    "Elegir dos tareas del cierre (por ejemplo, análisis de variaciones y diferencias de conciliación bancaria) para un piloto de SuiteSkills",
+    "Revisar los roles y permisos de NetSuite antes de activar habilidades de IA o conectar un modelo externo",
+    "Medir los días de cierre y las horas manuales antes y después del piloto"
+   ],
+   "s": [
+    "Oracle NetSuite (vía PR Newswire / Webull) · NetSuite Advances Vision for an Autonomous Suite",
+    "https://www.webull.com/news/15814430728966144"
+   ]
+  },
+  {
+   "id": "w44-puig-vision-2032",
+   "cat": "retail",
+   "t": "Puig aspira a vender más de 8.000 M€ y a un margen EBITDA superior al 22,5% en 2032",
+   "what": "El 28 de octubre de 2026, en su primer Capital Markets Day como sociedad cotizada, Puig presentó su plan Vision 2032: unas ventas netas superiores a 8.000 millones de euros en 2032, casi un 59% más que los 5.040 millones de 2025, y un margen EBITDA ajustado por encima del 22,5% (20,7% en 2025), lo que supone más de 1.800 millones de EBITDA ajustado. El grupo se fija una conversión de caja libre superior al 50% del EBITDA (más de 900 millones) y un pay-out del 40% del beneficio neto, con mejoras de margen por apalancamiento operativo en gastos generales y de venta, eficiencia operativa y sinergias de cartera, mientras la inversión en publicidad y promoción se mantiene en su rango histórico. Puig completará la compra de Isdin, quiere duplicar Uriage en 2032 y llevar la dermocosmética, junto con Apivita, por encima de 1.000 millones de ventas pro forma.",
+   "who": "Grupos españoles y europeos de belleza y moda, sus equipos de finanzas y estrategia, y los proveedores y distribuidores de las marcas de Puig.",
+   "chg": "Puig se compromete públicamente con la conversión de caja y el apalancamiento de los gastos generales, no solo con el crecimiento de ventas, justo el tipo de objetivo que finanzas debe poder seguir cada mes. La integración de Isdin y el crecimiento en dermocosmética suponen más trabajo de consolidación, asignación del precio de compra y seguimiento de sinergias. Para sus competidores, el plan es una referencia de cómo un grupo cotizado español de belleza formula sus objetivos de margen y caja.",
+   "act": [
+    "Comparar el margen EBITDA y la conversión de caja propios con la base de 2025 y los objetivos de Puig para 2032",
+    "Incorporar al informe mensual de gestión los KPI de gastos generales sobre ventas y de conversión de caja",
+    "Preparar una plantilla de seguimiento de sinergias de adquisiciones que separe los costes no recurrentes de los ahorros recurrentes"
+   ],
+   "s": [
+    "FashionUnited · Puig unveils Vision 2032 strategy targeting 8 billion euros in net sales",
+    "https://fashionunited.com/news/business/puig-unveils-vision-2032-strategy-targeting-8-billion-euros-in-net-sales/2026102875435"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "w44-uk-einvoicing-roadmap",
+   "url": "https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w44-netsuite-suiteworld",
+   "url": "https://www.webull.com/news/15814430728966144",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w44-puig-vision-2032",
+   "url": "https://fashionunited.com/news/business/puig-unveils-vision-2032-strategy-targeting-8-billion-euros-in-net-sales/2026102875435",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  }
+ ]
+}

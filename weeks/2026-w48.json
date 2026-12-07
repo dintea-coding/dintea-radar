@@ -1,0 +1,131 @@
+{
+ "w": "48 · 2026",
+ "d_en": "29 November 2026",
+ "d_es": "29 de noviembre de 2026",
+ "en": [
+  {
+   "id": "w48-ifrs16-pir",
+   "cat": "rep",
+   "t": "IASB closes its IFRS 16 review: the lease standard works, targeted fixes to follow",
+   "what": "On 23 November 2026 the IASB published the Project Summary and Feedback Statement for its Post-implementation Review of IFRS 16 Leases, concluding that the standard is working as intended. A new research project on targeted improvements will look at reducing lessees' costs of applying the lease liability remeasurement and discount rate requirements, and at clarifying how IFRS 16 and IFRS 9 apply to rent concessions where the lessor forgives payments and nothing else in the contract changes. Whether lessees should disclose the components of total lease cash outflows, and where each sits in the cash flow statement, moves to the Statement of Cash Flows and Related Matters project; a broader corporate-wrapper project is left to the next agenda consultation and no action is planned on other matters.",
+   "who": "Store-based retail, fashion and beauty groups reporting under IFRS, whose balance sheets carry large right-of-use assets and lease liabilities.",
+   "chg": "There is no change to IFRS 16 accounting for 2026 year-ends; the existing model stays. What is new is the formal close of the review and the scope of the follow-up research, which targets what retailers find most costly, such as repeated lease liability remeasurements and discount-rate updates. Lease cash-flow disclosure, already under discussion in the cash flow project, remains the item most likely to require new ERP data.",
+   "act": [
+    "List the IFRS 16 remeasurements and discount-rate updates that cost most effort in the 2026 close",
+    "Check that the ERP or lease tool can split lease cash outflows by component and cash-flow line",
+    "Document the accounting policy for forgiven rent payments pending IASB clarification"
+   ],
+   "s": [
+    "IFRS Foundation · Post-implementation Review of IFRS 16 Leases (project page)",
+    "https://www.ifrs.org/content/ifrs/home/projects/work-plan/post-implementation-review-of-ifrs-16-leases.html"
+   ]
+  },
+  {
+   "id": "w48-es-rdl43-sif",
+   "cat": "reg",
+   "t": "Spain: Royal Decree-law 43/2026 pushes the invoicing-software deadline to 6 October 2028",
+   "what": "Royal Decree-law 43/2026 of 24 November, published in the BOE on 25 November 2026, extends the deadline for taxpayers' invoicing software (SIF) to meet the Regulation on invoicing systems (RRSIF, the Veri*factu rules): systems must now be adapted before 6 October 2028. The same decree-law extends the tax on banks' interest and commission margins to 2027, creates an annual VAT return regime for individual entrepreneurs with prior-year turnover up to €85,000, and lowers the IRPF instalment rate for direct-estimation businesses from 20% to 19% where prior-year turnover was below €250,000. The AEAT published a summary of the tax measures on 25 November.",
+   "who": "Every Spanish business that issues invoices or simplified invoices from POS, e-commerce or ERP systems, including store networks of retail, fashion and beauty groups and their software vendors.",
+   "chg": "The previously announced delay is now law, so the RRSIF deadline coincides with the general start of B2B e-invoicing for most businesses on 6 October 2028, while large companies (turnover above €8 million) still start e-invoicing on 6 October 2027. Retail groups can sequence one programme for till systems and invoicing software rather than two rushed projects. The extra time is best used to agree with POS and ERP vendors on certified versions and test plans.",
+   "act": [
+    "Update the e-invoicing and Veri*factu roadmap with the 6 October 2028 SIF deadline",
+    "Ask POS, e-commerce and ERP vendors for their RRSIF certification and release dates",
+    "Keep the 6 October 2027 B2B e-invoicing start as the priority if group turnover exceeds €8 million"
+   ],
+   "s": [
+    "Agencia Tributaria · Medidas tributarias introducidas por el Real Decreto-ley 43/2026",
+    "https://sede.agenciatributaria.gob.es/Sede/eu_es/todas-noticias/2026/noviembre/25/medidas-tributarias-introducidas-real-decreto-432026.html"
+   ]
+  },
+  {
+   "id": "w48-primark-sustainability",
+   "cat": "esg",
+   "t": "Primark report: 81% of clothes use preferred fibres and Scope 3 emissions fall 21%",
+   "what": "On 27 November 2026 FashionUnited reported the findings of Primark's newly published Sustainability and Ethics Progress Report 2025/26: 81% of clothing units sold contained recycled or more sustainably sourced fibres (74% a year earlier), with Cotton made in Africa added to the preferred sources, and 6% of clothing unit sales were circular by design (jersey 21%, denim 15%). Scope 3 emissions, 99% of its footprint, fell 21% year on year and 24% against 2018/19, helped by lower supplier emissions, more primary supplier data and lower order volumes; Scope 1 and 2 (market-based) fell 72% against 2018/19. Primark keeps its 2030 commitments to use only recycled or more sustainably sourced materials and to halve value-chain emissions, and will publish an updated Primark Cares strategy in 2027.",
+   "who": "Fashion retailers and suppliers setting fibre and Scope 3 targets, and finance and sustainability teams preparing ESRS or voluntary sustainability statements.",
+   "chg": "Primark's figures count any garment containing a preferred fibre above a threshold, a reminder to define KPIs precisely before they go into an assured sustainability statement. Part of the Scope 3 fall comes from lower order volumes and better supplier data, so intensity metrics and methodology notes matter. Primark's CEO argues that a long list of commitments is not a strategy, and the updated strategy due in 2027 will focus on three areas, a useful prompt to review which targets still drive decisions.",
+   "act": [
+    "Write precise definitions for fibre and circularity KPIs before they are assured",
+    "Separate volume, data-quality and real reduction effects in the Scope 3 bridge",
+    "Check which sustainability targets are still decision-useful and prune the rest"
+   ],
+   "s": [
+    "FashionUnited · Primark Sustainability Report 2026: 81% of clothes contain recycled or preferred fibres",
+    "https://fashionunited.com/news/business/primark-sustainability-report-2026-81-percent-sustainable-fibres/2026112775983"
+   ]
+  }
+ ],
+ "es": [
+  {
+   "id": "w48-ifrs16-pir",
+   "cat": "rep",
+   "t": "El IASB cierra la revisión de la NIIF 16: la norma funciona y habrá mejoras puntuales",
+   "what": "El 23 de noviembre de 2026 el IASB publicó el resumen del proyecto y el documento de respuesta (Feedback Statement) de la revisión posterior a la implantación de la NIIF 16 Arrendamientos, con la conclusión de que la norma funciona según lo previsto. Un nuevo proyecto de investigación sobre mejoras específicas estudiará cómo reducir el coste para los arrendatarios de aplicar los requisitos de nueva valoración del pasivo por arrendamiento y de tipo de descuento, y aclarará cómo se aplican la NIIF 16 y la NIIF 9 a las rebajas de renta en las que el arrendador condona pagos sin cambiar nada más del contrato. La posible obligación de desglosar los componentes de las salidas de efectivo por arrendamientos, y en qué parte del estado de flujos de efectivo figura cada uno, pasa al proyecto sobre el estado de flujos de efectivo; un proyecto más amplio de 'envoltorio societario' queda para la próxima consulta de agenda y no se actuará sobre el resto de cuestiones.",
+   "who": "Grupos de retail, moda y belleza con red de tiendas que reportan bajo NIIF y tienen en balance importantes activos por derecho de uso y pasivos por arrendamiento.",
+   "chg": "No cambia la contabilidad de la NIIF 16 para el cierre de 2026: el modelo actual se mantiene. La novedad es el cierre formal de la revisión y el alcance del proyecto de investigación posterior, centrado en lo que más esfuerzo cuesta al retail, como las nuevas valoraciones recurrentes del pasivo por arrendamiento y la actualización del tipo de descuento. El desglose de flujos de efectivo por arrendamientos, ya en debate en el proyecto de flujos de efectivo, sigue siendo lo que más probablemente exigirá nuevos datos del ERP.",
+   "act": [
+    "Listar las nuevas valoraciones y cambios de tipo de descuento de la NIIF 16 que más esfuerzo exigieron en el cierre de 2026",
+    "Comprobar que el ERP o la herramienta de arrendamientos separa las salidas de efectivo por componente y partida de flujos",
+    "Documentar la política contable para las condonaciones de renta a la espera de la aclaración del IASB"
+   ],
+   "s": [
+    "IFRS Foundation · Post-implementation Review of IFRS 16 Leases (project page)",
+    "https://www.ifrs.org/content/ifrs/home/projects/work-plan/post-implementation-review-of-ifrs-16-leases.html"
+   ]
+  },
+  {
+   "id": "w48-es-rdl43-sif",
+   "cat": "reg",
+   "t": "El Real Decreto-ley 43/2026 aplaza al 6 de octubre de 2028 la adaptación de Veri*factu",
+   "what": "El Real Decreto-ley 43/2026, de 24 de noviembre, publicado en el BOE el 25 de noviembre de 2026, prorroga el plazo para que los sistemas informáticos de facturación (SIF) de los obligados tributarios se adapten al Reglamento de sistemas informáticos de facturación (RRSIF, conocido como Veri*factu): deberán estar adaptados antes del 6 de octubre de 2028. La misma norma prorroga a 2027 el impuesto sobre el margen de intereses y comisiones de las entidades financieras, crea un régimen especial de declaración anual de IVA para empresarios personas físicas con un volumen de operaciones del año anterior de hasta 85.000 € y rebaja del 20% al 19% el pago fraccionado del IRPF en estimación directa cuando la cifra de negocios del año anterior no supere 250.000 €. La AEAT publicó un resumen de las medidas el 25 de noviembre.",
+   "who": "Todas las empresas españolas que emiten facturas o facturas simplificadas desde TPV, comercio electrónico o ERP, incluidas las redes de tiendas de grupos de retail, moda y belleza, y sus proveedores de software.",
+   "chg": "El aplazamiento anunciado ya tiene rango legal: el plazo del RRSIF coincide con el inicio general de la factura electrónica B2B para la mayoría de empresas el 6 de octubre de 2028, mientras que las grandes (cifra de negocios superior a 8 millones de euros) siguen obligadas desde el 6 de octubre de 2027. Los grupos de retail pueden ordenar un único programa para TPV y software de facturación en lugar de dos proyectos con prisas. El tiempo extra conviene usarlo para cerrar con los proveedores de TPV y ERP las versiones certificadas y los planes de pruebas.",
+   "act": [
+    "Actualizar la hoja de ruta de factura electrónica y Veri*factu con el plazo del 6 de octubre de 2028",
+    "Pedir a los proveedores de TPV, e-commerce y ERP su calendario de versiones adaptadas al RRSIF",
+    "Mantener como prioridad el 6 de octubre de 2027 si la cifra de negocios del grupo supera 8 millones de euros"
+   ],
+   "s": [
+    "Agencia Tributaria · Medidas tributarias introducidas por el Real Decreto-ley 43/2026",
+    "https://sede.agenciatributaria.gob.es/Sede/eu_es/todas-noticias/2026/noviembre/25/medidas-tributarias-introducidas-real-decreto-432026.html"
+   ]
+  },
+  {
+   "id": "w48-primark-sustainability",
+   "cat": "esg",
+   "t": "Primark: el 81% de su ropa usa fibras preferentes y las emisiones de alcance 3 caen un 21%",
+   "what": "El 27 de noviembre de 2026 FashionUnited recogió las conclusiones del informe de progreso en sostenibilidad y ética 2025/26 que acaba de publicar Primark: el 81% de las unidades de ropa vendidas contenía fibras recicladas o de origen más sostenible (74% un año antes), tras añadir Cotton made in Africa a sus fuentes preferentes, y el 6% de las ventas en unidades eran prendas de diseño circular (21% en punto y 15% en denim). Las emisiones de alcance 3, el 99% de su huella, bajaron un 21% interanual y un 24% frente a 2018/19, gracias a menores emisiones de proveedores, más datos primarios y menores volúmenes de pedidos; las de alcance 1 y 2 (según mercado) caen un 72% frente a 2018/19. Primark mantiene sus compromisos para 2030 de usar solo materiales reciclados o más sostenibles y de reducir a la mitad las emisiones de su cadena de valor, y publicará en 2027 su estrategia Primark Cares actualizada.",
+   "who": "Retailers de moda y proveedores que fijan objetivos de fibras y de alcance 3, y equipos de finanzas y sostenibilidad que preparan estados de información sobre sostenibilidad ESRS o voluntarios.",
+   "chg": "Primark computa cualquier prenda que contenga una fibra preferente por encima de un umbral, lo que recuerda la importancia de definir bien los indicadores antes de someterlos a verificación. Parte de la caída del alcance 3 se debe a menores volúmenes y mejores datos de proveedores, así que importan las métricas de intensidad y las notas metodológicas. El consejero delegado de Primark sostiene que una larga lista de compromisos no es una estrategia, y la estrategia actualizada de 2027 se centrará en tres áreas: una buena ocasión para revisar qué objetivos siguen orientando las decisiones.",
+   "act": [
+    "Redactar definiciones precisas de los indicadores de fibras y circularidad antes de su verificación",
+    "Separar en el puente del alcance 3 el efecto volumen, la mejora de datos y la reducción real",
+    "Revisar qué objetivos de sostenibilidad siguen siendo útiles para decidir y eliminar el resto"
+   ],
+   "s": [
+    "FashionUnited · Primark Sustainability Report 2026: 81% of clothes contain recycled or preferred fibres",
+    "https://fashionunited.com/news/business/primark-sustainability-report-2026-81-percent-sustainable-fibres/2026112775983"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "w48-ifrs16-pir",
+   "url": "https://www.ifrs.org/content/ifrs/home/projects/work-plan/post-implementation-review-of-ifrs-16-leases.html",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w48-es-rdl43-sif",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/eu_es/todas-noticias/2026/noviembre/25/medidas-tributarias-introducidas-real-decreto-432026.html",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w48-primark-sustainability",
+   "url": "https://fashionunited.com/news/business/primark-sustainability-report-2026-81-percent-sustainable-fibres/2026112775983",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  }
+ ]
+}

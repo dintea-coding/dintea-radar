@@ -1,0 +1,131 @@
+{
+ "w": "41 · 2026",
+ "d_en": "11 October 2026",
+ "d_es": "11 de octubre de 2026",
+ "en": [
+  {
+   "id": "w41-es-einvoice-dates",
+   "cat": "tech",
+   "t": "Spain B2B e-invoicing: order published, large companies start on 6 October 2027",
+   "what": "Order HAC/1028/2026 of 2 October, which regulates the AEAT's public e-invoicing solution (SPFE), was published in the BOE on Monday 5 October 2026 and entered into force on 6 October. That date starts the clock set by Law 18/2022 and Royal Decree 238/2026. Businesses with turnover above €8 million must issue, send and receive e-invoices and report invoice status and payments from 6 October 2027; all other businesses and professionals follow on 6 October 2028, and individuals and entities under the income attribution regime must report status and payments from 6 October 2029.",
+   "who": "Every company and professional established in Spain that invoices other businesses, starting with businesses whose turnover exceeds €8 million.",
+   "chg": "The start date is no longer open: large retail, fashion and beauty groups now have twelve months to make their ERP issue and receive structured e-invoices and report rejections and payment dates on supplier invoices. Status and payment reporting links accounts payable directly to the tax authority, so payment terms and invoice disputes become visible.",
+   "act": [
+    "Confirm which entities exceed the €8 million threshold and lock 6 October 2027 into the project plan",
+    "Decide whether to use the AEAT public solution or a private platform and check your ERP's UBL (EN 16931) output",
+    "Design how AP will record and report rejections, due dates and actual payment dates"
+   ],
+   "s": [
+    "Agencia Tributaria · Solución Pública de Facturación Electrónica (SPFE)",
+    "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/octubre/7/solucion-publica-facturacion-electronica.html"
+   ]
+  },
+  {
+   "id": "w41-eu-handling-fee",
+   "cat": "reg",
+   "t": "EU €2 handling fee on imported e-commerce parcels: Commission guidance out",
+   "what": "On 7 October 2026 the Commission's DG TAXUD published an updated version (dated 5 October) of its guidance on the temporary €3 customs duty, now covering the new Union handling fee. The fee is €2 per item for goods sold in distance sales of imported goods, whatever the consignment value and whatever the VAT scheme (IOSS or not), and is expected to apply from 1 November 2026, once the delegated act still under scrutiny enters into force. The declarant is the debtor, the fee is not refundable, it is triggered by TARIC code Y126 in the declaration, and it forms part of the VAT taxable amount. Unlike the €3 duty, it has no end date.",
+   "who": "Brands and retailers shipping online orders to EU consumers from warehouses outside the EU, IOSS holders, customs representatives and carriers.",
+   "chg": "Each item sold at distance from outside the EU carries a fixed €2 cost on top of the €3 duty for low-value parcels, and it also applies to parcels above €150. Because the system charges it per declaration line, how orders are declared affects the bill, and the fee must be included in VAT calculations.",
+   "act": [
+    "Add the €2 fee to landed cost and margin models for non-EU fulfilment from 1 November",
+    "Agree with your customs broker or carrier who is the declarant and how the fee is recharged",
+    "Check that checkout prices and IOSS VAT returns include the fee where it is passed to customers"
+   ],
+   "s": [
+    "European Commission · The temporary EUR 3 customs duty and the Union handling fee (guidance)",
+    "https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs%20Guidance%20on%20EUR%203%20customs%20duty.pdf"
+   ]
+  },
+  {
+   "id": "w41-eu-tax-blacklist",
+   "cat": "reg",
+   "t": "EU tax blacklist: Viet Nam and Panama removed, eight jurisdictions remain",
+   "what": "On 9 October 2026 the ECOFIN Council removed Panama and Viet Nam from Annex I of the EU list of non-cooperative jurisdictions for tax purposes. Viet Nam, added in February 2026, and Panama, listed since February 2020, have both been granted new OECD Global Forum reviews and move to Annex II until these are completed; Belize leaves Annex II. The list now contains American Samoa, Anguilla, Guam, Palau, Russia, the Turks and Caicos Islands, the US Virgin Islands and Vanuatu, and the next update is planned for February 2027.",
+   "who": "Groups that source from or have subsidiaries, suppliers or payments in Viet Nam or Panama, and tax teams that track listed jurisdictions for reporting.",
+   "chg": "Viet Nam is a key sourcing country for apparel and footwear, so its removal eases the extra scrutiny linked to Annex I. It stays under watch in Annex II, so it is worth keeping in the tax risk map until the new review is closed.",
+   "act": [
+    "Update the listed-jurisdictions table in your tax and reporting controls with effect from 9 October",
+    "Review contracts, payments and entities in Viet Nam and Panama that were flagged while they were listed",
+    "Diary the February 2027 review and check that Spain's own national list is tracked separately"
+   ],
+   "s": [
+    "Council of the EU · Taxation: Council updates the EU list of non-cooperative jurisdictions for tax purposes",
+    "https://www.consilium.europa.eu/en/press/press-releases/2026/10/09/taxation-council-updates-the-eu-list-of-non-cooperative-jurisdictions-for-tax-purposes/"
+   ]
+  }
+ ],
+ "es": [
+  {
+   "id": "w41-es-einvoice-dates",
+   "cat": "tech",
+   "t": "Factura electrónica B2B en España: publicada la orden; las grandes empresas, el 6/10/2027",
+   "what": "El BOE del lunes 5 de octubre de 2026 publicó la Orden HAC/1028/2026, de 2 de octubre, que regula la Solución Pública de Facturación Electrónica (SPFE) de la AEAT y que entró en vigor el día 6. Con ello empiezan a correr los plazos de la Ley 18/2022 y del Real Decreto 238/2026. Los empresarios y profesionales con un volumen de operaciones superior a 8 millones de euros deberán emitir, remitir y recibir facturas electrónicas e informar del estado y del pago de las facturas desde el 6 de octubre de 2027; el resto, desde el 6 de octubre de 2028, y las personas físicas y entidades en régimen de atribución de rentas deberán informar del estado y pago desde el 6 de octubre de 2029.",
+   "who": "Todas las empresas y profesionales establecidos en España que facturan a otros empresarios, empezando por las empresas con un volumen de operaciones superior a 8 millones de euros.",
+   "chg": "La fecha de inicio ya está fijada: los grandes grupos de retail, moda y belleza disponen de doce meses para que su ERP emita y reciba facturas estructuradas y comunique rechazos y fechas de pago de las facturas de proveedores. La información sobre estado y pago conecta directamente cuentas a pagar con la Administración, por lo que los plazos de pago y las discrepancias quedarán a la vista.",
+   "act": [
+    "Identificar las sociedades que superan el umbral de 8 millones y fijar el 6 de octubre de 2027 en el plan del proyecto",
+    "Decidir entre la solución pública de la AEAT o una plataforma privada y revisar la salida UBL (EN 16931) del ERP",
+    "Diseñar cómo registrará y comunicará cuentas a pagar los rechazos, vencimientos y fechas de pago efectivo"
+   ],
+   "s": [
+    "Agencia Tributaria · Solución Pública de Facturación Electrónica (SPFE)",
+    "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/octubre/7/solucion-publica-facturacion-electronica.html"
+   ]
+  },
+  {
+   "id": "w41-eu-handling-fee",
+   "cat": "reg",
+   "t": "Tasa de gestión de 2 € en envíos de e-commerce importados: guía de la Comisión",
+   "what": "El 7 de octubre de 2026 la DG TAXUD de la Comisión Europea publicó una versión actualizada (fechada el 5 de octubre) de su guía sobre el derecho de aduana temporal de 3 €, que incorpora ya la nueva tasa de gestión de la Unión. La tasa es de 2 € por artículo en las ventas a distancia de bienes importados, con independencia del valor del envío y del régimen de IVA (IOSS o no), y se espera que se aplique desde el 1 de noviembre de 2026, una vez entre en vigor el acto delegado que aún está en fase de examen. El deudor es el declarante, la tasa no es reembolsable, se activa con el código TARIC Y126 en la declaración y forma parte de la base imponible del IVA. A diferencia del derecho de 3 €, no tiene fecha de fin.",
+   "who": "Marcas y retailers que envían pedidos online a consumidores de la UE desde almacenes fuera de la UE, titulares de IOSS, representantes aduaneros y transportistas.",
+   "chg": "Cada artículo vendido a distancia desde fuera de la UE soporta un coste fijo de 2 € además del derecho de 3 € de los envíos de bajo valor, y también se aplica a los envíos de más de 150 €. Como el sistema la calcula por línea de declaración, la forma de declarar los pedidos influye en el importe, y la tasa debe incluirse en el cálculo del IVA.",
+   "act": [
+    "Incorporar la tasa de 2 € al coste en destino y al margen de los envíos desde fuera de la UE a partir del 1 de noviembre",
+    "Acordar con el agente de aduanas o el transportista quién actúa como declarante y cómo se repercute la tasa",
+    "Comprobar que el precio en el checkout y las declaraciones de IVA del IOSS incluyen la tasa cuando se repercuta al cliente"
+   ],
+   "s": [
+    "Comisión Europea · The temporary EUR 3 customs duty and the Union handling fee (guía)",
+    "https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs%20Guidance%20on%20EUR%203%20customs%20duty.pdf"
+   ]
+  },
+  {
+   "id": "w41-eu-tax-blacklist",
+   "cat": "reg",
+   "t": "Lista negra fiscal de la UE: salen Vietnam y Panamá; quedan ocho jurisdicciones",
+   "what": "El 9 de octubre de 2026 el Consejo ECOFIN excluyó a Panamá y a Vietnam del anexo I de la lista de la UE de países y territorios no cooperadores a efectos fiscales. Vietnam, incluido en febrero de 2026, y Panamá, en la lista desde febrero de 2020, han obtenido una nueva revisión del Foro Global de la OCDE y pasan al anexo II hasta que concluya; Belice sale del anexo II. La lista queda formada por Samoa Americana, Anguila, Guam, Palaos, Rusia, Islas Turcas y Caicos, Islas Vírgenes de los Estados Unidos y Vanuatu, y la próxima revisión está prevista para febrero de 2027.",
+   "who": "Grupos con aprovisionamiento, filiales, proveedores o pagos en Vietnam o Panamá, y equipos fiscales que controlan las jurisdicciones de la lista a efectos de reporting.",
+   "chg": "Vietnam es un país clave de aprovisionamiento de textil y calzado, por lo que su salida reduce el escrutinio adicional ligado al anexo I. Sigue vigilado en el anexo II, así que conviene mantenerlo en el mapa de riesgos fiscales hasta que se cierre la nueva revisión.",
+   "act": [
+    "Actualizar la tabla de jurisdicciones listadas en los controles fiscales y de reporting con efectos 9 de octubre",
+    "Revisar contratos, pagos y sociedades en Vietnam y Panamá que se marcaron mientras estaban en la lista",
+    "Agendar la revisión de febrero de 2027 y verificar que la lista nacional española se sigue por separado"
+   ],
+   "s": [
+    "Consejo de la UE · Taxation: Council updates the EU list of non-cooperative jurisdictions for tax purposes",
+    "https://www.consilium.europa.eu/en/press/press-releases/2026/10/09/taxation-council-updates-the-eu-list-of-non-cooperative-jurisdictions-for-tax-purposes/"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "w41-es-einvoice-dates",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/octubre/7/solucion-publica-facturacion-electronica.html",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w41-eu-handling-fee",
+   "url": "https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs%20Guidance%20on%20EUR%203%20customs%20duty.pdf",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w41-eu-tax-blacklist",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/10/09/taxation-council-updates-the-eu-list-of-non-cooperative-jurisdictions-for-tax-purposes/",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "w": "46 · 2026",
+ "d_en": "15 November 2026",
+ "d_es": "15 de noviembre de 2026",
+ "en": [
+  {
+   "id": "w46-eu-vat-ecommerce",
+   "cat": "reg",
+   "t": "EU Council backs scrapping the €150 IOSS limit for e-commerce VAT from July 2028",
+   "what": "On 9 November 2026 the EU Council approved further measures to simplify VAT collection on e-commerce sales into the EU. The €150 threshold would be removed both for the deemed supplier rule for platforms and for the import one-stop shop (IOSS), and the definition of distance sales would be extended to supplies from designated customs warehouses in the EU, fully aligning the VAT rules with the recent customs reform. The intended start date is 1 July 2028, subject to the new customs data system being operational; the European Parliament will be consulted before the Council formally adopts the rules.",
+   "who": "Brands and retailers selling online to EU consumers from stock outside the EU or in EU customs warehouses, marketplaces and their IOSS intermediaries.",
+   "chg": "Higher-value imported orders, such as premium fashion or beauty sets above €150, could also be declared through IOSS instead of import VAT at the border. For goods sold through marketplaces, the deemed supplier rule would apply whatever the order value, making the platform liable for the VAT, which changes invoicing, pricing and reconciliation flows. The new treatment of sales from customs warehouses may change where and how VAT is due on goods held in bond.",
+   "act": [
+    "Map online flows by consignment value, origin warehouse and sales channel (own site vs. marketplace)",
+    "Ask your IOSS intermediary and platforms how they plan for the July 2028 change",
+    "Add the July 2028 milestone to the ERP and tax-engine roadmap alongside the customs reform"
+   ],
+   "s": [
+    "KPMG · EU Council approves further VAT simplification rules for online sales",
+    "https://kpmg.com/us/en/taxnewsflash/news/2026/11/eu-council-vat-simplification-online-sales.html"
+   ]
+  },
+  {
+   "id": "w46-burberry-h1",
+   "cat": "retail",
+   "t": "Burberry back in profit: H1 revenue up 6% and adjusted margin at 5.7%",
+   "what": "On 12 November 2026 Burberry reported results for the 26 weeks to 26 September 2026: revenue of £1.10 billion, up 6% at reported and constant exchange rates, and comparable retail sales up 4% (Americas +12%, Greater China +7%, Asia Pacific +3%, EMEIA -2%). Operating profit was £54 million against a loss of £18 million a year earlier, adjusted operating profit £62 million and the adjusted operating margin 5.7%, up 390 basis points at CER; gross margin rose 40 basis points to 68.3%. For the full year Burberry guides to broadly stable retail space, wholesale revenue growth of 10–12% at CER, about £100 million of annualised cost savings and capex of about £100 million.",
+   "who": "Luxury and premium fashion groups, their wholesale partners and finance teams benchmarking margin recovery plans.",
+   "chg": "The turnaround rests on better full-price sales, a one-off supply chain rebate, cost savings and wholesale and online growth rather than new space, a useful reference for budgets built on productivity. The weak EMEIA figure, against a strong Americas, shows how regional mix can move consolidated margin. The gap between reported and adjusted profit is a reminder to reconcile alternative performance measures carefully, especially ahead of IFRS 18.",
+   "act": [
+    "Benchmark your gross and operating margin bridge against Burberry's H1 drivers",
+    "Split comparable sales and margin by region in the next forecast to show mix effects",
+    "Reconcile every adjusted profit measure to IFRS profit in the 2026 accounts"
+   ],
+   "s": [
+    "FashionUnited · Burberry returns to profitability as first-half revenue rises by 6 percent",
+    "https://fashionunited.com/news/business/burberry-returns-to-profitability-as-first-half-revenue-rises-by-6-percent/2026111275702"
+   ]
+  },
+  {
+   "id": "w46-eci-h1",
+   "cat": "retail",
+   "t": "El Corte Inglés: H1 net profit up 11.5% with fashion and beauty at €2.78bn",
+   "what": "On 12 November 2026 El Corte Inglés reported its first half (1 March to 31 August 2026): revenue of €8.4 billion, up 2.3%, EBITDA of €562 million, up 4.2%, and net profit of €249 million, up 11.5% (recurring net profit €210 million, up 9.1%). Fashion and beauty sales reached €2.78 billion, up 4%, and retail grew 3.3% like-for-like. Net financial debt stayed at €1.62 billion, 1.3 times EBITDA, and investment totalled €294 million in commercial, logistics and technology transformation.",
+   "who": "Spanish fashion and beauty brands that sell through El Corte Inglés (concessions and wholesale), and retail finance teams benchmarking leverage and capex.",
+   "chg": "Growth in fashion and beauty at the main Spanish department store is a positive sign for concession and wholesale volumes in the second half. Stable leverage at 1.3 times EBITDA while investing heavily in technology and logistics sets a reference for Spanish retail balance sheets. Brands with concession agreements should check how sales data and settlement terms flow into their close.",
+   "act": [
+    "Review concession and wholesale sales with El Corte Inglés against budget for the second half",
+    "Check receivables, settlement timing and rebates in the year-end close",
+    "Compare your net debt/EBITDA and capex ratio with this H1 benchmark"
+   ],
+   "s": [
+    "FashionUnited · El Corte Inglés reports 8.4 billion euros in revenue and an 11.5 percent profit increase in first half",
+    "https://fashionunited.com/news/business/el-corte-ingles-reports-8-4-billion-euros-in-revenue-and-an-11-5-percent-profit-increase-in-first-half/2026111275719"
+   ]
+  }
+ ],
+ "es": [
+  {
+   "id": "w46-eu-vat-ecommerce",
+   "cat": "reg",
+   "t": "El Consejo de la UE respalda suprimir el umbral de 150 € del IOSS desde julio de 2028",
+   "what": "El 9 de noviembre de 2026 el Consejo de la UE aprobó nuevas medidas para simplificar la recaudación del IVA en las ventas de comercio electrónico a la UE. Se suprimiría el umbral de 150 € tanto en la regla del proveedor presunto para plataformas como en la ventanilla única de importación (IOSS), y la definición de ventas a distancia se ampliaría a las entregas desde determinados depósitos aduaneros situados en la UE, alineando por completo el IVA con la reciente reforma aduanera. La fecha prevista de aplicación es el 1 de julio de 2028, condicionada a que el nuevo sistema de datos aduaneros esté operativo; antes de la adopción formal por el Consejo se consultará al Parlamento Europeo.",
+   "who": "Marcas y retailers que venden online a consumidores de la UE desde stock situado fuera de la UE o en depósitos aduaneros de la UE, marketplaces y sus intermediarios IOSS.",
+   "chg": "Los pedidos importados de mayor valor, como moda premium o sets de belleza de más de 150 €, podrían declararse también por el IOSS en lugar de liquidar el IVA a la importación en frontera. En las ventas a través de marketplaces, la regla del proveedor presunto se aplicaría sea cual sea el valor del pedido y la plataforma pasaría a ser la responsable del IVA, lo que cambia la facturación, los precios y las conciliaciones. El nuevo tratamiento de las ventas desde depósito aduanero puede alterar dónde y cómo se devenga el IVA de la mercancía en régimen suspensivo.",
+   "act": [
+    "Mapear los flujos online por valor del envío, almacén de origen y canal (web propia o marketplace)",
+    "Preguntar al intermediario IOSS y a las plataformas cómo preparan el cambio de julio de 2028",
+    "Incluir el hito de julio de 2028 en la hoja de ruta del ERP y del motor fiscal junto con la reforma aduanera"
+   ],
+   "s": [
+    "KPMG · EU Council approves further VAT simplification rules for online sales",
+    "https://kpmg.com/us/en/taxnewsflash/news/2026/11/eu-council-vat-simplification-online-sales.html"
+   ]
+  },
+  {
+   "id": "w46-burberry-h1",
+   "cat": "retail",
+   "t": "Burberry vuelve a beneficios: ventas del semestre +6% y margen ajustado del 5,7%",
+   "what": "El 12 de noviembre de 2026 Burberry presentó sus resultados de las 26 semanas cerradas el 26 de septiembre de 2026: ingresos de 1.100 millones de libras, un 6% más a tipo de cambio corriente y constante, y ventas comparables en tienda +4% (América +12%, Gran China +7%, Asia-Pacífico +3%, EMEIA -2%). El resultado de explotación fue de 54 millones de libras frente a unas pérdidas de 18 millones un año antes; el resultado de explotación ajustado alcanzó 62 millones y el margen ajustado el 5,7%, 390 puntos básicos más a tipo constante, con un margen bruto del 68,3% (+40 puntos básicos). Para el ejercicio completo prevé una superficie comercial estable, un crecimiento de la venta mayorista del 10–12% a tipo constante, unos ahorros anualizados de unos 100 millones de libras y una inversión (capex) de unos 100 millones.",
+   "who": "Grupos de moda de lujo y premium, sus socios mayoristas y los equipos financieros que comparan planes de recuperación de márgenes.",
+   "chg": "La mejora se apoya en más venta a precio completo, un rappel puntual de la cadena de suministro, ahorros de costes y el crecimiento del canal mayorista y online, no en nuevas aperturas: una buena referencia para presupuestos basados en productividad. El retroceso en EMEIA frente a la fortaleza de América muestra cuánto puede mover el mix geográfico el margen consolidado. La diferencia entre resultado reportado y ajustado recuerda la importancia de conciliar bien las medidas alternativas de rendimiento, más aún ante la NIIF 18.",
+   "act": [
+    "Comparar el puente de margen bruto y operativo propio con los motores del semestre de Burberry",
+    "Desglosar ventas comparables y margen por región en el próximo forecast para mostrar el efecto mix",
+    "Conciliar cada medida de resultado ajustado con el resultado NIIF en las cuentas de 2026"
+   ],
+   "s": [
+    "FashionUnited · Burberry returns to profitability as first-half revenue rises by 6 percent",
+    "https://fashionunited.com/news/business/burberry-returns-to-profitability-as-first-half-revenue-rises-by-6-percent/2026111275702"
+   ]
+  },
+  {
+   "id": "w46-eci-h1",
+   "cat": "retail",
+   "t": "El Corte Inglés gana un 11,5% más en el semestre; moda y belleza suman 2.780 millones",
+   "what": "El 12 de noviembre de 2026 El Corte Inglés presentó su primer semestre (1 de marzo a 31 de agosto de 2026): ingresos de 8.400 millones de euros (+2,3%), EBITDA de 562 millones (+4,2%) y beneficio neto de 249 millones (+11,5%), con un beneficio neto recurrente de 210 millones (+9,1%). Moda y belleza facturaron 2.780 millones (+4%) y el negocio de retail creció un 3,3% en términos comparables. La deuda financiera neta se mantuvo en 1.620 millones, 1,3 veces el EBITDA, y la inversión alcanzó 294 millones en la transformación comercial, logística y tecnológica.",
+   "who": "Marcas españolas de moda y belleza que venden en El Corte Inglés (concesiones y venta mayorista) y equipos financieros de retail que comparan apalancamiento e inversión.",
+   "chg": "El crecimiento de moda y belleza en el principal gran almacén español es una buena señal para los volúmenes de concesiones y mayorista en el segundo semestre. Mantener el apalancamiento en 1,3 veces el EBITDA mientras se invierte con fuerza en tecnología y logística es una referencia para los balances del retail español. Las marcas con contratos de concesión deberían revisar cómo llegan los datos de venta y las liquidaciones a su cierre contable.",
+   "act": [
+    "Revisar frente a presupuesto las ventas en concesión y mayorista con El Corte Inglés para el segundo semestre",
+    "Comprobar saldos de clientes, plazos de liquidación y rappels en el cierre del ejercicio",
+    "Comparar la ratio deuda neta/EBITDA y el nivel de inversión propios con esta referencia"
+   ],
+   "s": [
+    "FashionUnited · El Corte Inglés reports 8.4 billion euros in revenue and an 11.5 percent profit increase in first half",
+    "https://fashionunited.com/news/business/el-corte-ingles-reports-8-4-billion-euros-in-revenue-and-an-11-5-percent-profit-increase-in-first-half/2026111275719"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "w46-eu-vat-ecommerce",
+   "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/11/eu-council-vat-simplification-online-sales.html",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w46-burberry-h1",
+   "url": "https://fashionunited.com/news/business/burberry-returns-to-profitability-as-first-half-revenue-rises-by-6-percent/2026111275702",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w46-eci-h1",
+   "url": "https://fashionunited.com/news/business/el-corte-ingles-reports-8-4-billion-euros-in-revenue-and-an-11-5-percent-profit-increase-in-first-half/2026111275719",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "w": "40 · 2026",
+ "d_en": "4 October 2026",
+ "d_es": "4 de octubre de 2026",
+ "en": [
+  {
+   "id": "w40-nike",
+   "cat": "retail",
+   "t": "Nike: sales down 4% in Q1, margin up on logistics, $2.5bn savings plan",
+   "what": "On 1 October 2026 Nike reported results for the quarter to 31 August 2026: revenue of $11.2 billion, down 4% reported and 5% currency-neutral, with declines mainly in Greater China and EMEA. Nike Direct fell 8% to $4.1 billion while wholesale was broadly stable at $6.8 billion (down 1%). Gross margin rose 60 basis points to 42.8%, mainly thanks to lower warehousing and logistics costs, and inventories fell 3% to $7.8 billion. The company expects revenue to fall by high single digits in fiscal 2027 and targets about $2.5 billion of cumulative savings through fiscal 2031 under its \"Pace\" programme, which includes supply chain modernisation and a realignment to three geographies.",
+   "who": "Sports and fashion retailers that buy Nike at wholesale, brands that benchmark their margins and cost plans against the sector leader, and finance teams planning 2027 budgets.",
+   "chg": "The quarter shows that margin can improve even while sales fall when logistics and overhead costs come down: Nike cut operating overhead by 6% while raising marketing spend. For wholesale partners, a stable wholesale channel and a weaker direct channel point to continued reliance on retailers, but with a supplier that expects lower full-year revenue and is restructuring.",
+   "act": [
+    "Review your 2027 purchase budget and open-to-buy for Nike against the brand's lower revenue outlook",
+    "Benchmark your warehousing and logistics cost per unit, the driver of Nike's margin gain",
+    "Check inventory ageing and markdown provisions on sportswear categories before the year-end close"
+   ],
+   "s": [
+    "Nike, Inc. · NIKE, Inc. Reports Fiscal 2027 First Quarter Results",
+    "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-first-quarter-results"
+   ]
+  },
+  {
+   "id": "w40-fr-ereporting",
+   "cat": "reg",
+   "t": "France publishes official guidance on e-reporting of B2C, cross-border and payment data",
+   "what": "On 30 September 2026 the French tax administration published its BOFiP commentary on the obligation to transmit transaction and payment data (e-reporting). Transaction reporting mainly covers sales to consumers and certain international transactions, both for French and some non-established taxable persons, with consumer sales sent as daily totals rather than invoice by invoice. Businesses under the normal monthly VAT regime report three times a month (days 1–10, 11–20 and 21 to month-end), while others report monthly or every two months. The obligation applies since 1 September 2026 to large and mid-sized companies and VAT groups, and from 1 September 2027 to SMEs and micro-enterprises.",
+   "who": "Retail, fashion and beauty groups with French entities or a French VAT number that sell to consumers in shops or online, or carry out cross-border sales.",
+   "chg": "The rules that went live in September now have official guidance, which fixes how store and e-commerce takings are grouped and how often they are sent. Payment reporting applies where VAT is due on receipt, mainly services and advance payments: for e-invoices the supplier updates the invoice status to \"Encaissée\" through its accredited platform, and other payment data is sent as structured XML.",
+   "act": [
+    "Check that the daily B2C totals sent from POS and webshop match the French VAT return",
+    "Confirm the transmission calendar (three times a month, monthly or bimonthly) with your French accredited platform",
+    "Identify services and advance payments where VAT is due on receipt and agree how their collection will be reported"
+   ],
+   "s": [
+    "VATCalc · France new VAT e-reporting guidance following September 2026 launch",
+    "https://www.vatcalc.com/france/france-new-vat-e-reporting-guidance-following-september-2026-launch/"
+   ]
+  },
+  {
+   "id": "w40-digital-euro",
+   "cat": "tech",
+   "t": "Digital euro: ECB calls on merchants to test receipts and conditional payments",
+   "what": "On 28 September 2026 the ECB opened a call for expressions of interest in a new wave of its digital euro innovation platform. Merchants, payment service providers, fintechs and others can join an experimentation track from January to June 2027, working on integrated electronic receipts, payments with several payers or payees, and conditional payments, or an exploration track on topics such as AI agents and micropayments, with workshops in Frankfurt in the first half of 2027. Applications are due by 17:00 CET on 9 November 2026, and joint applications, for example a merchant with its payment provider, are encouraged.",
+   "who": "Retailers with large card and online payment volumes, their payment providers, and finance and treasury teams that manage payment costs and reconciliation.",
+   "chg": "The ECB is asking merchants to help shape how receipts, refunds and automated payments could work with a digital euro, which affects checkout, reconciliation and payment fees. The ECB notes that a final decision to issue the digital euro will only come after the EU legislation is adopted, so this is a chance to learn early rather than a compliance deadline.",
+   "act": [
+    "Decide by early November whether to apply, alone or together with your acquirer or payment provider",
+    "Pick use cases with a finance benefit, such as electronic receipts linked to the payment or automated refunds",
+    "Involve treasury and the accounts receivable team so reconciliation needs are part of the test"
+   ],
+   "s": [
+    "European Central Bank · Call for expressions of interest in a new wave of digital euro innovation platform activities",
+    "https://ecb.europa.eu/press/intro/news/html/ecb.mipnews260928.en.html"
+   ]
+  }
+ ],
+ "es": [
+  {
+   "id": "w40-nike",
+   "cat": "retail",
+   "t": "Nike: ventas −4% en el primer trimestre, más margen por logística y ahorros de 2.500 M$",
+   "what": "El 1 de octubre de 2026 Nike publicó sus resultados del trimestre cerrado el 31 de agosto de 2026: ingresos de 11.200 millones de dólares, un 4% menos en términos reportados y un 5% menos a tipo de cambio constante, con caídas concentradas sobre todo en la Gran China y EMEA. El canal directo (Nike Direct) bajó un 8%, hasta 4.100 millones, mientras que el mayorista se mantuvo prácticamente estable en 6.800 millones (−1%). El margen bruto mejoró 60 puntos básicos, hasta el 42,8%, principalmente por menores costes de almacenaje y logística, y las existencias se redujeron un 3%, hasta 7.800 millones. La compañía prevé una caída de ingresos de un dígito alto en el ejercicio 2027 y aspira a unos ahorros acumulados de cerca de 2.500 millones de dólares hasta el ejercicio 2031 con su programa \"Pace\", que incluye la modernización de la cadena de suministro y una reorganización en tres áreas geográficas.",
+   "who": "Retailers de deporte y moda que compran Nike en el canal mayorista, marcas que comparan sus márgenes y planes de costes con el líder del sector y equipos financieros que preparan el presupuesto de 2027.",
+   "chg": "El trimestre demuestra que el margen puede mejorar aunque caigan las ventas si se reducen los costes logísticos y de estructura: Nike recortó un 6% sus gastos generales mientras aumentaba la inversión en marketing. Para los distribuidores, un canal mayorista estable frente a un canal directo más débil apunta a que la marca seguirá apoyándose en el retail, aunque con un proveedor que prevé menos ingresos en el año y está en plena reestructuración.",
+   "act": [
+    "Revisar el presupuesto de compras y el open-to-buy de Nike para 2027 a la vista de la previsión de menores ingresos de la marca",
+    "Comparar el coste de almacenaje y logística por unidad, la palanca de la mejora de margen de Nike",
+    "Revisar la antigüedad del stock y las provisiones por rebajas en las categorías de deporte antes del cierre del ejercicio"
+   ],
+   "s": [
+    "Nike, Inc. · NIKE, Inc. Reports Fiscal 2027 First Quarter Results",
+    "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-first-quarter-results"
+   ]
+  },
+  {
+   "id": "w40-fr-ereporting",
+   "cat": "reg",
+   "t": "Francia publica sus criterios sobre el e-reporting de ventas B2C, internacionales y cobros",
+   "what": "El 30 de septiembre de 2026 la administración tributaria francesa publicó en el BOFiP sus comentarios sobre la obligación de transmitir datos de transacción y de pago (e-reporting). El e-reporting de transacciones abarca principalmente las ventas a consumidores finales y determinadas operaciones internacionales, tanto de sujetos pasivos establecidos en Francia como, en algunos casos, de no establecidos, y las ventas a particulares se comunican en totales diarios y no factura a factura. Las empresas en el régimen general con declaración mensual envían los datos tres veces al mes (días 1 a 10, 11 a 20 y 21 a fin de mes), y el resto, con periodicidad mensual o bimestral. La obligación se aplica desde el 1 de septiembre de 2026 a grandes empresas, empresas de tamaño intermedio y grupos de IVA, y desde el 1 de septiembre de 2027 a pymes y microempresas.",
+   "who": "Grupos de retail, moda y belleza con filiales o NIF-IVA en Francia que venden al consumidor en tienda u online o realizan ventas transfronterizas.",
+   "chg": "Las reglas que arrancaron en septiembre cuentan ya con criterios oficiales, que concretan cómo agrupar la recaudación de tiendas y e-commerce y con qué periodicidad enviarla. El e-reporting de cobros se aplica cuando el IVA se devenga en el cobro, sobre todo en servicios y anticipos: en las facturas electrónicas, el proveedor actualiza el estado a \"Encaissée\" a través de su plataforma acreditada, y el resto de datos de cobro se envía en XML estructurado.",
+   "act": [
+    "Verificar que los totales diarios B2C enviados desde el TPV y la tienda online cuadran con la declaración de IVA francesa",
+    "Confirmar con la plataforma acreditada francesa el calendario de envíos (tres veces al mes, mensual o bimestral)",
+    "Identificar los servicios y anticipos con devengo en el cobro y acordar cómo se comunicará su cobro"
+   ],
+   "s": [
+    "VATCalc · France new VAT e-reporting guidance following September 2026 launch",
+    "https://www.vatcalc.com/france/france-new-vat-e-reporting-guidance-following-september-2026-launch/"
+   ]
+  },
+  {
+   "id": "w40-digital-euro",
+   "cat": "tech",
+   "t": "Euro digital: el BCE busca comercios para probar tiques y pagos condicionales",
+   "what": "El 28 de septiembre de 2026 el BCE abrió una convocatoria de manifestaciones de interés para una nueva fase de su plataforma de innovación del euro digital. Comercios, proveedores de servicios de pago, fintech y otras entidades pueden participar en una línea de experimentación entre enero y junio de 2027, centrada en tiques electrónicos integrados, pagos con varios pagadores o beneficiarios y pagos condicionales, o en una línea exploratoria sobre temas como los agentes de IA y los micropagos, con talleres en Fráncfort en el primer semestre de 2027. Las solicitudes deben enviarse antes de las 17:00 CET del 9 de noviembre de 2026, y se fomentan las candidaturas conjuntas, por ejemplo de un comercio con su proveedor de pagos.",
+   "who": "Retailers con un volumen elevado de pagos con tarjeta y online, sus proveedores de pago y los equipos de finanzas y tesorería que gestionan comisiones y conciliaciones.",
+   "chg": "El BCE pide a los comercios que ayuden a definir cómo funcionarían los tiques, las devoluciones y los pagos automatizados con el euro digital, algo que afecta al proceso de cobro, a la conciliación y a las comisiones. El propio BCE recuerda que la decisión final de emitirlo solo llegará cuando se apruebe la normativa europea, así que es una oportunidad para anticiparse, no un plazo de cumplimiento.",
+   "act": [
+    "Decidir antes de principios de noviembre si presentar candidatura, solos o junto con el adquirente o proveedor de pagos",
+    "Elegir casos de uso con beneficio para finanzas, como el tique electrónico vinculado al pago o las devoluciones automatizadas",
+    "Implicar a tesorería y a cuentas a cobrar para que las necesidades de conciliación formen parte de la prueba"
+   ],
+   "s": [
+    "Banco Central Europeo · Call for expressions of interest in a new wave of digital euro innovation platform activities",
+    "https://ecb.europa.eu/press/intro/news/html/ecb.mipnews260928.en.html"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "w40-nike",
+   "url": "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-first-quarter-results",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w40-fr-ereporting",
+   "url": "https://www.vatcalc.com/france/france-new-vat-e-reporting-guidance-following-september-2026-launch/",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w40-digital-euro",
+   "url": "https://ecb.europa.eu/press/intro/news/html/ecb.mipnews260928.en.html",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  }
+ ]
+}

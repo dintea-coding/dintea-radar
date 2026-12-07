@@ -1,0 +1,1035 @@
+{
+ "updated": "2026-12-07",
+ "weeks": {
+  "en": [
+   {
+    "w": "48 · 2026",
+    "d": "29 November 2026",
+    "items": [
+     {
+      "id": "w48-ifrs16-pir",
+      "cat": "rep",
+      "t": "IASB closes its IFRS 16 review: the lease standard works, targeted fixes to follow",
+      "what": "On 23 November 2026 the IASB published the Project Summary and Feedback Statement for its Post-implementation Review of IFRS 16 Leases, concluding that the standard is working as intended. A new research project on targeted improvements will look at reducing lessees' costs of applying the lease liability remeasurement and discount rate requirements, and at clarifying how IFRS 16 and IFRS 9 apply to rent concessions where the lessor forgives payments and nothing else in the contract changes. Whether lessees should disclose the components of total lease cash outflows, and where each sits in the cash flow statement, moves to the Statement of Cash Flows and Related Matters project; a broader corporate-wrapper project is left to the next agenda consultation and no action is planned on other matters.",
+      "who": "Store-based retail, fashion and beauty groups reporting under IFRS, whose balance sheets carry large right-of-use assets and lease liabilities.",
+      "chg": "There is no change to IFRS 16 accounting for 2026 year-ends; the existing model stays. What is new is the formal close of the review and the scope of the follow-up research, which targets what retailers find most costly, such as repeated lease liability remeasurements and discount-rate updates. Lease cash-flow disclosure, already under discussion in the cash flow project, remains the item most likely to require new ERP data.",
+      "act": [
+       "List the IFRS 16 remeasurements and discount-rate updates that cost most effort in the 2026 close",
+       "Check that the ERP or lease tool can split lease cash outflows by component and cash-flow line",
+       "Document the accounting policy for forgiven rent payments pending IASB clarification"
+      ],
+      "s": [
+       "IFRS Foundation · Post-implementation Review of IFRS 16 Leases (project page)",
+       "https://www.ifrs.org/content/ifrs/home/projects/work-plan/post-implementation-review-of-ifrs-16-leases.html"
+      ]
+     },
+     {
+      "id": "w48-es-rdl43-sif",
+      "cat": "reg",
+      "t": "Spain: Royal Decree-law 43/2026 pushes the invoicing-software deadline to 6 October 2028",
+      "what": "Royal Decree-law 43/2026 of 24 November, published in the BOE on 25 November 2026, extends the deadline for taxpayers' invoicing software (SIF) to meet the Regulation on invoicing systems (RRSIF, the Veri*factu rules): systems must now be adapted before 6 October 2028. The same decree-law extends the tax on banks' interest and commission margins to 2027, creates an annual VAT return regime for individual entrepreneurs with prior-year turnover up to €85,000, and lowers the IRPF instalment rate for direct-estimation businesses from 20% to 19% where prior-year turnover was below €250,000. The AEAT published a summary of the tax measures on 25 November.",
+      "who": "Every Spanish business that issues invoices or simplified invoices from POS, e-commerce or ERP systems, including store networks of retail, fashion and beauty groups and their software vendors.",
+      "chg": "The previously announced delay is now law, so the RRSIF deadline coincides with the general start of B2B e-invoicing for most businesses on 6 October 2028, while large companies (turnover above €8 million) still start e-invoicing on 6 October 2027. Retail groups can sequence one programme for till systems and invoicing software rather than two rushed projects. The extra time is best used to agree with POS and ERP vendors on certified versions and test plans.",
+      "act": [
+       "Update the e-invoicing and Veri*factu roadmap with the 6 October 2028 SIF deadline",
+       "Ask POS, e-commerce and ERP vendors for their RRSIF certification and release dates",
+       "Keep the 6 October 2027 B2B e-invoicing start as the priority if group turnover exceeds €8 million"
+      ],
+      "s": [
+       "Agencia Tributaria · Medidas tributarias introducidas por el Real Decreto-ley 43/2026",
+       "https://sede.agenciatributaria.gob.es/Sede/eu_es/todas-noticias/2026/noviembre/25/medidas-tributarias-introducidas-real-decreto-432026.html"
+      ]
+     },
+     {
+      "id": "w48-primark-sustainability",
+      "cat": "esg",
+      "t": "Primark report: 81% of clothes use preferred fibres and Scope 3 emissions fall 21%",
+      "what": "On 27 November 2026 FashionUnited reported the findings of Primark's newly published Sustainability and Ethics Progress Report 2025/26: 81% of clothing units sold contained recycled or more sustainably sourced fibres (74% a year earlier), with Cotton made in Africa added to the preferred sources, and 6% of clothing unit sales were circular by design (jersey 21%, denim 15%). Scope 3 emissions, 99% of its footprint, fell 21% year on year and 24% against 2018/19, helped by lower supplier emissions, more primary supplier data and lower order volumes; Scope 1 and 2 (market-based) fell 72% against 2018/19. Primark keeps its 2030 commitments to use only recycled or more sustainably sourced materials and to halve value-chain emissions, and will publish an updated Primark Cares strategy in 2027.",
+      "who": "Fashion retailers and suppliers setting fibre and Scope 3 targets, and finance and sustainability teams preparing ESRS or voluntary sustainability statements.",
+      "chg": "Primark's figures count any garment containing a preferred fibre above a threshold, a reminder to define KPIs precisely before they go into an assured sustainability statement. Part of the Scope 3 fall comes from lower order volumes and better supplier data, so intensity metrics and methodology notes matter. Primark's CEO argues that a long list of commitments is not a strategy, and the updated strategy due in 2027 will focus on three areas, a useful prompt to review which targets still drive decisions.",
+      "act": [
+       "Write precise definitions for fibre and circularity KPIs before they are assured",
+       "Separate volume, data-quality and real reduction effects in the Scope 3 bridge",
+       "Check which sustainability targets are still decision-useful and prune the rest"
+      ],
+      "s": [
+       "FashionUnited · Primark Sustainability Report 2026: 81% of clothes contain recycled or preferred fibres",
+       "https://fashionunited.com/news/business/primark-sustainability-report-2026-81-percent-sustainable-fibres/2026112775983"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "47 · 2026",
+    "d": "22 November 2026",
+    "items": [
+     {
+      "id": "w47-es-pay-transparency",
+      "cat": "reg",
+      "t": "Spain transposes the EU Pay Transparency Directive: pay in job ads, data requests, reports",
+      "what": "Royal Decree-law 39/2026 of 17 November, published in the BOE on 18 November and in force from 19 November 2026, completes Spain's transposition of Directive (EU) 2019/1152 on transparent working conditions and transposes Directive (EU) 2023/970 on pay transparency. Job offers must state the starting pay and employers may not ask candidates about their pay history; employees (and former employees for one year) can request in writing their own pay and the average pay by sex for the same work or work of equal value, with a reply due within two months. All companies must keep a pay register covering the whole workforce for four years, companies with 50 or more employees must report gender pay gap data to a new monitoring commission, and the first reports are due before 8 June 2027 for companies with 150 or more workers and before 8 June 2031 for those with 50 to 149. The decree also caps probation periods and makes breaches of the pay register and reporting duties serious infractions.",
+      "who": "Every employer in Spain, with the heaviest impact on store-based retail, fashion and beauty groups with large, multi-site workforces and many job ads.",
+      "chg": "Payroll, HR and finance need consistent pay data by role and sex that can be produced on request within two months and reported annually or every three years depending on size. Recruitment templates and job portals must show starting pay from now on. Companies with 150 or more employees in Spain must send their first report before 8 June 2027, so the pay data model should be ready by the 2026 year-end.",
+      "act": [
+       "Check that the payroll system can produce average pay by sex for comparable roles within two months",
+       "Update job-ad templates to state starting pay and remove pay-history questions",
+       "Plan the first pay gap report (150+ employees: before 8 June 2027) with HR and the auditors"
+      ],
+      "s": [
+       "BOE · Real Decreto-ley 39/2026, de 17 de noviembre",
+       "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24121.pdf"
+      ]
+     },
+     {
+      "id": "w47-es-smi-irpf",
+      "cat": "reg",
+      "t": "Spain: new IRPF deduction for 2027 minimum-wage earners changes payroll withholding",
+      "what": "Royal Decree-law 38/2026 of 17 November, published in the BOE on 18 November 2026, creates an IRPF deduction from 1 January 2027 so that employees earning the 2027 minimum wage (€18,004 a year) pay no income tax. The deduction is €1,033.58 a year for employment income up to €18,004 and tapers by 0.2 times the excess, reaching zero at €23,171.89, provided other non-exempt income does not exceed €6,500. The IRPF Regulation (article 85) is amended so that the withholding amount is reduced by the same figures, without becoming negative. The decree-law also updates 2027 advance payments to regions and local authorities because the 2027 State Budget has not been approved.",
+      "who": "Spanish employers with staff on or near the minimum wage, typically store, logistics and part-time teams in retail, fashion and beauty, and their payroll providers.",
+      "chg": "Withholding tables for January 2027 payroll must include the new reduction for annual pay below €23,171.89, so payroll software needs an update before the first 2027 run. Net pay for affected employees rises, which matters for communication and for the 2027 salary review. The minimum wage figure of €18,004 also feeds pay floors in collective agreements and staff cost budgets.",
+      "act": [
+       "Ask the payroll provider to confirm the January 2027 withholding update under the new article 85.3 RIRPF",
+       "Identify employees with expected 2027 employment income below €23,171.89",
+       "Update the 2027 staff cost budget with the €18,004 minimum wage"
+      ],
+      "s": [
+       "BOE · Real Decreto-ley 38/2026, de 17 de noviembre",
+       "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24120.pdf"
+      ]
+     },
+     {
+      "id": "w47-adolfo-dominguez-h1",
+      "cat": "retail",
+      "t": "Adolfo Domínguez: H1 sales down 11.4% as it cuts promotions and outlets to go premium",
+      "what": "On 19 November 2026 Adolfo Domínguez reported its first half (1 March to 31 August 2026): sales of €57.62 million, down 11.4%, EBITDA of €8.05 million, down 3%, EBIT of €339,000 and a net loss of €1.16 million against a €79,000 profit a year earlier. Management links the fall to a deliberate shift to a premium model with fewer promotions, optimised purchasing and a smaller outlet channel; sales fell 11% in full-price stores, 12% online and 15% in outlets, and by 14% in Spain, while international sales reached a record 44.4% of the total. The group ended the half with 375 points of sale, four fewer, and stopped publishing quarterly results in July 2026.",
+      "who": "Spanish mid-size fashion groups weighing full-price versus outlet strategies, and their lenders and auditors.",
+      "chg": "Accepting lower sales for better full-price mix only pays off if gross margin rises faster than fixed store and concession costs are absorbed, which shows up first at EBIT level. Fewer promotions and outlet sales change inventory ageing and the timing of write-downs. Ending quarterly reporting puts more weight on clear half-year and annual explanations of the strategy.",
+      "act": [
+       "Model the margin and EBIT trade-off of cutting promotions and outlet volume",
+       "Review inventory ageing and obsolescence provisions under a lower-markdown policy",
+       "Track sales, margin and store counts by channel and region in the monthly pack"
+      ],
+      "s": [
+       "FashionUnited · Adolfo Domínguez swings to loss as first-half sales fall 11.4 percent",
+       "https://fashionunited.com/news/business/adolfo-dominguez-swings-to-loss-as-first-half-sales-fall-11-4-percent/2026111975862"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "46 · 2026",
+    "d": "15 November 2026",
+    "items": [
+     {
+      "id": "w46-eu-vat-ecommerce",
+      "cat": "reg",
+      "t": "EU Council backs scrapping the €150 IOSS limit for e-commerce VAT from July 2028",
+      "what": "On 9 November 2026 the EU Council approved further measures to simplify VAT collection on e-commerce sales into the EU. The €150 threshold would be removed both for the deemed supplier rule for platforms and for the import one-stop shop (IOSS), and the definition of distance sales would be extended to supplies from designated customs warehouses in the EU, fully aligning the VAT rules with the recent customs reform. The intended start date is 1 July 2028, subject to the new customs data system being operational; the European Parliament will be consulted before the Council formally adopts the rules.",
+      "who": "Brands and retailers selling online to EU consumers from stock outside the EU or in EU customs warehouses, marketplaces and their IOSS intermediaries.",
+      "chg": "Higher-value imported orders, such as premium fashion or beauty sets above €150, could also be declared through IOSS instead of import VAT at the border. For goods sold through marketplaces, the deemed supplier rule would apply whatever the order value, making the platform liable for the VAT, which changes invoicing, pricing and reconciliation flows. The new treatment of sales from customs warehouses may change where and how VAT is due on goods held in bond.",
+      "act": [
+       "Map online flows by consignment value, origin warehouse and sales channel (own site vs. marketplace)",
+       "Ask your IOSS intermediary and platforms how they plan for the July 2028 change",
+       "Add the July 2028 milestone to the ERP and tax-engine roadmap alongside the customs reform"
+      ],
+      "s": [
+       "KPMG · EU Council approves further VAT simplification rules for online sales",
+       "https://kpmg.com/us/en/taxnewsflash/news/2026/11/eu-council-vat-simplification-online-sales.html"
+      ]
+     },
+     {
+      "id": "w46-burberry-h1",
+      "cat": "retail",
+      "t": "Burberry back in profit: H1 revenue up 6% and adjusted margin at 5.7%",
+      "what": "On 12 November 2026 Burberry reported results for the 26 weeks to 26 September 2026: revenue of £1.10 billion, up 6% at reported and constant exchange rates, and comparable retail sales up 4% (Americas +12%, Greater China +7%, Asia Pacific +3%, EMEIA -2%). Operating profit was £54 million against a loss of £18 million a year earlier, adjusted operating profit £62 million and the adjusted operating margin 5.7%, up 390 basis points at CER; gross margin rose 40 basis points to 68.3%. For the full year Burberry guides to broadly stable retail space, wholesale revenue growth of 10–12% at CER, about £100 million of annualised cost savings and capex of about £100 million.",
+      "who": "Luxury and premium fashion groups, their wholesale partners and finance teams benchmarking margin recovery plans.",
+      "chg": "The turnaround rests on better full-price sales, a one-off supply chain rebate, cost savings and wholesale and online growth rather than new space, a useful reference for budgets built on productivity. The weak EMEIA figure, against a strong Americas, shows how regional mix can move consolidated margin. The gap between reported and adjusted profit is a reminder to reconcile alternative performance measures carefully, especially ahead of IFRS 18.",
+      "act": [
+       "Benchmark your gross and operating margin bridge against Burberry's H1 drivers",
+       "Split comparable sales and margin by region in the next forecast to show mix effects",
+       "Reconcile every adjusted profit measure to IFRS profit in the 2026 accounts"
+      ],
+      "s": [
+       "FashionUnited · Burberry returns to profitability as first-half revenue rises by 6 percent",
+       "https://fashionunited.com/news/business/burberry-returns-to-profitability-as-first-half-revenue-rises-by-6-percent/2026111275702"
+      ]
+     },
+     {
+      "id": "w46-eci-h1",
+      "cat": "retail",
+      "t": "El Corte Inglés: H1 net profit up 11.5% with fashion and beauty at €2.78bn",
+      "what": "On 12 November 2026 El Corte Inglés reported its first half (1 March to 31 August 2026): revenue of €8.4 billion, up 2.3%, EBITDA of €562 million, up 4.2%, and net profit of €249 million, up 11.5% (recurring net profit €210 million, up 9.1%). Fashion and beauty sales reached €2.78 billion, up 4%, and retail grew 3.3% like-for-like. Net financial debt stayed at €1.62 billion, 1.3 times EBITDA, and investment totalled €294 million in commercial, logistics and technology transformation.",
+      "who": "Spanish fashion and beauty brands that sell through El Corte Inglés (concessions and wholesale), and retail finance teams benchmarking leverage and capex.",
+      "chg": "Growth in fashion and beauty at the main Spanish department store is a positive sign for concession and wholesale volumes in the second half. Stable leverage at 1.3 times EBITDA while investing heavily in technology and logistics sets a reference for Spanish retail balance sheets. Brands with concession agreements should check how sales data and settlement terms flow into their close.",
+      "act": [
+       "Review concession and wholesale sales with El Corte Inglés against budget for the second half",
+       "Check receivables, settlement timing and rebates in the year-end close",
+       "Compare your net debt/EBITDA and capex ratio with this H1 benchmark"
+      ],
+      "s": [
+       "FashionUnited · El Corte Inglés reports 8.4 billion euros in revenue and an 11.5 percent profit increase in first half",
+       "https://fashionunited.com/news/business/el-corte-ingles-reports-8-4-billion-euros-in-revenue-and-an-11-5-percent-profit-increase-in-first-half/2026111275719"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "45 · 2026",
+    "d": "8 November 2026",
+    "items": [
+     {
+      "id": "w45-cwp-2027-withdrawals",
+      "cat": "reg",
+      "t": "Commission's 2027 work programme drops BEFIT, Green Claims and late-payment proposals",
+      "what": "On 4 November 2026 the European Commission adopted its 2027 work programme, with 23 key initiatives, 10 simplification initiatives and 18 pending proposals it intends to withdraw within six months. The withdrawals include BEFIT (the common corporate tax base for EU groups), the Head Office Tax system for SMEs and the 2018 significant digital presence proposal, all for lack of Council progress given unanimity, as well as the Green Claims Directive and the regulation on combating late payment in commercial transactions, both pending for more than three years without enough Council support. The tax Omnibus of June 2026 remains a priority pending proposal, and Annex IV lists for repeal the 1994 regulation on economic outward processing for textiles and clothing, as that is now covered by the Union Customs Code.",
+      "who": "Groups preparing for EU-wide tax or sustainability-claim rules, sustainability and marketing teams in fashion and beauty, and finance teams planning supplier payment terms.",
+      "chg": "BEFIT and the Head Office Tax will not arrive, so corporate tax planning continues on national rules plus Pillar Two and the pending tax Omnibus. Without a Green Claims Directive there will be no EU pre-approval regime for environmental claims, but existing consumer-protection rules on claims still apply and need evidence behind every claim. Payment terms remain governed by the current Late Payment Directive and national law, such as Spain's statutory limits.",
+      "act": [
+       "Remove BEFIT and Head Office Tax scenarios from the multi-year tax planning model",
+       "Keep a substantiation file for every environmental claim on products, packaging and websites",
+       "Review supplier payment terms against current national late-payment rules rather than the withdrawn EU proposal"
+      ],
+      "s": [
+       "European Commission · Commission work programme 2027 – Annexes I to IV (COM(2026) 710)",
+       "https://commission.europa.eu/document/download/9ad0afe2-f9a8-46e9-bd3b-74c2de496c48_en?filename=COM_2026_710_1_annexe_EN.pdf"
+      ]
+     },
+     {
+      "id": "w45-iasb-lease-cashflows",
+      "cat": "rep",
+      "t": "IASB moves towards new lease cash-flow disclosures and a stricter cash-equivalent test",
+      "what": "On 4 November 2026 the IASB published its Update on the 27–28 October meeting. In the Statement of Cash Flows project it tentatively decided to propose that lessees disclose total cash outflows for right-of-use payments, the amount relating to operating activities, the amounts included in investing and financing line items and a description of the types of payments. It also tentatively decided to propose, subject to drafting, that an investment normally qualifies as a cash equivalent only if the entity has a right to obtain the cash within three months of acquisition considering all contractual terms, and not to require specific disaggregation for derivatives, government grants or dividends from associates. These are tentative decisions on proposed amendments to IFRS 16 and IAS 7, not final requirements.",
+      "who": "Store-intensive retail, fashion and beauty groups reporting under IFRS, with large IFRS 16 lease portfolios and short-term deposits managed by treasury.",
+      "chg": "Lease payments are among the largest cash outflows for retailers, and the IASB is heading towards a more transparent split between operating and financing cash flows for them. The proposed three-month test for cash equivalents may affect deposits with notice periods or early-withdrawal terms. Nothing changes yet, but the data needed (lease payments by type and by cash-flow line) should be available from the lease tool and ERP.",
+      "act": [
+       "Check whether your lease system can report payments by type and by cash-flow line",
+       "Review deposits classified as cash equivalents against a strict three-month access test",
+       "Follow the project and plan a response to the proposals with your auditors or sector association"
+      ],
+      "s": [
+       "IFRS Foundation · IASB Update October 2026",
+       "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-october-2026/"
+      ]
+     },
+     {
+      "id": "w45-primark-fy26",
+      "cat": "retail",
+      "t": "Primark profit falls 12% on markdowns as it prepares its December 2027 demerger",
+      "what": "On 3 November 2026 Associated British Foods reported that Primark's revenue for the 52 weeks to 12 September 2026 reached £9.82 billion, up 2% at constant currency, with like-for-like sales down 2.6% and new space adding 5 points of growth. Adjusted operating profit fell 12% at constant currency to £1.01 billion and the margin dropped to 10.2% from 11.9% because of deeper markdowns and higher investment in digital, product and marketing; in Continental Europe sales fell 1% (like-for-like -4.7%), with Spain and Portugal broadly flat. ABF said the demerger of Primark is on track for December 2027, confirmed Primark's leadership team including CFO Lucy Slinger, and expects an adjusted operating margin of about 10% for Primark in 2027.",
+      "who": "Fashion retailers competing with Primark in Spain and Europe, and finance teams of groups preparing carve-outs, spin-offs or separations of business units.",
+      "chg": "Markdowns and investment in digital can take almost two points of margin when like-for-like sales are falling, a reminder to model markdown risk explicitly in budgets. A demerger more than a year away already shapes reporting: separate leadership, carve-out financials and standalone cost bases need to be ready well before the date. Space growth is still adding sales, which makes like-for-like reporting essential to read the real trend.",
+      "act": [
+       "Add a markdown and promotional scenario to the 2027 budget with its margin impact",
+       "Report like-for-like and new-space growth separately in the monthly sales pack",
+       "If a carve-out is possible, start mapping standalone costs and intercompany flows now"
+      ],
+      "s": [
+       "FashionUnited · Primark operating profit falls 12 percent as retailer prepares for demerger",
+       "https://fashionunited.com/news/business/primark-operating-profit-falls-12-percent-as-retailer-prepares-for-demerger/2026110375528"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "44 · 2026",
+    "d": "1 November 2026",
+    "items": [
+     {
+      "id": "w44-uk-einvoicing-roadmap",
+      "cat": "reg",
+      "t": "UK publishes its roadmap for mandatory VAT e-invoicing from 1 April 2029",
+      "what": "On 28 October 2026, alongside the Budget, HMRC and the Department for Business and Trade published the roadmap for e-invoicing implementation. From 1 April 2029 VAT-registered businesses and public bodies must be able to issue and receive VAT invoices as e-invoices for taxable supplies between VAT-registered entities, with Peppol as the core interoperability framework; sales to consumers and non-VAT-registered buyers are out of scope, and overseas businesses registered for UK VAT follow the same rules. Technical consultations on UK standards and Access Point certification are planned for spring 2027, key requirements (scope, exemptions, standards, business identifiers, service providers) will be published between October 2027 and April 2028, primary legislation is expected in Finance Bill 2026, and HMRC opened a separate, exploratory consultation on e-invoice digital reporting.",
+      "who": "Spanish and EU retail, fashion and beauty groups with a UK subsidiary or UK VAT registration that invoice UK business customers or buy from UK suppliers, and their ERP and e-invoicing providers.",
+      "chg": "The UK joins Spain, France, Germany and Belgium in moving B2B invoicing to structured e-invoices, so the UK entity needs a place in the group e-invoicing design. The model is Peppol exchange through certified Access Points, with possible future reporting to HMRC still open. Retail sales to consumers stay outside the mandate and cross-border invoices need not be e-invoices, but domestic UK invoices to VAT-registered customers (wholesale, franchise or between UK group entities) are in scope.",
+      "act": [
+       "Map UK invoice flows in and out (wholesale, franchise, suppliers, intercompany) and their volumes",
+       "Ask your ERP and e-invoicing providers about their Peppol Access Point plans for the UK",
+       "Diary the spring 2027 technical consultations and the April 2028 publication of requirements"
+      ],
+      "s": [
+       "GOV.UK (HMRC and DBT) · Roadmap for e-invoicing implementation",
+       "https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation"
+      ]
+     },
+     {
+      "id": "w44-netsuite-suiteworld",
+      "cat": "tech",
+      "t": "NetSuite launches 45+ AI skills and an Autonomous Close workspace at SuiteWorld",
+      "what": "On 26 October 2026, at SuiteWorld in Las Vegas, Oracle NetSuite presented its vision of an 'Autonomous Suite' and released more than 45 SuiteSkills, prebuilt skills that can be used through Ask Oracle or, via the NetSuite AI Connector Service, with the customer's preferred large language model. Examples include resolving issues that delay the financial close, finding potential revenue leakage and handling inventory and fulfilment exceptions, and a new Autonomous Close workspace aims at a 'zero-day close' by detecting and fixing accounting issues continuously. Access and actions follow NetSuite roles and permissions; SuiteSkills, AI Portlets, AI Workspaces and some industry SuiteAgents are available now where NetSuite Next is available, while other Autonomous Suite capabilities are planned for a future release.",
+      "who": "Retail, fashion and beauty groups running NetSuite, especially controllers and accounting teams responsible for month-end close, reconciliations and billing.",
+      "chg": "AI moves from a separate assistant to skills that work inside the ERP's permissions, which makes it easier to pilot on close tasks while limiting new access risks. Close blockers and revenue-leakage checks are exactly where finance teams spend time, so a measurable pilot is realistic. 'Zero-day close' remains a direction, and part of the suite is announced for future releases, so plans should be based on what is available today.",
+      "act": [
+       "Pick two close tasks (for example flux analysis and bank reconciliation differences) for a SuiteSkills pilot",
+       "Review NetSuite roles and permissions before enabling AI skills or connecting an external model",
+       "Measure close days and manual hours before and after the pilot"
+      ],
+      "s": [
+       "Oracle NetSuite (via PR Newswire / Webull) · NetSuite Advances Vision for an Autonomous Suite",
+       "https://www.webull.com/news/15814430728966144"
+      ]
+     },
+     {
+      "id": "w44-puig-vision-2032",
+      "cat": "retail",
+      "t": "Puig targets over €8bn in sales and an EBITDA margin above 22.5% by 2032",
+      "what": "On 28 October 2026, at its first Capital Markets Day as a listed company, Puig presented its Vision 2032 plan: net sales above €8 billion in 2032, almost 59% more than the €5.04 billion of 2025, and an adjusted EBITDA margin above 22.5% (20.7% in 2025), equivalent to more than €1.8 billion of adjusted EBITDA. The group targets free cash flow conversion above 50% of EBITDA (more than €900 million) and a dividend payout of 40% of net profit, with margin gains from operating leverage in SG&A, operational efficiency and portfolio synergies, while advertising and promotion stays within its historical range. Puig will complete the acquisition of Isdin, aims to double Uriage by 2032 and to take dermo-cosmetics, with Apivita, above €1 billion of pro forma sales.",
+      "who": "Spanish and European beauty and fashion groups, their finance and strategy teams, and suppliers and distributors of the Puig portfolio.",
+      "chg": "Puig commits publicly to cash conversion and SG&A leverage, not only to sales growth, which is the kind of target finance teams must be able to track monthly. Integrating Isdin and growing dermo-cosmetics means more consolidation, purchase price allocation and synergy tracking work. For peers, the plan is a benchmark for how a Spanish listed beauty group frames margin and cash targets.",
+      "act": [
+       "Benchmark your EBITDA margin and cash conversion against Puig's 2025 base and 2032 targets",
+       "Build SG&A-to-sales and cash conversion KPIs into the monthly management pack",
+       "Prepare a synergy-tracking template for acquisitions that separates one-off costs from run-rate savings"
+      ],
+      "s": [
+       "FashionUnited · Puig unveils Vision 2032 strategy targeting 8 billion euros in net sales",
+       "https://fashionunited.com/news/business/puig-unveils-vision-2032-strategy-targeting-8-billion-euros-in-net-sales/2026102875435"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "43 · 2026",
+    "d": "25 October 2026",
+    "items": [
+     {
+      "id": "w43-loreal-9m",
+      "cat": "retail",
+      "t": "L'Oréal: 9-month sales of €35.3bn, with Q3 figures adjusted for its IT transformation",
+      "what": "On 22 October 2026 L'Oréal reported sales of €35,337.6 million for the first nine months of 2026, up 7.7% reported and 6.9% like-for-like, with a +2.0% scope effect and a -1.2% currency effect. Third-quarter sales were €11,561.4 million, up 11.9% reported and 7.2% like-for-like; L'Oréal also shows an 'adjusted' like-for-like growth of 7.7%, which strips out the net impact of the phasing of its IT transformation (+1.4% in Q3 2026 and -0.9% in Q3 2025). All divisions and regions grew over the nine months, with Latin America the only decline in Q3 (-1.0% like-for-like); the recently integrated Kering Beauté brands, notably Creed, sit within L'Oréal Luxe, and the group closed a majority stake in India's Innovist and priced a €2 billion three-tranche bond.",
+      "who": "Beauty and fashion groups benchmarking growth and channel mix, and any finance team planning an ERP or IT migration that can shift customer orders between quarters.",
+      "chg": "L'Oréal discloses the sales effect of its IT transformation phasing as a separate adjustment, a useful precedent when a system go-live pulls orders forward or pushes them back. A +2.0-point scope effect and a -1.2-point currency effect show why reported, like-for-like and constant-currency growth must be reconciled clearly. Large acquisitions such as Kering Beauté also change the comparables used in budgets and covenants.",
+      "act": [
+       "Estimate how a planned ERP or warehouse go-live could shift sales and receivables between quarters",
+       "Define in advance how you will explain any phasing effect in management reporting and to lenders",
+       "Reconcile reported, like-for-like, scope and currency growth in the monthly sales pack"
+      ],
+      "s": [
+       "L'Oréal (via GlobeNewswire / finanznachrichten.de) · L'Oréal: Sales at 30 September 2026",
+       "https://www.finanznachrichten.de/nachrichten-2026-10/69911319-l-oreal-sales-at-30-september-2026-399.htm"
+      ]
+     },
+     {
+      "id": "w43-adidas-tariff-refund",
+      "cat": "rep",
+      "t": "Adidas books a €200m US tariff refund and raises its 2026 profit outlook",
+      "what": "On 20 October 2026 Adidas published preliminary third-quarter figures in an ad hoc release: revenue rose 9% to a record €7,252 million (7% currency-neutral), gross margin improved 2.5 points to 54.3% and operating profit rose 37% to €1,008 million. The company said it had received the majority of its US tariff claims and recorded a refund of around €200 million in the quarter, which supported the gross margin together with full-price sales, while currencies weighed on it. Adidas now expects 2026 operating profit of around €2.5 billion (previously around €2.3 billion), after reinvesting about €100 million in the fourth quarter, and will publish full Q3 results on 29 October 2026.",
+      "who": "Retail, fashion and beauty importers into the US that filed refund claims for tariffs, and their controllers, tax and treasury teams.",
+      "chg": "Earlier we covered how US tariff refunds could be claimed; this is a large European brand actually receiving most of its refund and recognising it in the quarter's gross margin. It shows that refunds can be material enough to change guidance and margin analysis. Finance teams need a clear policy on when a claim is recognised, where it is presented and how it is explained as a one-off.",
+      "act": [
+       "List all US tariff refund claims with amount, status and expected timing of cash",
+       "Agree with the auditors when a refund can be recognised and whether part relates to inventory still on hand",
+       "Show the refund separately in margin bridges and management commentary"
+      ],
+      "s": [
+       "adidas AG (EQS ad hoc via WebDisclosure) · adidas reports record results and increases full-year profit outlook",
+       "https://www.webdisclosure.com/press-release/eqs-adhoc-adidas-reports-record-results-and-increases-full-year-profit-outlook-HHzGe8wPa2F"
+      ]
+     },
+     {
+      "id": "w43-be-pillar-two",
+      "cat": "reg",
+      "t": "Belgium adopts DAC9 law and gives more time for the first Pillar Two top-up tax return",
+      "what": "As reported by KPMG on 23 October 2026, the Belgian Parliament adopted the law transposing DAC9, the EU directive on exchanging Pillar Two information between Member States. The law moves the statutory deadline for the Belgian domestic top-up tax (QDMTT) return from 11 to 15 months after year-end, or 18 months for fiscal years beginning no later than 31 December 2024. For calendar-year 2025, the first return is now due on 31 March 2027 instead of 30 November 2026; the law takes effect on publication in the Belgian Official Gazette, expected within about two weeks.",
+      "who": "Groups with consolidated revenue of at least €750 million that have Belgian subsidiaries, stores or branches, including many Spanish and European fashion and beauty retailers.",
+      "chg": "The longer 15-month window (18 months for fiscal years beginning by the end of 2024) removes a tight November 2026 deadline. The extra four months are best used to reconcile Belgian Pillar Two data with the group's GloBE calculations rather than to postpone the work. DAC9 also means the information filed centrally will be exchanged with other EU tax authorities.",
+      "act": [
+       "Update the Pillar Two compliance calendar with 31 March 2027 for the Belgian FY2025 return",
+       "Check with the Belgian adviser which notifications and returns still fall due in 2026",
+       "Reconcile Belgian entity data with the group GloBE calculation before year-end close"
+      ],
+      "s": [
+       "KPMG · Belgium: DAC9 law adopted, DTT return filing deadline extended",
+       "https://kpmg.com/us/en/taxnewsflash/news/2026/10/belgium-dac9-dtt-return-filing-deadline-extended.html"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "42 · 2026",
+    "d": "18 October 2026",
+    "items": [
+     {
+      "id": "w42-esma-ecep",
+      "cat": "rep",
+      "t": "ESMA sets its 2026 enforcement priorities for annual reports",
+      "what": "On 13 October 2026 ESMA published its European Common Enforcement Priorities for 2026 annual financial reports of listed issuers. For IFRS financial statements the two priorities are geopolitical risks and uncertainties (liquidity maturity analysis including leases and trade payables, covenants and waivers, restricted cash, fair value and held-for-sale assets) and restructuring provisions and debt restructuring (IAS 37, IAS 19 and the IFRS 9 modification test, where the 10% test alone is not enough). For sustainability statements ESMA focuses on the double materiality assessment and on linking impacts, risks and opportunities to policies, actions, targets and metrics, with E1 and S1 in the spotlight; for ESEF it targets common tagging errors in the statement of changes in equity. ESMA also expects entity-specific disclosure in 2026 accounts of the expected impact of IFRS 18, which applies from 1 January 2027.",
+      "who": "Listed retail, fashion and beauty groups reporting under IFRS and ESRS, their audit committees and auditors; unlisted groups also find a useful checklist of what enforcers and auditors will look at.",
+      "chg": "Year-end notes need more granular liquidity, covenant and restructuring disclosures, especially where tariffs, store closures or refinancing affected the year. Sustainability statements must state which ESRS version was applied in this transitional year and show the link between material topics and targets. The IFRS 18 impact note in the 2026 accounts can no longer be generic.",
+      "act": [
+       "Rebuild the IFRS 7 maturity table with undiscounted flows for leases and trade payables, including supplier finance",
+       "Review any restructuring or store-closure provisions against IAS 37 and test refinancings with qualitative IFRS 9 factors",
+       "Draft an entity-specific IFRS 18 impact note for the 2026 accounts, covering the new income statement and management performance measures"
+      ],
+      "s": [
+       "ESMA · ESMA sets out 2026 European Common Enforcement Priorities",
+       "https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-2026-european-common-enforcement-priorities"
+      ]
+     },
+     {
+      "id": "w42-de-einvoice",
+      "cat": "reg",
+      "t": "Germany: new BMF letter fine-tunes the mandatory B2B e-invoice",
+      "what": "On 15 October 2026 the German Federal Ministry of Finance (BMF) issued a further letter with supplementary rules on the mandatory e-invoice for supplies between domestic businesses, together with amendments to the VAT Application Decree (UStAE). It covers advance, partial and final invoices, how to know whether the customer is a business in mass transactions, the description of the supply, discount agreements, gross-price invoices, invoice corrections, the VAT consequences of business-rule validation errors and penalties. Invoices issued up to 31 December 2026 that meet the BMF letters of October 2024 and October 2025 but not the new requirements will not be challenged, including for input VAT deduction.",
+      "who": "Spanish and other EU groups with a German entity or German VAT registration that invoice German business customers, and their ERP and e-invoicing providers.",
+      "chg": "Germany's e-invoicing rules keep moving while the transitional periods run until the end of 2027, so invoice templates and validation logic need a fresh review before 2027. Topics such as retail mass transactions, discounts and gross-price invoices touch everyday billing in fashion and beauty. The letter also addresses the VAT and technical consequences of business-rule errors, a useful input for a rejection policy on incoming invoices.",
+      "act": [
+       "Have the German VAT adviser map the 15 October 2026 letter against current XRechnung/ZUGFeRD output",
+       "Check how advance, partial and final invoices and credit notes are generated for German customers in the ERP",
+       "Agree with AP a rule for which validation errors justify rejecting a supplier e-invoice"
+      ],
+      "s": [
+       "PwC Deutschland · BMF: Ergänzende Regelungen zur elektronischen Rechnung",
+       "https://blogs.pwc.de/en/steuern-und-recht/article/257354/bmf-ergaenzende-regelungen-zur-elektronischen-rechnung"
+      ]
+     },
+     {
+      "id": "w42-efrag-agenda",
+      "cat": "esg",
+      "t": "EFRAG asks for views on its 2027–2029 sustainability reporting agenda",
+      "what": "On 16 October 2026 EFRAG launched a public consultation on its sustainability reporting agenda for 2027–2029, a request for input on its strategic direction and priorities from mid-2027. It asks about the balance of its activities, the shape of future implementation support (including the Knowledge Hub and digital tools), interoperability, the voluntary reporting standard and research topics, taking into account the Omnibus I Directive and the first two reporting cycles. Responses are due by 15 February 2027, and EFRAG expects to publish its 2027–2029 work plan in the second quarter of 2027.",
+      "who": "Companies preparing ESRS sustainability statements or using the voluntary standard, including retail, fashion and beauty groups and their sustainability and finance teams.",
+      "chg": "This is the chance for preparers to say which implementation guidance would actually reduce reporting effort under the Omnibus I framework. The feedback will shape the support EFRAG offers from mid-2027 onwards. Answering the consultation is cheap and can be coordinated through sector associations.",
+      "act": [
+       "List the ESRS questions that caused most effort in the last cycle and turn them into guidance requests",
+       "Coordinate a response with your sector association or auditors before 15 February 2027",
+       "Add the Q2 2027 EFRAG work plan to the sustainability reporting calendar"
+      ],
+      "s": [
+       "EFRAG · EFRAG Launches Public Consultation on Its Sustainability Reporting Agenda for 2027–2029",
+       "https://www.efrag.org/en/news-and-calendar/news/efrag-launches-public-consultation-on-its-sustainability-reporting-agenda-for-20272029"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "41 · 2026",
+    "d": "11 October 2026",
+    "items": [
+     {
+      "id": "w41-es-einvoice-dates",
+      "cat": "tech",
+      "t": "Spain B2B e-invoicing: order published, large companies start on 6 October 2027",
+      "what": "Order HAC/1028/2026 of 2 October, which regulates the AEAT's public e-invoicing solution (SPFE), was published in the BOE on Monday 5 October 2026 and entered into force on 6 October. That date starts the clock set by Law 18/2022 and Royal Decree 238/2026. Businesses with turnover above €8 million must issue, send and receive e-invoices and report invoice status and payments from 6 October 2027; all other businesses and professionals follow on 6 October 2028, and individuals and entities under the income attribution regime must report status and payments from 6 October 2029.",
+      "who": "Every company and professional established in Spain that invoices other businesses, starting with businesses whose turnover exceeds €8 million.",
+      "chg": "The start date is no longer open: large retail, fashion and beauty groups now have twelve months to make their ERP issue and receive structured e-invoices and report rejections and payment dates on supplier invoices. Status and payment reporting links accounts payable directly to the tax authority, so payment terms and invoice disputes become visible.",
+      "act": [
+       "Confirm which entities exceed the €8 million threshold and lock 6 October 2027 into the project plan",
+       "Decide whether to use the AEAT public solution or a private platform and check your ERP's UBL (EN 16931) output",
+       "Design how AP will record and report rejections, due dates and actual payment dates"
+      ],
+      "s": [
+       "Agencia Tributaria · Solución Pública de Facturación Electrónica (SPFE)",
+       "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/octubre/7/solucion-publica-facturacion-electronica.html"
+      ]
+     },
+     {
+      "id": "w41-eu-handling-fee",
+      "cat": "reg",
+      "t": "EU €2 handling fee on imported e-commerce parcels: Commission guidance out",
+      "what": "On 7 October 2026 the Commission's DG TAXUD published an updated version (dated 5 October) of its guidance on the temporary €3 customs duty, now covering the new Union handling fee. The fee is €2 per item for goods sold in distance sales of imported goods, whatever the consignment value and whatever the VAT scheme (IOSS or not), and is expected to apply from 1 November 2026, once the delegated act still under scrutiny enters into force. The declarant is the debtor, the fee is not refundable, it is triggered by TARIC code Y126 in the declaration, and it forms part of the VAT taxable amount. Unlike the €3 duty, it has no end date.",
+      "who": "Brands and retailers shipping online orders to EU consumers from warehouses outside the EU, IOSS holders, customs representatives and carriers.",
+      "chg": "Each item sold at distance from outside the EU carries a fixed €2 cost on top of the €3 duty for low-value parcels, and it also applies to parcels above €150. Because the system charges it per declaration line, how orders are declared affects the bill, and the fee must be included in VAT calculations.",
+      "act": [
+       "Add the €2 fee to landed cost and margin models for non-EU fulfilment from 1 November",
+       "Agree with your customs broker or carrier who is the declarant and how the fee is recharged",
+       "Check that checkout prices and IOSS VAT returns include the fee where it is passed to customers"
+      ],
+      "s": [
+       "European Commission · The temporary EUR 3 customs duty and the Union handling fee (guidance)",
+       "https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs%20Guidance%20on%20EUR%203%20customs%20duty.pdf"
+      ]
+     },
+     {
+      "id": "w41-eu-tax-blacklist",
+      "cat": "reg",
+      "t": "EU tax blacklist: Viet Nam and Panama removed, eight jurisdictions remain",
+      "what": "On 9 October 2026 the ECOFIN Council removed Panama and Viet Nam from Annex I of the EU list of non-cooperative jurisdictions for tax purposes. Viet Nam, added in February 2026, and Panama, listed since February 2020, have both been granted new OECD Global Forum reviews and move to Annex II until these are completed; Belize leaves Annex II. The list now contains American Samoa, Anguilla, Guam, Palau, Russia, the Turks and Caicos Islands, the US Virgin Islands and Vanuatu, and the next update is planned for February 2027.",
+      "who": "Groups that source from or have subsidiaries, suppliers or payments in Viet Nam or Panama, and tax teams that track listed jurisdictions for reporting.",
+      "chg": "Viet Nam is a key sourcing country for apparel and footwear, so its removal eases the extra scrutiny linked to Annex I. It stays under watch in Annex II, so it is worth keeping in the tax risk map until the new review is closed.",
+      "act": [
+       "Update the listed-jurisdictions table in your tax and reporting controls with effect from 9 October",
+       "Review contracts, payments and entities in Viet Nam and Panama that were flagged while they were listed",
+       "Diary the February 2027 review and check that Spain's own national list is tracked separately"
+      ],
+      "s": [
+       "Council of the EU · Taxation: Council updates the EU list of non-cooperative jurisdictions for tax purposes",
+       "https://www.consilium.europa.eu/en/press/press-releases/2026/10/09/taxation-council-updates-the-eu-list-of-non-cooperative-jurisdictions-for-tax-purposes/"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "40 · 2026",
+    "d": "4 October 2026",
+    "items": [
+     {
+      "id": "w40-nike",
+      "cat": "retail",
+      "t": "Nike: sales down 4% in Q1, margin up on logistics, $2.5bn savings plan",
+      "what": "On 1 October 2026 Nike reported results for the quarter to 31 August 2026: revenue of $11.2 billion, down 4% reported and 5% currency-neutral, with declines mainly in Greater China and EMEA. Nike Direct fell 8% to $4.1 billion while wholesale was broadly stable at $6.8 billion (down 1%). Gross margin rose 60 basis points to 42.8%, mainly thanks to lower warehousing and logistics costs, and inventories fell 3% to $7.8 billion. The company expects revenue to fall by high single digits in fiscal 2027 and targets about $2.5 billion of cumulative savings through fiscal 2031 under its \"Pace\" programme, which includes supply chain modernisation and a realignment to three geographies.",
+      "who": "Sports and fashion retailers that buy Nike at wholesale, brands that benchmark their margins and cost plans against the sector leader, and finance teams planning 2027 budgets.",
+      "chg": "The quarter shows that margin can improve even while sales fall when logistics and overhead costs come down: Nike cut operating overhead by 6% while raising marketing spend. For wholesale partners, a stable wholesale channel and a weaker direct channel point to continued reliance on retailers, but with a supplier that expects lower full-year revenue and is restructuring.",
+      "act": [
+       "Review your 2027 purchase budget and open-to-buy for Nike against the brand's lower revenue outlook",
+       "Benchmark your warehousing and logistics cost per unit, the driver of Nike's margin gain",
+       "Check inventory ageing and markdown provisions on sportswear categories before the year-end close"
+      ],
+      "s": [
+       "Nike, Inc. · NIKE, Inc. Reports Fiscal 2027 First Quarter Results",
+       "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-first-quarter-results"
+      ]
+     },
+     {
+      "id": "w40-fr-ereporting",
+      "cat": "reg",
+      "t": "France publishes official guidance on e-reporting of B2C, cross-border and payment data",
+      "what": "On 30 September 2026 the French tax administration published its BOFiP commentary on the obligation to transmit transaction and payment data (e-reporting). Transaction reporting mainly covers sales to consumers and certain international transactions, both for French and some non-established taxable persons, with consumer sales sent as daily totals rather than invoice by invoice. Businesses under the normal monthly VAT regime report three times a month (days 1–10, 11–20 and 21 to month-end), while others report monthly or every two months. The obligation applies since 1 September 2026 to large and mid-sized companies and VAT groups, and from 1 September 2027 to SMEs and micro-enterprises.",
+      "who": "Retail, fashion and beauty groups with French entities or a French VAT number that sell to consumers in shops or online, or carry out cross-border sales.",
+      "chg": "The rules that went live in September now have official guidance, which fixes how store and e-commerce takings are grouped and how often they are sent. Payment reporting applies where VAT is due on receipt, mainly services and advance payments: for e-invoices the supplier updates the invoice status to \"Encaissée\" through its accredited platform, and other payment data is sent as structured XML.",
+      "act": [
+       "Check that the daily B2C totals sent from POS and webshop match the French VAT return",
+       "Confirm the transmission calendar (three times a month, monthly or bimonthly) with your French accredited platform",
+       "Identify services and advance payments where VAT is due on receipt and agree how their collection will be reported"
+      ],
+      "s": [
+       "VATCalc · France new VAT e-reporting guidance following September 2026 launch",
+       "https://www.vatcalc.com/france/france-new-vat-e-reporting-guidance-following-september-2026-launch/"
+      ]
+     },
+     {
+      "id": "w40-digital-euro",
+      "cat": "tech",
+      "t": "Digital euro: ECB calls on merchants to test receipts and conditional payments",
+      "what": "On 28 September 2026 the ECB opened a call for expressions of interest in a new wave of its digital euro innovation platform. Merchants, payment service providers, fintechs and others can join an experimentation track from January to June 2027, working on integrated electronic receipts, payments with several payers or payees, and conditional payments, or an exploration track on topics such as AI agents and micropayments, with workshops in Frankfurt in the first half of 2027. Applications are due by 17:00 CET on 9 November 2026, and joint applications, for example a merchant with its payment provider, are encouraged.",
+      "who": "Retailers with large card and online payment volumes, their payment providers, and finance and treasury teams that manage payment costs and reconciliation.",
+      "chg": "The ECB is asking merchants to help shape how receipts, refunds and automated payments could work with a digital euro, which affects checkout, reconciliation and payment fees. The ECB notes that a final decision to issue the digital euro will only come after the EU legislation is adopted, so this is a chance to learn early rather than a compliance deadline.",
+      "act": [
+       "Decide by early November whether to apply, alone or together with your acquirer or payment provider",
+       "Pick use cases with a finance benefit, such as electronic receipts linked to the payment or automated refunds",
+       "Involve treasury and the accounts receivable team so reconciliation needs are part of the test"
+      ],
+      "s": [
+       "European Central Bank · Call for expressions of interest in a new wave of digital euro innovation platform activities",
+       "https://ecb.europa.eu/press/intro/news/html/ecb.mipnews260928.en.html"
+      ]
+     }
+    ]
+   }
+  ],
+  "es": [
+   {
+    "w": "48 · 2026",
+    "d": "29 de noviembre de 2026",
+    "items": [
+     {
+      "id": "w48-ifrs16-pir",
+      "cat": "rep",
+      "t": "El IASB cierra la revisión de la NIIF 16: la norma funciona y habrá mejoras puntuales",
+      "what": "El 23 de noviembre de 2026 el IASB publicó el resumen del proyecto y el documento de respuesta (Feedback Statement) de la revisión posterior a la implantación de la NIIF 16 Arrendamientos, con la conclusión de que la norma funciona según lo previsto. Un nuevo proyecto de investigación sobre mejoras específicas estudiará cómo reducir el coste para los arrendatarios de aplicar los requisitos de nueva valoración del pasivo por arrendamiento y de tipo de descuento, y aclarará cómo se aplican la NIIF 16 y la NIIF 9 a las rebajas de renta en las que el arrendador condona pagos sin cambiar nada más del contrato. La posible obligación de desglosar los componentes de las salidas de efectivo por arrendamientos, y en qué parte del estado de flujos de efectivo figura cada uno, pasa al proyecto sobre el estado de flujos de efectivo; un proyecto más amplio de 'envoltorio societario' queda para la próxima consulta de agenda y no se actuará sobre el resto de cuestiones.",
+      "who": "Grupos de retail, moda y belleza con red de tiendas que reportan bajo NIIF y tienen en balance importantes activos por derecho de uso y pasivos por arrendamiento.",
+      "chg": "No cambia la contabilidad de la NIIF 16 para el cierre de 2026: el modelo actual se mantiene. La novedad es el cierre formal de la revisión y el alcance del proyecto de investigación posterior, centrado en lo que más esfuerzo cuesta al retail, como las nuevas valoraciones recurrentes del pasivo por arrendamiento y la actualización del tipo de descuento. El desglose de flujos de efectivo por arrendamientos, ya en debate en el proyecto de flujos de efectivo, sigue siendo lo que más probablemente exigirá nuevos datos del ERP.",
+      "act": [
+       "Listar las nuevas valoraciones y cambios de tipo de descuento de la NIIF 16 que más esfuerzo exigieron en el cierre de 2026",
+       "Comprobar que el ERP o la herramienta de arrendamientos separa las salidas de efectivo por componente y partida de flujos",
+       "Documentar la política contable para las condonaciones de renta a la espera de la aclaración del IASB"
+      ],
+      "s": [
+       "IFRS Foundation · Post-implementation Review of IFRS 16 Leases (project page)",
+       "https://www.ifrs.org/content/ifrs/home/projects/work-plan/post-implementation-review-of-ifrs-16-leases.html"
+      ]
+     },
+     {
+      "id": "w48-es-rdl43-sif",
+      "cat": "reg",
+      "t": "El Real Decreto-ley 43/2026 aplaza al 6 de octubre de 2028 la adaptación de Veri*factu",
+      "what": "El Real Decreto-ley 43/2026, de 24 de noviembre, publicado en el BOE el 25 de noviembre de 2026, prorroga el plazo para que los sistemas informáticos de facturación (SIF) de los obligados tributarios se adapten al Reglamento de sistemas informáticos de facturación (RRSIF, conocido como Veri*factu): deberán estar adaptados antes del 6 de octubre de 2028. La misma norma prorroga a 2027 el impuesto sobre el margen de intereses y comisiones de las entidades financieras, crea un régimen especial de declaración anual de IVA para empresarios personas físicas con un volumen de operaciones del año anterior de hasta 85.000 € y rebaja del 20% al 19% el pago fraccionado del IRPF en estimación directa cuando la cifra de negocios del año anterior no supere 250.000 €. La AEAT publicó un resumen de las medidas el 25 de noviembre.",
+      "who": "Todas las empresas españolas que emiten facturas o facturas simplificadas desde TPV, comercio electrónico o ERP, incluidas las redes de tiendas de grupos de retail, moda y belleza, y sus proveedores de software.",
+      "chg": "El aplazamiento anunciado ya tiene rango legal: el plazo del RRSIF coincide con el inicio general de la factura electrónica B2B para la mayoría de empresas el 6 de octubre de 2028, mientras que las grandes (cifra de negocios superior a 8 millones de euros) siguen obligadas desde el 6 de octubre de 2027. Los grupos de retail pueden ordenar un único programa para TPV y software de facturación en lugar de dos proyectos con prisas. El tiempo extra conviene usarlo para cerrar con los proveedores de TPV y ERP las versiones certificadas y los planes de pruebas.",
+      "act": [
+       "Actualizar la hoja de ruta de factura electrónica y Veri*factu con el plazo del 6 de octubre de 2028",
+       "Pedir a los proveedores de TPV, e-commerce y ERP su calendario de versiones adaptadas al RRSIF",
+       "Mantener como prioridad el 6 de octubre de 2027 si la cifra de negocios del grupo supera 8 millones de euros"
+      ],
+      "s": [
+       "Agencia Tributaria · Medidas tributarias introducidas por el Real Decreto-ley 43/2026",
+       "https://sede.agenciatributaria.gob.es/Sede/eu_es/todas-noticias/2026/noviembre/25/medidas-tributarias-introducidas-real-decreto-432026.html"
+      ]
+     },
+     {
+      "id": "w48-primark-sustainability",
+      "cat": "esg",
+      "t": "Primark: el 81% de su ropa usa fibras preferentes y las emisiones de alcance 3 caen un 21%",
+      "what": "El 27 de noviembre de 2026 FashionUnited recogió las conclusiones del informe de progreso en sostenibilidad y ética 2025/26 que acaba de publicar Primark: el 81% de las unidades de ropa vendidas contenía fibras recicladas o de origen más sostenible (74% un año antes), tras añadir Cotton made in Africa a sus fuentes preferentes, y el 6% de las ventas en unidades eran prendas de diseño circular (21% en punto y 15% en denim). Las emisiones de alcance 3, el 99% de su huella, bajaron un 21% interanual y un 24% frente a 2018/19, gracias a menores emisiones de proveedores, más datos primarios y menores volúmenes de pedidos; las de alcance 1 y 2 (según mercado) caen un 72% frente a 2018/19. Primark mantiene sus compromisos para 2030 de usar solo materiales reciclados o más sostenibles y de reducir a la mitad las emisiones de su cadena de valor, y publicará en 2027 su estrategia Primark Cares actualizada.",
+      "who": "Retailers de moda y proveedores que fijan objetivos de fibras y de alcance 3, y equipos de finanzas y sostenibilidad que preparan estados de información sobre sostenibilidad ESRS o voluntarios.",
+      "chg": "Primark computa cualquier prenda que contenga una fibra preferente por encima de un umbral, lo que recuerda la importancia de definir bien los indicadores antes de someterlos a verificación. Parte de la caída del alcance 3 se debe a menores volúmenes y mejores datos de proveedores, así que importan las métricas de intensidad y las notas metodológicas. El consejero delegado de Primark sostiene que una larga lista de compromisos no es una estrategia, y la estrategia actualizada de 2027 se centrará en tres áreas: una buena ocasión para revisar qué objetivos siguen orientando las decisiones.",
+      "act": [
+       "Redactar definiciones precisas de los indicadores de fibras y circularidad antes de su verificación",
+       "Separar en el puente del alcance 3 el efecto volumen, la mejora de datos y la reducción real",
+       "Revisar qué objetivos de sostenibilidad siguen siendo útiles para decidir y eliminar el resto"
+      ],
+      "s": [
+       "FashionUnited · Primark Sustainability Report 2026: 81% of clothes contain recycled or preferred fibres",
+       "https://fashionunited.com/news/business/primark-sustainability-report-2026-81-percent-sustainable-fibres/2026112775983"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "47 · 2026",
+    "d": "22 de noviembre de 2026",
+    "items": [
+     {
+      "id": "w47-es-pay-transparency",
+      "cat": "reg",
+      "t": "España transpone la directiva de transparencia retributiva: salario en ofertas e informes",
+      "what": "El Real Decreto-ley 39/2026, de 17 de noviembre, publicado en el BOE el 18 de noviembre y en vigor desde el 19 de noviembre de 2026, completa la transposición de la Directiva (UE) 2019/1152 sobre condiciones laborales transparentes y transpone la Directiva (UE) 2023/970 de transparencia retributiva. Las ofertas de empleo deberán indicar la retribución inicial y no se podrá preguntar a los candidatos por su historial salarial; los trabajadores (y los extrabajadores durante un año) podrán pedir por escrito su retribución y la retribución media por sexo de quienes realizan un trabajo igual o de igual valor, con un plazo máximo de respuesta de dos meses. Todas las empresas deberán llevar un registro retributivo de toda la plantilla y conservarlo cuatro años, las de 50 o más trabajadores deberán comunicar los datos de brecha salarial a una nueva comisión de seguimiento, y el primer envío vence antes del 8 de junio de 2027 para las de 150 o más trabajadores y antes del 8 de junio de 2031 para las de 50 a 149. El texto limita además los periodos de prueba y tipifica como graves los incumplimientos del registro y de la comunicación de datos.",
+      "who": "Todos los empleadores en España, con especial impacto en los grupos de retail, moda y belleza con plantillas numerosas repartidas en tiendas y muchas ofertas de empleo.",
+      "chg": "Nóminas, RR. HH. y finanzas necesitarán datos retributivos coherentes por puesto y sexo, que puedan facilitarse a petición en dos meses y comunicarse anualmente o cada tres años según el tamaño. Las plantillas de ofertas y los portales de empleo deben mostrar ya la retribución inicial. Las empresas con 150 o más trabajadores en España deben enviar el primer informe antes del 8 de junio de 2027, por lo que conviene tener listo el modelo de datos retributivos para el cierre de este ejercicio.",
+      "act": [
+       "Comprobar que el sistema de nóminas puede obtener la retribución media por sexo de puestos de igual valor en dos meses",
+       "Actualizar las plantillas de ofertas con la retribución inicial y eliminar preguntas sobre salarios anteriores",
+       "Planificar con RR. HH. y auditores el primer informe de brecha (150+ trabajadores: antes del 8 de junio de 2027)"
+      ],
+      "s": [
+       "BOE · Real Decreto-ley 39/2026, de 17 de noviembre",
+       "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24121.pdf"
+      ]
+     },
+     {
+      "id": "w47-es-smi-irpf",
+      "cat": "reg",
+      "t": "Nueva deducción en el IRPF para el SMI de 2027: cambian las retenciones en nómina",
+      "what": "El Real Decreto-ley 38/2026, de 17 de noviembre, publicado en el BOE el 18 de noviembre de 2026, crea una deducción en el IRPF desde el 1 de enero de 2027 para que quienes cobren el salario mínimo de 2027 (18.004 € anuales) no tributen. La deducción es de 1.033,58 € anuales para rendimientos del trabajo de hasta 18.004 € y se reduce en 0,2 veces el exceso hasta desaparecer en 23.171,89 €, siempre que las demás rentas no exentas no superen 6.500 €. Se modifica el artículo 85 del Reglamento del IRPF para que la cuota de retención se reduzca en los mismos importes, sin que pueda resultar negativa. El real decreto-ley actualiza también las entregas a cuenta de 2027 a comunidades autónomas y entidades locales, al no haberse aprobado los Presupuestos Generales del Estado para 2027.",
+      "who": "Empresas en España con personal en el salario mínimo o cerca de él, habitualmente equipos de tienda, logística y jornada parcial en retail, moda y belleza, y sus proveedores de nóminas.",
+      "chg": "El cálculo de retenciones de la nómina de enero de 2027 debe incorporar la nueva reducción para retribuciones anuales inferiores a 23.171,89 €, por lo que el software de nóminas debe actualizarse antes del primer proceso de 2027. El salario neto de los afectados sube, algo relevante para la comunicación interna y la revisión salarial de 2027. La cifra de 18.004 € del SMI también condiciona mínimos de convenio y el presupuesto de gastos de personal.",
+      "act": [
+       "Pedir al proveedor de nóminas que confirme la actualización de retenciones de enero de 2027 según el nuevo artículo 85.3 del RIRPF",
+       "Identificar a los empleados con rendimientos del trabajo previstos para 2027 inferiores a 23.171,89 €",
+       "Actualizar el presupuesto de gastos de personal de 2027 con el SMI de 18.004 €"
+      ],
+      "s": [
+       "BOE · Real Decreto-ley 38/2026, de 17 de noviembre",
+       "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24120.pdf"
+      ]
+     },
+     {
+      "id": "w47-adolfo-dominguez-h1",
+      "cat": "retail",
+      "t": "Adolfo Domínguez vende un 11,4% menos en el semestre al recortar promociones y outlets",
+      "what": "El 19 de noviembre de 2026 Adolfo Domínguez presentó su primer semestre (1 de marzo a 31 de agosto de 2026): ventas de 57,62 millones de euros (-11,4%), EBITDA de 8,05 millones (-3%), EBIT de 339.000 euros y unas pérdidas netas de 1,16 millones frente a un beneficio de 79.000 euros un año antes. La dirección atribuye la caída a un giro deliberado hacia un modelo premium, con menos promociones, compras optimizadas y menor peso del outlet; las ventas bajaron un 11% en tiendas a precio completo, un 12% online y un 15% en outlets, y un 14% en España, mientras que el negocio internacional alcanzó un récord del 44,4% del total. El grupo cerró el semestre con 375 puntos de venta, cuatro menos, y dejó de publicar resultados trimestrales en julio de 2026.",
+      "who": "Grupos españoles de moda de tamaño medio que valoran el equilibrio entre venta a precio completo y outlet, y sus financiadores y auditores.",
+      "chg": "Aceptar menos ventas a cambio de un mejor mix a precio completo solo compensa si el margen bruto sube más deprisa de lo que se diluyen los costes fijos de tiendas y concesiones, algo que se ve primero en el EBIT. Menos promociones y menos outlet cambian la antigüedad del stock y el calendario de las correcciones de valor de existencias. Al dejar de publicar resultados trimestrales, gana peso explicar bien la estrategia en los informes semestrales y anuales.",
+      "act": [
+       "Modelizar el efecto en margen y EBIT de reducir promociones y volumen de outlet",
+       "Revisar la antigüedad del stock y las provisiones por obsolescencia con una política de menos rebajas",
+       "Seguir ventas, margen y número de tiendas por canal y región en el reporting mensual"
+      ],
+      "s": [
+       "FashionUnited · Adolfo Domínguez swings to loss as first-half sales fall 11.4 percent",
+       "https://fashionunited.com/news/business/adolfo-dominguez-swings-to-loss-as-first-half-sales-fall-11-4-percent/2026111975862"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "46 · 2026",
+    "d": "15 de noviembre de 2026",
+    "items": [
+     {
+      "id": "w46-eu-vat-ecommerce",
+      "cat": "reg",
+      "t": "El Consejo de la UE respalda suprimir el umbral de 150 € del IOSS desde julio de 2028",
+      "what": "El 9 de noviembre de 2026 el Consejo de la UE aprobó nuevas medidas para simplificar la recaudación del IVA en las ventas de comercio electrónico a la UE. Se suprimiría el umbral de 150 € tanto en la regla del proveedor presunto para plataformas como en la ventanilla única de importación (IOSS), y la definición de ventas a distancia se ampliaría a las entregas desde determinados depósitos aduaneros situados en la UE, alineando por completo el IVA con la reciente reforma aduanera. La fecha prevista de aplicación es el 1 de julio de 2028, condicionada a que el nuevo sistema de datos aduaneros esté operativo; antes de la adopción formal por el Consejo se consultará al Parlamento Europeo.",
+      "who": "Marcas y retailers que venden online a consumidores de la UE desde stock situado fuera de la UE o en depósitos aduaneros de la UE, marketplaces y sus intermediarios IOSS.",
+      "chg": "Los pedidos importados de mayor valor, como moda premium o sets de belleza de más de 150 €, podrían declararse también por el IOSS en lugar de liquidar el IVA a la importación en frontera. En las ventas a través de marketplaces, la regla del proveedor presunto se aplicaría sea cual sea el valor del pedido y la plataforma pasaría a ser la responsable del IVA, lo que cambia la facturación, los precios y las conciliaciones. El nuevo tratamiento de las ventas desde depósito aduanero puede alterar dónde y cómo se devenga el IVA de la mercancía en régimen suspensivo.",
+      "act": [
+       "Mapear los flujos online por valor del envío, almacén de origen y canal (web propia o marketplace)",
+       "Preguntar al intermediario IOSS y a las plataformas cómo preparan el cambio de julio de 2028",
+       "Incluir el hito de julio de 2028 en la hoja de ruta del ERP y del motor fiscal junto con la reforma aduanera"
+      ],
+      "s": [
+       "KPMG · EU Council approves further VAT simplification rules for online sales",
+       "https://kpmg.com/us/en/taxnewsflash/news/2026/11/eu-council-vat-simplification-online-sales.html"
+      ]
+     },
+     {
+      "id": "w46-burberry-h1",
+      "cat": "retail",
+      "t": "Burberry vuelve a beneficios: ventas del semestre +6% y margen ajustado del 5,7%",
+      "what": "El 12 de noviembre de 2026 Burberry presentó sus resultados de las 26 semanas cerradas el 26 de septiembre de 2026: ingresos de 1.100 millones de libras, un 6% más a tipo de cambio corriente y constante, y ventas comparables en tienda +4% (América +12%, Gran China +7%, Asia-Pacífico +3%, EMEIA -2%). El resultado de explotación fue de 54 millones de libras frente a unas pérdidas de 18 millones un año antes; el resultado de explotación ajustado alcanzó 62 millones y el margen ajustado el 5,7%, 390 puntos básicos más a tipo constante, con un margen bruto del 68,3% (+40 puntos básicos). Para el ejercicio completo prevé una superficie comercial estable, un crecimiento de la venta mayorista del 10–12% a tipo constante, unos ahorros anualizados de unos 100 millones de libras y una inversión (capex) de unos 100 millones.",
+      "who": "Grupos de moda de lujo y premium, sus socios mayoristas y los equipos financieros que comparan planes de recuperación de márgenes.",
+      "chg": "La mejora se apoya en más venta a precio completo, un rappel puntual de la cadena de suministro, ahorros de costes y el crecimiento del canal mayorista y online, no en nuevas aperturas: una buena referencia para presupuestos basados en productividad. El retroceso en EMEIA frente a la fortaleza de América muestra cuánto puede mover el mix geográfico el margen consolidado. La diferencia entre resultado reportado y ajustado recuerda la importancia de conciliar bien las medidas alternativas de rendimiento, más aún ante la NIIF 18.",
+      "act": [
+       "Comparar el puente de margen bruto y operativo propio con los motores del semestre de Burberry",
+       "Desglosar ventas comparables y margen por región en el próximo forecast para mostrar el efecto mix",
+       "Conciliar cada medida de resultado ajustado con el resultado NIIF en las cuentas de 2026"
+      ],
+      "s": [
+       "FashionUnited · Burberry returns to profitability as first-half revenue rises by 6 percent",
+       "https://fashionunited.com/news/business/burberry-returns-to-profitability-as-first-half-revenue-rises-by-6-percent/2026111275702"
+      ]
+     },
+     {
+      "id": "w46-eci-h1",
+      "cat": "retail",
+      "t": "El Corte Inglés gana un 11,5% más en el semestre; moda y belleza suman 2.780 millones",
+      "what": "El 12 de noviembre de 2026 El Corte Inglés presentó su primer semestre (1 de marzo a 31 de agosto de 2026): ingresos de 8.400 millones de euros (+2,3%), EBITDA de 562 millones (+4,2%) y beneficio neto de 249 millones (+11,5%), con un beneficio neto recurrente de 210 millones (+9,1%). Moda y belleza facturaron 2.780 millones (+4%) y el negocio de retail creció un 3,3% en términos comparables. La deuda financiera neta se mantuvo en 1.620 millones, 1,3 veces el EBITDA, y la inversión alcanzó 294 millones en la transformación comercial, logística y tecnológica.",
+      "who": "Marcas españolas de moda y belleza que venden en El Corte Inglés (concesiones y venta mayorista) y equipos financieros de retail que comparan apalancamiento e inversión.",
+      "chg": "El crecimiento de moda y belleza en el principal gran almacén español es una buena señal para los volúmenes de concesiones y mayorista en el segundo semestre. Mantener el apalancamiento en 1,3 veces el EBITDA mientras se invierte con fuerza en tecnología y logística es una referencia para los balances del retail español. Las marcas con contratos de concesión deberían revisar cómo llegan los datos de venta y las liquidaciones a su cierre contable.",
+      "act": [
+       "Revisar frente a presupuesto las ventas en concesión y mayorista con El Corte Inglés para el segundo semestre",
+       "Comprobar saldos de clientes, plazos de liquidación y rappels en el cierre del ejercicio",
+       "Comparar la ratio deuda neta/EBITDA y el nivel de inversión propios con esta referencia"
+      ],
+      "s": [
+       "FashionUnited · El Corte Inglés reports 8.4 billion euros in revenue and an 11.5 percent profit increase in first half",
+       "https://fashionunited.com/news/business/el-corte-ingles-reports-8-4-billion-euros-in-revenue-and-an-11-5-percent-profit-increase-in-first-half/2026111275719"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "45 · 2026",
+    "d": "8 de noviembre de 2026",
+    "items": [
+     {
+      "id": "w45-cwp-2027-withdrawals",
+      "cat": "reg",
+      "t": "La Comisión retirará BEFIT, la Directiva Green Claims y el reglamento de morosidad",
+      "what": "El 4 de noviembre de 2026 la Comisión Europea adoptó su programa de trabajo para 2027, con 23 iniciativas clave, 10 de simplificación y 18 propuestas pendientes que prevé retirar en un plazo de seis meses. Entre ellas están BEFIT (la base imponible común del Impuesto sobre Sociedades para grupos europeos), el sistema de tributación según las normas de la sede central para pymes y la propuesta de 2018 sobre presencia digital significativa, todas por falta de avances en el Consejo dada la exigencia de unanimidad, además de la Directiva de alegaciones ecológicas (Green Claims) y el reglamento de lucha contra la morosidad en las operaciones comerciales, ambos pendientes desde hace más de tres años sin apoyo suficiente en el Consejo. El Ómnibus fiscal de junio de 2026 sigue siendo una propuesta prioritaria, y el anexo IV propone derogar el reglamento de 1994 sobre el perfeccionamiento pasivo económico de textiles y prendas de vestir, ya cubierto por el Código Aduanero de la Unión.",
+      "who": "Grupos que se preparaban para normas europeas de fiscalidad o de alegaciones medioambientales, equipos de sostenibilidad y marketing de moda y belleza, y equipos financieros que fijan los plazos de pago a proveedores.",
+      "chg": "BEFIT y el régimen de la sede central no llegarán, por lo que la planificación del Impuesto sobre Sociedades sigue basándose en las normas nacionales, el Pilar Dos y el Ómnibus fiscal pendiente. Sin la Directiva Green Claims no habrá un sistema europeo de verificación previa de las alegaciones ecológicas, pero las normas vigentes de protección del consumidor sobre estas alegaciones siguen aplicando y exigen poder acreditar cada una. Los plazos de pago siguen rigiéndose por la Directiva de morosidad actual y la normativa nacional, como los límites legales en España.",
+      "act": [
+       "Eliminar los escenarios de BEFIT y de la sede central del modelo plurianual de planificación fiscal",
+       "Mantener un expediente de soporte para cada alegación medioambiental en producto, envase y web",
+       "Revisar los plazos de pago a proveedores con la normativa nacional de morosidad vigente y no con la propuesta retirada"
+      ],
+      "s": [
+       "European Commission · Commission work programme 2027 – Annexes I to IV (COM(2026) 710)",
+       "https://commission.europa.eu/document/download/9ad0afe2-f9a8-46e9-bd3b-74c2de496c48_en?filename=COM_2026_710_1_annexe_EN.pdf"
+      ]
+     },
+     {
+      "id": "w45-iasb-lease-cashflows",
+      "cat": "rep",
+      "t": "IASB: más desglose de flujos por arrendamientos y equivalentes al efectivo más estrictos",
+      "what": "El 4 de noviembre de 2026 el IASB publicó su Update de la reunión del 27 y 28 de octubre. En el proyecto sobre el estado de flujos de efectivo decidió provisionalmente proponer que los arrendatarios desglosen el total de salidas de efectivo por pagos de derechos de uso, el importe correspondiente a actividades de explotación, los importes incluidos en las partidas de inversión y de financiación, y una descripción de los tipos de pago. También decidió provisionalmente proponer, a falta de redacción, que una inversión, por lo general, solo sea equivalente al efectivo si la entidad tiene derecho a obtener el efectivo en los tres meses siguientes a su adquisición teniendo en cuenta todas las condiciones contractuales, y no exigir desgloses específicos para derivados, subvenciones o dividendos de asociadas. Son decisiones provisionales sobre propuestas de modificación de la NIIF 16 y la NIC 7, no requisitos definitivos.",
+      "who": "Grupos de retail, moda y belleza con muchas tiendas que reportan bajo NIIF, con carteras relevantes de arrendamientos NIIF 16 y depósitos a corto plazo gestionados por tesorería.",
+      "chg": "Los pagos por arrendamientos están entre las mayores salidas de caja de un retailer, y el IASB se encamina a un desglose más transparente entre flujos de explotación y de financiación. La prueba propuesta de tres meses para los equivalentes al efectivo puede afectar a depósitos con preaviso o con penalización por cancelación anticipada. Todavía no cambia nada, pero los datos necesarios (pagos por arrendamientos por tipo y por línea del estado de flujos) deberían poder obtenerse ya de la herramienta de arrendamientos y del ERP.",
+      "act": [
+       "Comprobar si el sistema de arrendamientos puede informar los pagos por tipo y por línea del estado de flujos",
+       "Revisar los depósitos clasificados como equivalentes al efectivo con una prueba estricta de disponibilidad a tres meses",
+       "Seguir el proyecto y preparar una respuesta a las propuestas con los auditores o la asociación sectorial"
+      ],
+      "s": [
+       "IFRS Foundation · IASB Update October 2026",
+       "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-october-2026/"
+      ]
+     },
+     {
+      "id": "w45-primark-fy26",
+      "cat": "retail",
+      "t": "El beneficio de Primark cae un 12% por las rebajas mientras prepara su escisión en 2027",
+      "what": "El 3 de noviembre de 2026 Associated British Foods comunicó que los ingresos de Primark en las 52 semanas cerradas el 12 de septiembre de 2026 alcanzaron 9.820 millones de libras, un 2% más a tipo de cambio constante, con unas ventas comparables un 2,6% inferiores y una aportación de 5 puntos de las nuevas superficies. El beneficio operativo ajustado bajó un 12% a tipo constante, hasta 1.010 millones de libras, y el margen pasó del 11,9% al 10,2% por unas rebajas más profundas y una mayor inversión en digital, producto y marketing; en Europa continental las ventas cayeron un 1% (un 4,7% en comparable), con España y Portugal prácticamente estables. ABF indicó que la escisión de Primark sigue en plazo para diciembre de 2027, confirmó su equipo directivo, con Lucy Slinger como directora financiera, y prevé para Primark un margen operativo ajustado de alrededor del 10% en 2027.",
+      "who": "Retailers de moda que compiten con Primark en España y Europa, y equipos financieros de grupos que preparan segregaciones, escisiones o separaciones de unidades de negocio.",
+      "chg": "Las rebajas y la inversión en digital pueden restar casi dos puntos de margen con unas ventas comparables a la baja, un recordatorio de que el riesgo de rebajas debe modelizarse expresamente en el presupuesto. Una escisión a más de un año vista ya condiciona el reporting: equipo directivo propio, estados financieros segregados y estructura de costes independiente deben estar listos mucho antes. Las aperturas siguen sumando ventas, por lo que el dato comparable es imprescindible para leer la tendencia real.",
+      "act": [
+       "Incluir en el presupuesto de 2027 un escenario de rebajas y promociones con su impacto en margen",
+       "Separar en el informe mensual de ventas el crecimiento comparable y el de nuevas superficies",
+       "Si puede haber una segregación, empezar ya a mapear los costes independientes y los flujos intragrupo"
+      ],
+      "s": [
+       "FashionUnited · Primark operating profit falls 12 percent as retailer prepares for demerger",
+       "https://fashionunited.com/news/business/primark-operating-profit-falls-12-percent-as-retailer-prepares-for-demerger/2026110375528"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "44 · 2026",
+    "d": "1 de noviembre de 2026",
+    "items": [
+     {
+      "id": "w44-uk-einvoicing-roadmap",
+      "cat": "reg",
+      "t": "Reino Unido fija su hoja de ruta para la factura electrónica obligatoria en abril de 2029",
+      "what": "El 28 de octubre de 2026, junto con los Presupuestos, HMRC y el Departamento de Empresa y Comercio publicaron la hoja de ruta para implantar la factura electrónica. Desde el 1 de abril de 2029, los empresarios registrados a efectos de IVA y los organismos públicos deberán poder emitir y recibir sus facturas como facturas electrónicas en las operaciones sujetas entre empresas registradas en el IVA, con Peppol como marco central de interoperabilidad; las ventas a consumidores y a compradores no registrados quedan fuera, y las empresas extranjeras registradas en el IVA británico siguen las mismas reglas. Para la primavera de 2027 se prevén consultas técnicas sobre los estándares británicos y la certificación de Access Points; entre octubre de 2027 y abril de 2028 se publicarán los requisitos clave (ámbito, exenciones, estándares, identificadores y proveedores de servicios); la ley principal irá en el Finance Bill 2026, y HMRC ha abierto además una consulta exploratoria sobre el reporte de datos de las facturas electrónicas.",
+      "who": "Grupos españoles y europeos de retail, moda y belleza con filial o registro de IVA en el Reino Unido que facturan a clientes empresariales británicos o compran a proveedores británicos, y sus proveedores de ERP y de factura electrónica.",
+      "chg": "El Reino Unido se suma a España, Francia, Alemania y Bélgica en el paso a la factura electrónica estructurada B2B, así que la filial británica debe entrar en el diseño de facturación electrónica del grupo. El modelo es el intercambio por Peppol a través de Access Points certificados, y queda abierta una posible comunicación futura de datos a HMRC. Las ventas a consumidores quedan fuera y las facturas transfronterizas no tienen por qué ser electrónicas, pero sí entran las facturas nacionales británicas a clientes registrados en el IVA (mayorista, franquicias o entre sociedades británicas del grupo).",
+      "act": [
+       "Mapear los flujos de facturas del Reino Unido, emitidas y recibidas (mayorista, franquicias, proveedores, intragrupo), y sus volúmenes",
+       "Preguntar al proveedor de ERP y de factura electrónica por sus planes de Access Point Peppol para el Reino Unido",
+       "Anotar en el calendario las consultas técnicas de la primavera de 2027 y la publicación de requisitos de abril de 2028"
+      ],
+      "s": [
+       "GOV.UK (HMRC y DBT) · Roadmap for e-invoicing implementation",
+       "https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation"
+      ]
+     },
+     {
+      "id": "w44-netsuite-suiteworld",
+      "cat": "tech",
+      "t": "NetSuite lanza más de 45 habilidades de IA y un espacio de cierre autónomo en SuiteWorld",
+      "what": "El 26 de octubre de 2026, en SuiteWorld (Las Vegas), Oracle NetSuite presentó su visión de una 'Autonomous Suite' y lanzó más de 45 SuiteSkills, habilidades preconfiguradas que pueden utilizarse desde Ask Oracle o, mediante el NetSuite AI Connector Service, con el modelo de lenguaje que prefiera el cliente. Entre los ejemplos figuran resolver las incidencias que retrasan el cierre contable, detectar posibles fugas de ingresos y gestionar excepciones de inventario y de preparación de pedidos; además, un nuevo espacio de trabajo Autonomous Close persigue un 'cierre en día cero' detectando y corrigiendo incidencias contables de forma continua. El acceso y las acciones respetan los roles y permisos de NetSuite; SuiteSkills, AI Portlets, AI Workspaces y algunos SuiteAgents sectoriales ya están disponibles donde lo está NetSuite Next, mientras que otras funcionalidades llegarán en versiones futuras.",
+      "who": "Grupos de retail, moda y belleza que trabajan con NetSuite, en especial los equipos de control y contabilidad responsables del cierre mensual, las conciliaciones y la facturación.",
+      "chg": "La IA deja de ser un asistente aparte y pasa a funcionar dentro de los permisos del ERP, lo que facilita probarla en tareas de cierre limitando los nuevos riesgos de acceso. Las incidencias que bloquean el cierre y la detección de fugas de ingresos son justo donde se les va el tiempo a los equipos financieros, así que un piloto medible es realista. El 'cierre en día cero' sigue siendo una dirección y parte de la suite se anuncia para más adelante, por lo que conviene planificar con lo que ya está disponible.",
+      "act": [
+       "Elegir dos tareas del cierre (por ejemplo, análisis de variaciones y diferencias de conciliación bancaria) para un piloto de SuiteSkills",
+       "Revisar los roles y permisos de NetSuite antes de activar habilidades de IA o conectar un modelo externo",
+       "Medir los días de cierre y las horas manuales antes y después del piloto"
+      ],
+      "s": [
+       "Oracle NetSuite (vía PR Newswire / Webull) · NetSuite Advances Vision for an Autonomous Suite",
+       "https://www.webull.com/news/15814430728966144"
+      ]
+     },
+     {
+      "id": "w44-puig-vision-2032",
+      "cat": "retail",
+      "t": "Puig aspira a vender más de 8.000 M€ y a un margen EBITDA superior al 22,5% en 2032",
+      "what": "El 28 de octubre de 2026, en su primer Capital Markets Day como sociedad cotizada, Puig presentó su plan Vision 2032: unas ventas netas superiores a 8.000 millones de euros en 2032, casi un 59% más que los 5.040 millones de 2025, y un margen EBITDA ajustado por encima del 22,5% (20,7% en 2025), lo que supone más de 1.800 millones de EBITDA ajustado. El grupo se fija una conversión de caja libre superior al 50% del EBITDA (más de 900 millones) y un pay-out del 40% del beneficio neto, con mejoras de margen por apalancamiento operativo en gastos generales y de venta, eficiencia operativa y sinergias de cartera, mientras la inversión en publicidad y promoción se mantiene en su rango histórico. Puig completará la compra de Isdin, quiere duplicar Uriage en 2032 y llevar la dermocosmética, junto con Apivita, por encima de 1.000 millones de ventas pro forma.",
+      "who": "Grupos españoles y europeos de belleza y moda, sus equipos de finanzas y estrategia, y los proveedores y distribuidores de las marcas de Puig.",
+      "chg": "Puig se compromete públicamente con la conversión de caja y el apalancamiento de los gastos generales, no solo con el crecimiento de ventas, justo el tipo de objetivo que finanzas debe poder seguir cada mes. La integración de Isdin y el crecimiento en dermocosmética suponen más trabajo de consolidación, asignación del precio de compra y seguimiento de sinergias. Para sus competidores, el plan es una referencia de cómo un grupo cotizado español de belleza formula sus objetivos de margen y caja.",
+      "act": [
+       "Comparar el margen EBITDA y la conversión de caja propios con la base de 2025 y los objetivos de Puig para 2032",
+       "Incorporar al informe mensual de gestión los KPI de gastos generales sobre ventas y de conversión de caja",
+       "Preparar una plantilla de seguimiento de sinergias de adquisiciones que separe los costes no recurrentes de los ahorros recurrentes"
+      ],
+      "s": [
+       "FashionUnited · Puig unveils Vision 2032 strategy targeting 8 billion euros in net sales",
+       "https://fashionunited.com/news/business/puig-unveils-vision-2032-strategy-targeting-8-billion-euros-in-net-sales/2026102875435"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "43 · 2026",
+    "d": "25 de octubre de 2026",
+    "items": [
+     {
+      "id": "w43-loreal-9m",
+      "cat": "retail",
+      "t": "L'Oréal vende 35.300 M€ hasta septiembre y ajusta el trimestre por su cambio de sistemas",
+      "what": "El 22 de octubre de 2026 L'Oréal comunicó unas ventas de 35.337,6 millones de euros en los nueve primeros meses de 2026, un 7,7% más en términos reportados y un 6,9% en comparable, con un efecto perímetro del +2,0% y un efecto divisa del -1,2%. En el tercer trimestre vendió 11.561,4 millones, un 11,9% más reportado y un 7,2% en comparable; además, presenta un crecimiento comparable 'ajustado' del 7,7%, que elimina el efecto neto del calendario de su transformación de sistemas (+1,4% en el tercer trimestre de 2026 y -0,9% en el de 2025). Todas las divisiones y regiones crecieron en los nueve meses, y en el tercer trimestre solo retrocedió Latinoamérica (-1,0% en comparable); las marcas de Kering Beauté recién integradas, en especial Creed, se incluyen en L'Oréal Luxe, y el grupo cerró la compra de una participación mayoritaria en la india Innovist y colocó un bono de 2.000 millones en tres tramos.",
+      "who": "Grupos de belleza y moda que comparan su crecimiento y su mix de canales, y cualquier equipo financiero que prepare una migración de ERP o de sistemas capaz de desplazar pedidos de clientes entre trimestres.",
+      "chg": "L'Oréal desglosa como ajuste separado el efecto en ventas del calendario de su transformación de sistemas, un buen precedente cuando una puesta en producción adelanta o retrasa pedidos. Un efecto perímetro de +2,0 puntos y un efecto divisa de -1,2 puntos muestran por qué hay que conciliar con claridad el crecimiento reportado, comparable y a tipo de cambio constante. Las grandes adquisiciones, como Kering Beauté, cambian además las bases comparables de presupuestos y covenants.",
+      "act": [
+       "Estimar cómo puede desplazar ventas y cuentas a cobrar entre trimestres el próximo arranque de ERP o de almacén",
+       "Definir de antemano cómo se explicará cualquier efecto calendario en el reporting de gestión y a los bancos",
+       "Conciliar en el informe mensual de ventas el crecimiento reportado, comparable, de perímetro y de divisa"
+      ],
+      "s": [
+       "L'Oréal (vía GlobeNewswire / finanznachrichten.de) · L'Oréal: Sales at 30 September 2026",
+       "https://www.finanznachrichten.de/nachrichten-2026-10/69911319-l-oreal-sales-at-30-september-2026-399.htm"
+      ]
+     },
+     {
+      "id": "w43-adidas-tariff-refund",
+      "cat": "rep",
+      "t": "Adidas registra una devolución de aranceles de EE. UU. de 200 M€ y eleva su previsión",
+      "what": "El 20 de octubre de 2026 Adidas publicó, mediante información privilegiada (ad hoc), sus cifras preliminares del tercer trimestre: los ingresos crecieron un 9%, hasta un récord de 7.252 millones de euros (un 7% a tipo de cambio constante), el margen bruto mejoró 2,5 puntos, hasta el 54,3%, y el beneficio operativo subió un 37%, hasta 1.008 millones. La compañía indicó que había cobrado la mayor parte de sus reclamaciones de aranceles en EE. UU. y que registró en el trimestre una devolución de unos 200 millones, que apoyó el margen bruto junto con las ventas a precio completo, mientras que las divisas restaron. Adidas prevé ahora un beneficio operativo de unos 2.500 millones en 2026 (frente a unos 2.300 millones antes), después de reinvertir unos 100 millones en el cuarto trimestre, y publicará los resultados completos el 29 de octubre de 2026.",
+      "who": "Importadores de retail, moda y belleza en EE. UU. que hayan solicitado la devolución de aranceles, y sus equipos de control de gestión, fiscalidad y tesorería.",
+      "chg": "Ya tratamos cómo podían reclamarse las devoluciones de aranceles en EE. UU.; la novedad es que una gran marca europea ha cobrado la mayor parte y la ha reconocido en el margen bruto del trimestre. Demuestra que el importe puede ser lo bastante relevante como para cambiar la previsión y el análisis de márgenes. Los equipos financieros necesitan una política clara sobre cuándo se reconoce la reclamación, dónde se presenta y cómo se explica como partida no recurrente.",
+      "act": [
+       "Inventariar todas las reclamaciones de aranceles en EE. UU. con importe, estado y fecha prevista de cobro",
+       "Acordar con los auditores cuándo puede reconocerse la devolución y si una parte corresponde a existencias aún en stock",
+       "Presentar la devolución por separado en los puentes de margen y en los comentarios de gestión"
+      ],
+      "s": [
+       "adidas AG (ad hoc EQS vía WebDisclosure) · adidas reports record results and increases full-year profit outlook",
+       "https://www.webdisclosure.com/press-release/eqs-adhoc-adidas-reports-record-results-and-increases-full-year-profit-outlook-HHzGe8wPa2F"
+      ]
+     },
+     {
+      "id": "w43-be-pillar-two",
+      "cat": "reg",
+      "t": "Bélgica aprueba la ley de DAC9 y da más plazo para la primera declaración del Pilar Dos",
+      "what": "Según informó KPMG el 23 de octubre de 2026, el Parlamento belga aprobó la ley que transpone la DAC9, la directiva europea sobre el intercambio entre Estados miembros de la información del Pilar Dos. La ley amplía el plazo legal de la declaración del impuesto complementario nacional belga (QDMTT) de 11 a 15 meses desde el cierre del ejercicio, o a 18 meses para los ejercicios iniciados a más tardar el 31 de diciembre de 2024. Para el ejercicio natural 2025, la primera declaración vence ahora el 31 de marzo de 2027 en lugar del 30 de noviembre de 2026; la ley entra en vigor con su publicación en el Moniteur belge, prevista en unas dos semanas.",
+      "who": "Grupos con una cifra de negocios consolidada de al menos 750 millones de euros que tengan filiales, tiendas o sucursales en Bélgica, entre ellos muchos grupos españoles y europeos de moda y belleza.",
+      "chg": "El nuevo plazo de 15 meses (18 para los ejercicios iniciados hasta finales de 2024) elimina un vencimiento muy ajustado en noviembre de 2026. Los cuatro meses adicionales deben servir para conciliar los datos belgas del Pilar Dos con los cálculos GloBE del grupo, no para aplazar el trabajo. Con la DAC9, además, la información presentada de forma centralizada se intercambiará con el resto de administraciones tributarias de la UE.",
+      "act": [
+       "Actualizar el calendario de cumplimiento del Pilar Dos con el 31 de marzo de 2027 para la declaración belga de 2025",
+       "Confirmar con el asesor belga qué comunicaciones y declaraciones siguen venciendo en 2026",
+       "Conciliar los datos de la sociedad belga con el cálculo GloBE del grupo antes del cierre contable anual"
+      ],
+      "s": [
+       "KPMG · Belgium: DAC9 law adopted, DTT return filing deadline extended",
+       "https://kpmg.com/us/en/taxnewsflash/news/2026/10/belgium-dac9-dtt-return-filing-deadline-extended.html"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "42 · 2026",
+    "d": "18 de octubre de 2026",
+    "items": [
+     {
+      "id": "w42-esma-ecep",
+      "cat": "rep",
+      "t": "ESMA fija sus prioridades de supervisión para las cuentas anuales de 2026",
+      "what": "El 13 de octubre de 2026 ESMA publicó las prioridades comunes de supervisión (ECEP) para los informes financieros anuales de 2026 de las sociedades cotizadas. En los estados financieros NIIF, las dos prioridades son los riesgos e incertidumbres geopolíticos (análisis de vencimientos de pasivos que incluya arrendamientos y acreedores comerciales, covenants y dispensas, efectivo restringido, valor razonable y activos mantenidos para la venta) y las provisiones por reestructuración y las reestructuraciones de deuda (NIC 37, NIC 19 y la prueba de modificación de la NIIF 9, en la que el test del 10% no basta por sí solo). En el estado de información sobre sostenibilidad, ESMA se centra en el análisis de doble materialidad y en vincular impactos, riesgos y oportunidades con políticas, acciones, objetivos y métricas, con especial atención a E1 y S1; en ESEF, en los errores habituales de etiquetado del estado de cambios en el patrimonio neto. Además, espera que las cuentas de 2026 incluyan información específica sobre el impacto previsto de la NIIF 18, aplicable desde el 1 de enero de 2027.",
+      "who": "Grupos cotizados de retail, moda y belleza que reportan bajo NIIF y ESRS, sus comisiones de auditoría y auditores; para los grupos no cotizados es también una buena lista de lo que mirarán supervisores y auditores.",
+      "chg": "La memoria del cierre exigirá más detalle sobre liquidez, covenants y reestructuraciones, sobre todo si los aranceles, los cierres de tiendas o las refinanciaciones han marcado el ejercicio. El estado de sostenibilidad deberá indicar qué versión de las ESRS se ha aplicado en este año de transición y mostrar el vínculo entre temas materiales y objetivos. La nota sobre el impacto de la NIIF 18 en las cuentas de 2026 ya no puede ser genérica.",
+      "act": [
+       "Rehacer la tabla de vencimientos de la NIIF 7 con flujos no descontados de arrendamientos y acreedores, incluido el confirming",
+       "Revisar las provisiones por reestructuración o cierre de tiendas frente a la NIC 37 y analizar las refinanciaciones con criterios cualitativos de la NIIF 9",
+       "Redactar una nota específica sobre el impacto de la NIIF 18 en las cuentas de 2026: nueva cuenta de resultados y medidas de rendimiento de la dirección"
+      ],
+      "s": [
+       "ESMA · ESMA sets out 2026 European Common Enforcement Priorities",
+       "https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-2026-european-common-enforcement-priorities"
+      ]
+     },
+     {
+      "id": "w42-de-einvoice",
+      "cat": "reg",
+      "t": "Alemania: nueva instrucción del BMF que precisa la factura electrónica B2B",
+      "what": "El 15 de octubre de 2026 el Ministerio Federal de Finanzas alemán (BMF) publicó una nueva instrucción con reglas complementarias sobre la factura electrónica obligatoria en las operaciones entre empresarios establecidos en Alemania, junto con modificaciones del reglamento de aplicación del IVA (UStAE). Aborda las facturas de anticipos, parciales y finales, cómo saber si el cliente es empresario en operaciones masivas, la descripción de la operación, los acuerdos de descuento, las facturas a precio con IVA incluido, la rectificación de facturas, las consecuencias en IVA de los errores de validación de reglas de negocio y el régimen sancionador. Las facturas emitidas hasta el 31 de diciembre de 2026 que cumplan las instrucciones de octubre de 2024 y octubre de 2025, pero no los nuevos requisitos, no se cuestionarán, tampoco a efectos de la deducción del IVA soportado.",
+      "who": "Grupos españoles y europeos con filial o registro de IVA en Alemania que facturan a clientes empresariales alemanes, y sus proveedores de ERP y facturación electrónica.",
+      "chg": "Las reglas alemanas siguen evolucionando mientras corren los periodos transitorios hasta finales de 2027, por lo que conviene revisar plantillas de factura y validaciones antes de 2027. Cuestiones como las operaciones masivas de retail, los descuentos y las facturas con IVA incluido afectan a la facturación diaria en moda y belleza. La instrucción también trata las consecuencias en IVA y técnicas de los errores de reglas de negocio, un elemento útil para definir la política de rechazo de facturas recibidas.",
+      "act": [
+       "Pedir al asesor de IVA alemán que contraste la instrucción del 15 de octubre de 2026 con el formato XRechnung/ZUGFeRD actual",
+       "Revisar cómo genera el ERP las facturas de anticipo, parciales y finales y los abonos a clientes alemanes",
+       "Acordar con cuentas a pagar qué errores de validación justifican rechazar una factura electrónica de proveedor"
+      ],
+      "s": [
+       "PwC Deutschland · BMF: Ergänzende Regelungen zur elektronischen Rechnung",
+       "https://blogs.pwc.de/en/steuern-und-recht/article/257354/bmf-ergaenzende-regelungen-zur-elektronischen-rechnung"
+      ]
+     },
+     {
+      "id": "w42-efrag-agenda",
+      "cat": "esg",
+      "t": "EFRAG consulta su agenda de información sobre sostenibilidad 2027–2029",
+      "what": "El 16 de octubre de 2026 EFRAG abrió una consulta pública sobre su agenda de información sobre sostenibilidad para 2027–2029, una solicitud de opiniones sobre su orientación estratégica y prioridades a partir de mediados de 2027. Pregunta por el equilibrio de sus actividades, el formato del futuro apoyo a la implantación (incluidos el Knowledge Hub y las herramientas digitales), la interoperabilidad, la norma voluntaria y los temas de investigación, teniendo en cuenta la Directiva Ómnibus I y los dos primeros ciclos de reporte. El plazo de respuesta termina el 15 de febrero de 2027 y EFRAG prevé publicar su plan de trabajo 2027–2029 en el segundo trimestre de 2027.",
+      "who": "Empresas que elaboran el estado de información sobre sostenibilidad conforme a las ESRS o aplican la norma voluntaria, incluidos los grupos de retail, moda y belleza y sus equipos de sostenibilidad y finanzas.",
+      "chg": "Es la ocasión para que los preparadores indiquen qué guías de aplicación reducirían de verdad el esfuerzo en el nuevo marco de la Directiva Ómnibus I. Las respuestas orientarán el apoyo que EFRAG ofrezca a partir de mediados de 2027. Responder cuesta poco y puede coordinarse a través de las asociaciones sectoriales.",
+      "act": [
+       "Listar las cuestiones de las ESRS que más esfuerzo exigieron en el último ciclo y convertirlas en peticiones de guía",
+       "Coordinar una respuesta con la asociación sectorial o los auditores antes del 15 de febrero de 2027",
+       "Incluir el plan de trabajo de EFRAG del segundo trimestre de 2027 en el calendario de reporte de sostenibilidad"
+      ],
+      "s": [
+       "EFRAG · EFRAG Launches Public Consultation on Its Sustainability Reporting Agenda for 2027–2029",
+       "https://www.efrag.org/en/news-and-calendar/news/efrag-launches-public-consultation-on-its-sustainability-reporting-agenda-for-20272029"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "41 · 2026",
+    "d": "11 de octubre de 2026",
+    "items": [
+     {
+      "id": "w41-es-einvoice-dates",
+      "cat": "tech",
+      "t": "Factura electrónica B2B en España: publicada la orden; las grandes empresas, el 6/10/2027",
+      "what": "El BOE del lunes 5 de octubre de 2026 publicó la Orden HAC/1028/2026, de 2 de octubre, que regula la Solución Pública de Facturación Electrónica (SPFE) de la AEAT y que entró en vigor el día 6. Con ello empiezan a correr los plazos de la Ley 18/2022 y del Real Decreto 238/2026. Los empresarios y profesionales con un volumen de operaciones superior a 8 millones de euros deberán emitir, remitir y recibir facturas electrónicas e informar del estado y del pago de las facturas desde el 6 de octubre de 2027; el resto, desde el 6 de octubre de 2028, y las personas físicas y entidades en régimen de atribución de rentas deberán informar del estado y pago desde el 6 de octubre de 2029.",
+      "who": "Todas las empresas y profesionales establecidos en España que facturan a otros empresarios, empezando por las empresas con un volumen de operaciones superior a 8 millones de euros.",
+      "chg": "La fecha de inicio ya está fijada: los grandes grupos de retail, moda y belleza disponen de doce meses para que su ERP emita y reciba facturas estructuradas y comunique rechazos y fechas de pago de las facturas de proveedores. La información sobre estado y pago conecta directamente cuentas a pagar con la Administración, por lo que los plazos de pago y las discrepancias quedarán a la vista.",
+      "act": [
+       "Identificar las sociedades que superan el umbral de 8 millones y fijar el 6 de octubre de 2027 en el plan del proyecto",
+       "Decidir entre la solución pública de la AEAT o una plataforma privada y revisar la salida UBL (EN 16931) del ERP",
+       "Diseñar cómo registrará y comunicará cuentas a pagar los rechazos, vencimientos y fechas de pago efectivo"
+      ],
+      "s": [
+       "Agencia Tributaria · Solución Pública de Facturación Electrónica (SPFE)",
+       "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/octubre/7/solucion-publica-facturacion-electronica.html"
+      ]
+     },
+     {
+      "id": "w41-eu-handling-fee",
+      "cat": "reg",
+      "t": "Tasa de gestión de 2 € en envíos de e-commerce importados: guía de la Comisión",
+      "what": "El 7 de octubre de 2026 la DG TAXUD de la Comisión Europea publicó una versión actualizada (fechada el 5 de octubre) de su guía sobre el derecho de aduana temporal de 3 €, que incorpora ya la nueva tasa de gestión de la Unión. La tasa es de 2 € por artículo en las ventas a distancia de bienes importados, con independencia del valor del envío y del régimen de IVA (IOSS o no), y se espera que se aplique desde el 1 de noviembre de 2026, una vez entre en vigor el acto delegado que aún está en fase de examen. El deudor es el declarante, la tasa no es reembolsable, se activa con el código TARIC Y126 en la declaración y forma parte de la base imponible del IVA. A diferencia del derecho de 3 €, no tiene fecha de fin.",
+      "who": "Marcas y retailers que envían pedidos online a consumidores de la UE desde almacenes fuera de la UE, titulares de IOSS, representantes aduaneros y transportistas.",
+      "chg": "Cada artículo vendido a distancia desde fuera de la UE soporta un coste fijo de 2 € además del derecho de 3 € de los envíos de bajo valor, y también se aplica a los envíos de más de 150 €. Como el sistema la calcula por línea de declaración, la forma de declarar los pedidos influye en el importe, y la tasa debe incluirse en el cálculo del IVA.",
+      "act": [
+       "Incorporar la tasa de 2 € al coste en destino y al margen de los envíos desde fuera de la UE a partir del 1 de noviembre",
+       "Acordar con el agente de aduanas o el transportista quién actúa como declarante y cómo se repercute la tasa",
+       "Comprobar que el precio en el checkout y las declaraciones de IVA del IOSS incluyen la tasa cuando se repercuta al cliente"
+      ],
+      "s": [
+       "Comisión Europea · The temporary EUR 3 customs duty and the Union handling fee (guía)",
+       "https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs%20Guidance%20on%20EUR%203%20customs%20duty.pdf"
+      ]
+     },
+     {
+      "id": "w41-eu-tax-blacklist",
+      "cat": "reg",
+      "t": "Lista negra fiscal de la UE: salen Vietnam y Panamá; quedan ocho jurisdicciones",
+      "what": "El 9 de octubre de 2026 el Consejo ECOFIN excluyó a Panamá y a Vietnam del anexo I de la lista de la UE de países y territorios no cooperadores a efectos fiscales. Vietnam, incluido en febrero de 2026, y Panamá, en la lista desde febrero de 2020, han obtenido una nueva revisión del Foro Global de la OCDE y pasan al anexo II hasta que concluya; Belice sale del anexo II. La lista queda formada por Samoa Americana, Anguila, Guam, Palaos, Rusia, Islas Turcas y Caicos, Islas Vírgenes de los Estados Unidos y Vanuatu, y la próxima revisión está prevista para febrero de 2027.",
+      "who": "Grupos con aprovisionamiento, filiales, proveedores o pagos en Vietnam o Panamá, y equipos fiscales que controlan las jurisdicciones de la lista a efectos de reporting.",
+      "chg": "Vietnam es un país clave de aprovisionamiento de textil y calzado, por lo que su salida reduce el escrutinio adicional ligado al anexo I. Sigue vigilado en el anexo II, así que conviene mantenerlo en el mapa de riesgos fiscales hasta que se cierre la nueva revisión.",
+      "act": [
+       "Actualizar la tabla de jurisdicciones listadas en los controles fiscales y de reporting con efectos 9 de octubre",
+       "Revisar contratos, pagos y sociedades en Vietnam y Panamá que se marcaron mientras estaban en la lista",
+       "Agendar la revisión de febrero de 2027 y verificar que la lista nacional española se sigue por separado"
+      ],
+      "s": [
+       "Consejo de la UE · Taxation: Council updates the EU list of non-cooperative jurisdictions for tax purposes",
+       "https://www.consilium.europa.eu/en/press/press-releases/2026/10/09/taxation-council-updates-the-eu-list-of-non-cooperative-jurisdictions-for-tax-purposes/"
+      ]
+     }
+    ]
+   },
+   {
+    "w": "40 · 2026",
+    "d": "4 de octubre de 2026",
+    "items": [
+     {
+      "id": "w40-nike",
+      "cat": "retail",
+      "t": "Nike: ventas −4% en el primer trimestre, más margen por logística y ahorros de 2.500 M$",
+      "what": "El 1 de octubre de 2026 Nike publicó sus resultados del trimestre cerrado el 31 de agosto de 2026: ingresos de 11.200 millones de dólares, un 4% menos en términos reportados y un 5% menos a tipo de cambio constante, con caídas concentradas sobre todo en la Gran China y EMEA. El canal directo (Nike Direct) bajó un 8%, hasta 4.100 millones, mientras que el mayorista se mantuvo prácticamente estable en 6.800 millones (−1%). El margen bruto mejoró 60 puntos básicos, hasta el 42,8%, principalmente por menores costes de almacenaje y logística, y las existencias se redujeron un 3%, hasta 7.800 millones. La compañía prevé una caída de ingresos de un dígito alto en el ejercicio 2027 y aspira a unos ahorros acumulados de cerca de 2.500 millones de dólares hasta el ejercicio 2031 con su programa \"Pace\", que incluye la modernización de la cadena de suministro y una reorganización en tres áreas geográficas.",
+      "who": "Retailers de deporte y moda que compran Nike en el canal mayorista, marcas que comparan sus márgenes y planes de costes con el líder del sector y equipos financieros que preparan el presupuesto de 2027.",
+      "chg": "El trimestre demuestra que el margen puede mejorar aunque caigan las ventas si se reducen los costes logísticos y de estructura: Nike recortó un 6% sus gastos generales mientras aumentaba la inversión en marketing. Para los distribuidores, un canal mayorista estable frente a un canal directo más débil apunta a que la marca seguirá apoyándose en el retail, aunque con un proveedor que prevé menos ingresos en el año y está en plena reestructuración.",
+      "act": [
+       "Revisar el presupuesto de compras y el open-to-buy de Nike para 2027 a la vista de la previsión de menores ingresos de la marca",
+       "Comparar el coste de almacenaje y logística por unidad, la palanca de la mejora de margen de Nike",
+       "Revisar la antigüedad del stock y las provisiones por rebajas en las categorías de deporte antes del cierre del ejercicio"
+      ],
+      "s": [
+       "Nike, Inc. · NIKE, Inc. Reports Fiscal 2027 First Quarter Results",
+       "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-first-quarter-results"
+      ]
+     },
+     {
+      "id": "w40-fr-ereporting",
+      "cat": "reg",
+      "t": "Francia publica sus criterios sobre el e-reporting de ventas B2C, internacionales y cobros",
+      "what": "El 30 de septiembre de 2026 la administración tributaria francesa publicó en el BOFiP sus comentarios sobre la obligación de transmitir datos de transacción y de pago (e-reporting). El e-reporting de transacciones abarca principalmente las ventas a consumidores finales y determinadas operaciones internacionales, tanto de sujetos pasivos establecidos en Francia como, en algunos casos, de no establecidos, y las ventas a particulares se comunican en totales diarios y no factura a factura. Las empresas en el régimen general con declaración mensual envían los datos tres veces al mes (días 1 a 10, 11 a 20 y 21 a fin de mes), y el resto, con periodicidad mensual o bimestral. La obligación se aplica desde el 1 de septiembre de 2026 a grandes empresas, empresas de tamaño intermedio y grupos de IVA, y desde el 1 de septiembre de 2027 a pymes y microempresas.",
+      "who": "Grupos de retail, moda y belleza con filiales o NIF-IVA en Francia que venden al consumidor en tienda u online o realizan ventas transfronterizas.",
+      "chg": "Las reglas que arrancaron en septiembre cuentan ya con criterios oficiales, que concretan cómo agrupar la recaudación de tiendas y e-commerce y con qué periodicidad enviarla. El e-reporting de cobros se aplica cuando el IVA se devenga en el cobro, sobre todo en servicios y anticipos: en las facturas electrónicas, el proveedor actualiza el estado a \"Encaissée\" a través de su plataforma acreditada, y el resto de datos de cobro se envía en XML estructurado.",
+      "act": [
+       "Verificar que los totales diarios B2C enviados desde el TPV y la tienda online cuadran con la declaración de IVA francesa",
+       "Confirmar con la plataforma acreditada francesa el calendario de envíos (tres veces al mes, mensual o bimestral)",
+       "Identificar los servicios y anticipos con devengo en el cobro y acordar cómo se comunicará su cobro"
+      ],
+      "s": [
+       "VATCalc · France new VAT e-reporting guidance following September 2026 launch",
+       "https://www.vatcalc.com/france/france-new-vat-e-reporting-guidance-following-september-2026-launch/"
+      ]
+     },
+     {
+      "id": "w40-digital-euro",
+      "cat": "tech",
+      "t": "Euro digital: el BCE busca comercios para probar tiques y pagos condicionales",
+      "what": "El 28 de septiembre de 2026 el BCE abrió una convocatoria de manifestaciones de interés para una nueva fase de su plataforma de innovación del euro digital. Comercios, proveedores de servicios de pago, fintech y otras entidades pueden participar en una línea de experimentación entre enero y junio de 2027, centrada en tiques electrónicos integrados, pagos con varios pagadores o beneficiarios y pagos condicionales, o en una línea exploratoria sobre temas como los agentes de IA y los micropagos, con talleres en Fráncfort en el primer semestre de 2027. Las solicitudes deben enviarse antes de las 17:00 CET del 9 de noviembre de 2026, y se fomentan las candidaturas conjuntas, por ejemplo de un comercio con su proveedor de pagos.",
+      "who": "Retailers con un volumen elevado de pagos con tarjeta y online, sus proveedores de pago y los equipos de finanzas y tesorería que gestionan comisiones y conciliaciones.",
+      "chg": "El BCE pide a los comercios que ayuden a definir cómo funcionarían los tiques, las devoluciones y los pagos automatizados con el euro digital, algo que afecta al proceso de cobro, a la conciliación y a las comisiones. El propio BCE recuerda que la decisión final de emitirlo solo llegará cuando se apruebe la normativa europea, así que es una oportunidad para anticiparse, no un plazo de cumplimiento.",
+      "act": [
+       "Decidir antes de principios de noviembre si presentar candidatura, solos o junto con el adquirente o proveedor de pagos",
+       "Elegir casos de uso con beneficio para finanzas, como el tique electrónico vinculado al pago o las devoluciones automatizadas",
+       "Implicar a tesorería y a cuentas a cobrar para que las necesidades de conciliación formen parte de la prueba"
+      ],
+      "s": [
+       "Banco Central Europeo · Call for expressions of interest in a new wave of digital euro innovation platform activities",
+       "https://ecb.europa.eu/press/intro/news/html/ecb.mipnews260928.en.html"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

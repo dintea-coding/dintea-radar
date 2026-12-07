@@ -1,0 +1,131 @@
+{
+ "w": "42 · 2026",
+ "d_en": "18 October 2026",
+ "d_es": "18 de octubre de 2026",
+ "en": [
+  {
+   "id": "w42-esma-ecep",
+   "cat": "rep",
+   "t": "ESMA sets its 2026 enforcement priorities for annual reports",
+   "what": "On 13 October 2026 ESMA published its European Common Enforcement Priorities for 2026 annual financial reports of listed issuers. For IFRS financial statements the two priorities are geopolitical risks and uncertainties (liquidity maturity analysis including leases and trade payables, covenants and waivers, restricted cash, fair value and held-for-sale assets) and restructuring provisions and debt restructuring (IAS 37, IAS 19 and the IFRS 9 modification test, where the 10% test alone is not enough). For sustainability statements ESMA focuses on the double materiality assessment and on linking impacts, risks and opportunities to policies, actions, targets and metrics, with E1 and S1 in the spotlight; for ESEF it targets common tagging errors in the statement of changes in equity. ESMA also expects entity-specific disclosure in 2026 accounts of the expected impact of IFRS 18, which applies from 1 January 2027.",
+   "who": "Listed retail, fashion and beauty groups reporting under IFRS and ESRS, their audit committees and auditors; unlisted groups also find a useful checklist of what enforcers and auditors will look at.",
+   "chg": "Year-end notes need more granular liquidity, covenant and restructuring disclosures, especially where tariffs, store closures or refinancing affected the year. Sustainability statements must state which ESRS version was applied in this transitional year and show the link between material topics and targets. The IFRS 18 impact note in the 2026 accounts can no longer be generic.",
+   "act": [
+    "Rebuild the IFRS 7 maturity table with undiscounted flows for leases and trade payables, including supplier finance",
+    "Review any restructuring or store-closure provisions against IAS 37 and test refinancings with qualitative IFRS 9 factors",
+    "Draft an entity-specific IFRS 18 impact note for the 2026 accounts, covering the new income statement and management performance measures"
+   ],
+   "s": [
+    "ESMA · ESMA sets out 2026 European Common Enforcement Priorities",
+    "https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-2026-european-common-enforcement-priorities"
+   ]
+  },
+  {
+   "id": "w42-de-einvoice",
+   "cat": "reg",
+   "t": "Germany: new BMF letter fine-tunes the mandatory B2B e-invoice",
+   "what": "On 15 October 2026 the German Federal Ministry of Finance (BMF) issued a further letter with supplementary rules on the mandatory e-invoice for supplies between domestic businesses, together with amendments to the VAT Application Decree (UStAE). It covers advance, partial and final invoices, how to know whether the customer is a business in mass transactions, the description of the supply, discount agreements, gross-price invoices, invoice corrections, the VAT consequences of business-rule validation errors and penalties. Invoices issued up to 31 December 2026 that meet the BMF letters of October 2024 and October 2025 but not the new requirements will not be challenged, including for input VAT deduction.",
+   "who": "Spanish and other EU groups with a German entity or German VAT registration that invoice German business customers, and their ERP and e-invoicing providers.",
+   "chg": "Germany's e-invoicing rules keep moving while the transitional periods run until the end of 2027, so invoice templates and validation logic need a fresh review before 2027. Topics such as retail mass transactions, discounts and gross-price invoices touch everyday billing in fashion and beauty. The letter also addresses the VAT and technical consequences of business-rule errors, a useful input for a rejection policy on incoming invoices.",
+   "act": [
+    "Have the German VAT adviser map the 15 October 2026 letter against current XRechnung/ZUGFeRD output",
+    "Check how advance, partial and final invoices and credit notes are generated for German customers in the ERP",
+    "Agree with AP a rule for which validation errors justify rejecting a supplier e-invoice"
+   ],
+   "s": [
+    "PwC Deutschland · BMF: Ergänzende Regelungen zur elektronischen Rechnung",
+    "https://blogs.pwc.de/en/steuern-und-recht/article/257354/bmf-ergaenzende-regelungen-zur-elektronischen-rechnung"
+   ]
+  },
+  {
+   "id": "w42-efrag-agenda",
+   "cat": "esg",
+   "t": "EFRAG asks for views on its 2027–2029 sustainability reporting agenda",
+   "what": "On 16 October 2026 EFRAG launched a public consultation on its sustainability reporting agenda for 2027–2029, a request for input on its strategic direction and priorities from mid-2027. It asks about the balance of its activities, the shape of future implementation support (including the Knowledge Hub and digital tools), interoperability, the voluntary reporting standard and research topics, taking into account the Omnibus I Directive and the first two reporting cycles. Responses are due by 15 February 2027, and EFRAG expects to publish its 2027–2029 work plan in the second quarter of 2027.",
+   "who": "Companies preparing ESRS sustainability statements or using the voluntary standard, including retail, fashion and beauty groups and their sustainability and finance teams.",
+   "chg": "This is the chance for preparers to say which implementation guidance would actually reduce reporting effort under the Omnibus I framework. The feedback will shape the support EFRAG offers from mid-2027 onwards. Answering the consultation is cheap and can be coordinated through sector associations.",
+   "act": [
+    "List the ESRS questions that caused most effort in the last cycle and turn them into guidance requests",
+    "Coordinate a response with your sector association or auditors before 15 February 2027",
+    "Add the Q2 2027 EFRAG work plan to the sustainability reporting calendar"
+   ],
+   "s": [
+    "EFRAG · EFRAG Launches Public Consultation on Its Sustainability Reporting Agenda for 2027–2029",
+    "https://www.efrag.org/en/news-and-calendar/news/efrag-launches-public-consultation-on-its-sustainability-reporting-agenda-for-20272029"
+   ]
+  }
+ ],
+ "es": [
+  {
+   "id": "w42-esma-ecep",
+   "cat": "rep",
+   "t": "ESMA fija sus prioridades de supervisión para las cuentas anuales de 2026",
+   "what": "El 13 de octubre de 2026 ESMA publicó las prioridades comunes de supervisión (ECEP) para los informes financieros anuales de 2026 de las sociedades cotizadas. En los estados financieros NIIF, las dos prioridades son los riesgos e incertidumbres geopolíticos (análisis de vencimientos de pasivos que incluya arrendamientos y acreedores comerciales, covenants y dispensas, efectivo restringido, valor razonable y activos mantenidos para la venta) y las provisiones por reestructuración y las reestructuraciones de deuda (NIC 37, NIC 19 y la prueba de modificación de la NIIF 9, en la que el test del 10% no basta por sí solo). En el estado de información sobre sostenibilidad, ESMA se centra en el análisis de doble materialidad y en vincular impactos, riesgos y oportunidades con políticas, acciones, objetivos y métricas, con especial atención a E1 y S1; en ESEF, en los errores habituales de etiquetado del estado de cambios en el patrimonio neto. Además, espera que las cuentas de 2026 incluyan información específica sobre el impacto previsto de la NIIF 18, aplicable desde el 1 de enero de 2027.",
+   "who": "Grupos cotizados de retail, moda y belleza que reportan bajo NIIF y ESRS, sus comisiones de auditoría y auditores; para los grupos no cotizados es también una buena lista de lo que mirarán supervisores y auditores.",
+   "chg": "La memoria del cierre exigirá más detalle sobre liquidez, covenants y reestructuraciones, sobre todo si los aranceles, los cierres de tiendas o las refinanciaciones han marcado el ejercicio. El estado de sostenibilidad deberá indicar qué versión de las ESRS se ha aplicado en este año de transición y mostrar el vínculo entre temas materiales y objetivos. La nota sobre el impacto de la NIIF 18 en las cuentas de 2026 ya no puede ser genérica.",
+   "act": [
+    "Rehacer la tabla de vencimientos de la NIIF 7 con flujos no descontados de arrendamientos y acreedores, incluido el confirming",
+    "Revisar las provisiones por reestructuración o cierre de tiendas frente a la NIC 37 y analizar las refinanciaciones con criterios cualitativos de la NIIF 9",
+    "Redactar una nota específica sobre el impacto de la NIIF 18 en las cuentas de 2026: nueva cuenta de resultados y medidas de rendimiento de la dirección"
+   ],
+   "s": [
+    "ESMA · ESMA sets out 2026 European Common Enforcement Priorities",
+    "https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-2026-european-common-enforcement-priorities"
+   ]
+  },
+  {
+   "id": "w42-de-einvoice",
+   "cat": "reg",
+   "t": "Alemania: nueva instrucción del BMF que precisa la factura electrónica B2B",
+   "what": "El 15 de octubre de 2026 el Ministerio Federal de Finanzas alemán (BMF) publicó una nueva instrucción con reglas complementarias sobre la factura electrónica obligatoria en las operaciones entre empresarios establecidos en Alemania, junto con modificaciones del reglamento de aplicación del IVA (UStAE). Aborda las facturas de anticipos, parciales y finales, cómo saber si el cliente es empresario en operaciones masivas, la descripción de la operación, los acuerdos de descuento, las facturas a precio con IVA incluido, la rectificación de facturas, las consecuencias en IVA de los errores de validación de reglas de negocio y el régimen sancionador. Las facturas emitidas hasta el 31 de diciembre de 2026 que cumplan las instrucciones de octubre de 2024 y octubre de 2025, pero no los nuevos requisitos, no se cuestionarán, tampoco a efectos de la deducción del IVA soportado.",
+   "who": "Grupos españoles y europeos con filial o registro de IVA en Alemania que facturan a clientes empresariales alemanes, y sus proveedores de ERP y facturación electrónica.",
+   "chg": "Las reglas alemanas siguen evolucionando mientras corren los periodos transitorios hasta finales de 2027, por lo que conviene revisar plantillas de factura y validaciones antes de 2027. Cuestiones como las operaciones masivas de retail, los descuentos y las facturas con IVA incluido afectan a la facturación diaria en moda y belleza. La instrucción también trata las consecuencias en IVA y técnicas de los errores de reglas de negocio, un elemento útil para definir la política de rechazo de facturas recibidas.",
+   "act": [
+    "Pedir al asesor de IVA alemán que contraste la instrucción del 15 de octubre de 2026 con el formato XRechnung/ZUGFeRD actual",
+    "Revisar cómo genera el ERP las facturas de anticipo, parciales y finales y los abonos a clientes alemanes",
+    "Acordar con cuentas a pagar qué errores de validación justifican rechazar una factura electrónica de proveedor"
+   ],
+   "s": [
+    "PwC Deutschland · BMF: Ergänzende Regelungen zur elektronischen Rechnung",
+    "https://blogs.pwc.de/en/steuern-und-recht/article/257354/bmf-ergaenzende-regelungen-zur-elektronischen-rechnung"
+   ]
+  },
+  {
+   "id": "w42-efrag-agenda",
+   "cat": "esg",
+   "t": "EFRAG consulta su agenda de información sobre sostenibilidad 2027–2029",
+   "what": "El 16 de octubre de 2026 EFRAG abrió una consulta pública sobre su agenda de información sobre sostenibilidad para 2027–2029, una solicitud de opiniones sobre su orientación estratégica y prioridades a partir de mediados de 2027. Pregunta por el equilibrio de sus actividades, el formato del futuro apoyo a la implantación (incluidos el Knowledge Hub y las herramientas digitales), la interoperabilidad, la norma voluntaria y los temas de investigación, teniendo en cuenta la Directiva Ómnibus I y los dos primeros ciclos de reporte. El plazo de respuesta termina el 15 de febrero de 2027 y EFRAG prevé publicar su plan de trabajo 2027–2029 en el segundo trimestre de 2027.",
+   "who": "Empresas que elaboran el estado de información sobre sostenibilidad conforme a las ESRS o aplican la norma voluntaria, incluidos los grupos de retail, moda y belleza y sus equipos de sostenibilidad y finanzas.",
+   "chg": "Es la ocasión para que los preparadores indiquen qué guías de aplicación reducirían de verdad el esfuerzo en el nuevo marco de la Directiva Ómnibus I. Las respuestas orientarán el apoyo que EFRAG ofrezca a partir de mediados de 2027. Responder cuesta poco y puede coordinarse a través de las asociaciones sectoriales.",
+   "act": [
+    "Listar las cuestiones de las ESRS que más esfuerzo exigieron en el último ciclo y convertirlas en peticiones de guía",
+    "Coordinar una respuesta con la asociación sectorial o los auditores antes del 15 de febrero de 2027",
+    "Incluir el plan de trabajo de EFRAG del segundo trimestre de 2027 en el calendario de reporte de sostenibilidad"
+   ],
+   "s": [
+    "EFRAG · EFRAG Launches Public Consultation on Its Sustainability Reporting Agenda for 2027–2029",
+    "https://www.efrag.org/en/news-and-calendar/news/efrag-launches-public-consultation-on-its-sustainability-reporting-agenda-for-20272029"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "w42-esma-ecep",
+   "url": "https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-2026-european-common-enforcement-priorities",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w42-de-einvoice",
+   "url": "https://blogs.pwc.de/en/steuern-und-recht/article/257354/bmf-ergaenzende-regelungen-zur-elektronischen-rechnung",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w42-efrag-agenda",
+   "url": "https://www.efrag.org/en/news-and-calendar/news/efrag-launches-public-consultation-on-its-sustainability-reporting-agenda-for-20272029",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  }
+ ]
+}

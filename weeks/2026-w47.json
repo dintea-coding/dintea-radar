@@ -1,0 +1,131 @@
+{
+ "w": "47 · 2026",
+ "d_en": "22 November 2026",
+ "d_es": "22 de noviembre de 2026",
+ "en": [
+  {
+   "id": "w47-es-pay-transparency",
+   "cat": "reg",
+   "t": "Spain transposes the EU Pay Transparency Directive: pay in job ads, data requests, reports",
+   "what": "Royal Decree-law 39/2026 of 17 November, published in the BOE on 18 November and in force from 19 November 2026, completes Spain's transposition of Directive (EU) 2019/1152 on transparent working conditions and transposes Directive (EU) 2023/970 on pay transparency. Job offers must state the starting pay and employers may not ask candidates about their pay history; employees (and former employees for one year) can request in writing their own pay and the average pay by sex for the same work or work of equal value, with a reply due within two months. All companies must keep a pay register covering the whole workforce for four years, companies with 50 or more employees must report gender pay gap data to a new monitoring commission, and the first reports are due before 8 June 2027 for companies with 150 or more workers and before 8 June 2031 for those with 50 to 149. The decree also caps probation periods and makes breaches of the pay register and reporting duties serious infractions.",
+   "who": "Every employer in Spain, with the heaviest impact on store-based retail, fashion and beauty groups with large, multi-site workforces and many job ads.",
+   "chg": "Payroll, HR and finance need consistent pay data by role and sex that can be produced on request within two months and reported annually or every three years depending on size. Recruitment templates and job portals must show starting pay from now on. Companies with 150 or more employees in Spain must send their first report before 8 June 2027, so the pay data model should be ready by the 2026 year-end.",
+   "act": [
+    "Check that the payroll system can produce average pay by sex for comparable roles within two months",
+    "Update job-ad templates to state starting pay and remove pay-history questions",
+    "Plan the first pay gap report (150+ employees: before 8 June 2027) with HR and the auditors"
+   ],
+   "s": [
+    "BOE · Real Decreto-ley 39/2026, de 17 de noviembre",
+    "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24121.pdf"
+   ]
+  },
+  {
+   "id": "w47-es-smi-irpf",
+   "cat": "reg",
+   "t": "Spain: new IRPF deduction for 2027 minimum-wage earners changes payroll withholding",
+   "what": "Royal Decree-law 38/2026 of 17 November, published in the BOE on 18 November 2026, creates an IRPF deduction from 1 January 2027 so that employees earning the 2027 minimum wage (€18,004 a year) pay no income tax. The deduction is €1,033.58 a year for employment income up to €18,004 and tapers by 0.2 times the excess, reaching zero at €23,171.89, provided other non-exempt income does not exceed €6,500. The IRPF Regulation (article 85) is amended so that the withholding amount is reduced by the same figures, without becoming negative. The decree-law also updates 2027 advance payments to regions and local authorities because the 2027 State Budget has not been approved.",
+   "who": "Spanish employers with staff on or near the minimum wage, typically store, logistics and part-time teams in retail, fashion and beauty, and their payroll providers.",
+   "chg": "Withholding tables for January 2027 payroll must include the new reduction for annual pay below €23,171.89, so payroll software needs an update before the first 2027 run. Net pay for affected employees rises, which matters for communication and for the 2027 salary review. The minimum wage figure of €18,004 also feeds pay floors in collective agreements and staff cost budgets.",
+   "act": [
+    "Ask the payroll provider to confirm the January 2027 withholding update under the new article 85.3 RIRPF",
+    "Identify employees with expected 2027 employment income below €23,171.89",
+    "Update the 2027 staff cost budget with the €18,004 minimum wage"
+   ],
+   "s": [
+    "BOE · Real Decreto-ley 38/2026, de 17 de noviembre",
+    "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24120.pdf"
+   ]
+  },
+  {
+   "id": "w47-adolfo-dominguez-h1",
+   "cat": "retail",
+   "t": "Adolfo Domínguez: H1 sales down 11.4% as it cuts promotions and outlets to go premium",
+   "what": "On 19 November 2026 Adolfo Domínguez reported its first half (1 March to 31 August 2026): sales of €57.62 million, down 11.4%, EBITDA of €8.05 million, down 3%, EBIT of €339,000 and a net loss of €1.16 million against a €79,000 profit a year earlier. Management links the fall to a deliberate shift to a premium model with fewer promotions, optimised purchasing and a smaller outlet channel; sales fell 11% in full-price stores, 12% online and 15% in outlets, and by 14% in Spain, while international sales reached a record 44.4% of the total. The group ended the half with 375 points of sale, four fewer, and stopped publishing quarterly results in July 2026.",
+   "who": "Spanish mid-size fashion groups weighing full-price versus outlet strategies, and their lenders and auditors.",
+   "chg": "Accepting lower sales for better full-price mix only pays off if gross margin rises faster than fixed store and concession costs are absorbed, which shows up first at EBIT level. Fewer promotions and outlet sales change inventory ageing and the timing of write-downs. Ending quarterly reporting puts more weight on clear half-year and annual explanations of the strategy.",
+   "act": [
+    "Model the margin and EBIT trade-off of cutting promotions and outlet volume",
+    "Review inventory ageing and obsolescence provisions under a lower-markdown policy",
+    "Track sales, margin and store counts by channel and region in the monthly pack"
+   ],
+   "s": [
+    "FashionUnited · Adolfo Domínguez swings to loss as first-half sales fall 11.4 percent",
+    "https://fashionunited.com/news/business/adolfo-dominguez-swings-to-loss-as-first-half-sales-fall-11-4-percent/2026111975862"
+   ]
+  }
+ ],
+ "es": [
+  {
+   "id": "w47-es-pay-transparency",
+   "cat": "reg",
+   "t": "España transpone la directiva de transparencia retributiva: salario en ofertas e informes",
+   "what": "El Real Decreto-ley 39/2026, de 17 de noviembre, publicado en el BOE el 18 de noviembre y en vigor desde el 19 de noviembre de 2026, completa la transposición de la Directiva (UE) 2019/1152 sobre condiciones laborales transparentes y transpone la Directiva (UE) 2023/970 de transparencia retributiva. Las ofertas de empleo deberán indicar la retribución inicial y no se podrá preguntar a los candidatos por su historial salarial; los trabajadores (y los extrabajadores durante un año) podrán pedir por escrito su retribución y la retribución media por sexo de quienes realizan un trabajo igual o de igual valor, con un plazo máximo de respuesta de dos meses. Todas las empresas deberán llevar un registro retributivo de toda la plantilla y conservarlo cuatro años, las de 50 o más trabajadores deberán comunicar los datos de brecha salarial a una nueva comisión de seguimiento, y el primer envío vence antes del 8 de junio de 2027 para las de 150 o más trabajadores y antes del 8 de junio de 2031 para las de 50 a 149. El texto limita además los periodos de prueba y tipifica como graves los incumplimientos del registro y de la comunicación de datos.",
+   "who": "Todos los empleadores en España, con especial impacto en los grupos de retail, moda y belleza con plantillas numerosas repartidas en tiendas y muchas ofertas de empleo.",
+   "chg": "Nóminas, RR. HH. y finanzas necesitarán datos retributivos coherentes por puesto y sexo, que puedan facilitarse a petición en dos meses y comunicarse anualmente o cada tres años según el tamaño. Las plantillas de ofertas y los portales de empleo deben mostrar ya la retribución inicial. Las empresas con 150 o más trabajadores en España deben enviar el primer informe antes del 8 de junio de 2027, por lo que conviene tener listo el modelo de datos retributivos para el cierre de este ejercicio.",
+   "act": [
+    "Comprobar que el sistema de nóminas puede obtener la retribución media por sexo de puestos de igual valor en dos meses",
+    "Actualizar las plantillas de ofertas con la retribución inicial y eliminar preguntas sobre salarios anteriores",
+    "Planificar con RR. HH. y auditores el primer informe de brecha (150+ trabajadores: antes del 8 de junio de 2027)"
+   ],
+   "s": [
+    "BOE · Real Decreto-ley 39/2026, de 17 de noviembre",
+    "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24121.pdf"
+   ]
+  },
+  {
+   "id": "w47-es-smi-irpf",
+   "cat": "reg",
+   "t": "Nueva deducción en el IRPF para el SMI de 2027: cambian las retenciones en nómina",
+   "what": "El Real Decreto-ley 38/2026, de 17 de noviembre, publicado en el BOE el 18 de noviembre de 2026, crea una deducción en el IRPF desde el 1 de enero de 2027 para que quienes cobren el salario mínimo de 2027 (18.004 € anuales) no tributen. La deducción es de 1.033,58 € anuales para rendimientos del trabajo de hasta 18.004 € y se reduce en 0,2 veces el exceso hasta desaparecer en 23.171,89 €, siempre que las demás rentas no exentas no superen 6.500 €. Se modifica el artículo 85 del Reglamento del IRPF para que la cuota de retención se reduzca en los mismos importes, sin que pueda resultar negativa. El real decreto-ley actualiza también las entregas a cuenta de 2027 a comunidades autónomas y entidades locales, al no haberse aprobado los Presupuestos Generales del Estado para 2027.",
+   "who": "Empresas en España con personal en el salario mínimo o cerca de él, habitualmente equipos de tienda, logística y jornada parcial en retail, moda y belleza, y sus proveedores de nóminas.",
+   "chg": "El cálculo de retenciones de la nómina de enero de 2027 debe incorporar la nueva reducción para retribuciones anuales inferiores a 23.171,89 €, por lo que el software de nóminas debe actualizarse antes del primer proceso de 2027. El salario neto de los afectados sube, algo relevante para la comunicación interna y la revisión salarial de 2027. La cifra de 18.004 € del SMI también condiciona mínimos de convenio y el presupuesto de gastos de personal.",
+   "act": [
+    "Pedir al proveedor de nóminas que confirme la actualización de retenciones de enero de 2027 según el nuevo artículo 85.3 del RIRPF",
+    "Identificar a los empleados con rendimientos del trabajo previstos para 2027 inferiores a 23.171,89 €",
+    "Actualizar el presupuesto de gastos de personal de 2027 con el SMI de 18.004 €"
+   ],
+   "s": [
+    "BOE · Real Decreto-ley 38/2026, de 17 de noviembre",
+    "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24120.pdf"
+   ]
+  },
+  {
+   "id": "w47-adolfo-dominguez-h1",
+   "cat": "retail",
+   "t": "Adolfo Domínguez vende un 11,4% menos en el semestre al recortar promociones y outlets",
+   "what": "El 19 de noviembre de 2026 Adolfo Domínguez presentó su primer semestre (1 de marzo a 31 de agosto de 2026): ventas de 57,62 millones de euros (-11,4%), EBITDA de 8,05 millones (-3%), EBIT de 339.000 euros y unas pérdidas netas de 1,16 millones frente a un beneficio de 79.000 euros un año antes. La dirección atribuye la caída a un giro deliberado hacia un modelo premium, con menos promociones, compras optimizadas y menor peso del outlet; las ventas bajaron un 11% en tiendas a precio completo, un 12% online y un 15% en outlets, y un 14% en España, mientras que el negocio internacional alcanzó un récord del 44,4% del total. El grupo cerró el semestre con 375 puntos de venta, cuatro menos, y dejó de publicar resultados trimestrales en julio de 2026.",
+   "who": "Grupos españoles de moda de tamaño medio que valoran el equilibrio entre venta a precio completo y outlet, y sus financiadores y auditores.",
+   "chg": "Aceptar menos ventas a cambio de un mejor mix a precio completo solo compensa si el margen bruto sube más deprisa de lo que se diluyen los costes fijos de tiendas y concesiones, algo que se ve primero en el EBIT. Menos promociones y menos outlet cambian la antigüedad del stock y el calendario de las correcciones de valor de existencias. Al dejar de publicar resultados trimestrales, gana peso explicar bien la estrategia en los informes semestrales y anuales.",
+   "act": [
+    "Modelizar el efecto en margen y EBIT de reducir promociones y volumen de outlet",
+    "Revisar la antigüedad del stock y las provisiones por obsolescencia con una política de menos rebajas",
+    "Seguir ventas, margen y número de tiendas por canal y región en el reporting mensual"
+   ],
+   "s": [
+    "FashionUnited · Adolfo Domínguez swings to loss as first-half sales fall 11.4 percent",
+    "https://fashionunited.com/news/business/adolfo-dominguez-swings-to-loss-as-first-half-sales-fall-11-4-percent/2026111975862"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "w47-es-pay-transparency",
+   "url": "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24121.pdf",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w47-es-smi-irpf",
+   "url": "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24120.pdf",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "w47-adolfo-dominguez-h1",
+   "url": "https://fashionunited.com/news/business/adolfo-dominguez-swings-to-loss-as-first-half-sales-fall-11-4-percent/2026111975862",
+   "fact": "Semana importada de la web (assets/radar.json); verificada cuando se publicó.",
+   "checked": "2026-11-28"
+  }
+ ]
+}
