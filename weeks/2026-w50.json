@@ -1,0 +1,131 @@
+{
+ "w": "50 · 2026",
+ "d_en": "13 December 2026",
+ "d_es": "13 de diciembre de 2026",
+ "en": [
+  {
+   "id": "w50-ias37-final",
+   "cat": "rep",
+   "t": "IASB will finalise IAS 37 amendments on provisions, effective from 1 January 2029",
+   "what": "On 9 December 2026 the IASB announced that, at its December meeting, it decided to finalise targeted amendments to IAS 37 Provisions, Contingent Liabilities and Contingent Assets, following the Exposure Draft Provisions—Targeted Improvements published in November 2024. The amendments improve the requirements for when a company recognises a provision, the costs it includes when measuring a provision and the discount rate it uses to calculate the present value of future expenditure. In response to feedback, the IASB has also added application requirements for levies. The amendments will apply to annual reporting periods beginning on or after 1 January 2029, with early application permitted. The balloting process starts now and the IASB expects to issue the final amendments in the second quarter of 2027.",
+   "who": "Retail, fashion and beauty groups reporting under IFRS with provisions for store restoration, onerous contracts, litigation or levies.",
+   "chg": "Nothing changes for 2026 or 2027 year-ends, but the recognition timing, the costs included and the discount rate of every provision may change from 2029. Levies, which retailers often recognise under the current IFRIC 21 approach, get specific application requirements. Finance teams should know which provisions are sensitive to the new rules before the final text arrives in 2027.",
+   "act": [
+    "List material provisions and levies with their current recognition trigger, cost basis and discount rate",
+    "Read the final amendments when issued in Q2 2027 and assess the 2029 impact",
+    "Tell auditors and the audit committee about the timetable and any early-application decision"
+   ],
+   "s": [
+    "IFRS Foundation · IASB decision from the December 2026 meeting",
+    "https://www.ifrs.org/news-and-events/news/2026/12/iasb-decision-from-the-december-2026-meeting/"
+   ]
+  },
+  {
+   "id": "w50-dac-recast",
+   "cat": "reg",
+   "t": "EU ministers agree DAC recast: no DAC6 reporting for Pillar Two groups from 2029",
+   "what": "On 11 December 2026 the ECOFIN Council reached a general approach on the recast of the Directive on Administrative Cooperation (DAC), proposed by the Commission on 24 June 2026 as part of a tax simplification package. The recast consolidates the eight amendments to the 2011 Directive into one text and removes low-value reporting and notification duties; the Commission estimates savings for businesses of around €1.2bn a year. From 1 January 2029 until 1 January 2035, companies in Pillar Two multinational groups will be exempt from reporting cross-border tax arrangements (around 4,000 companies, about €400m a year), and reporting under hallmark A ends. From 1 January 2030 a single notification will cover country-by-country and Pillar Two reporting, and the threshold for reporting online sales of goods via digital platforms rises. The European Parliament's opinion is expected in the first half of 2027, after which the Council can formally adopt the Directive.",
+   "who": "EU multinational retail, fashion and beauty groups in scope of Pillar Two, their tax teams and the online marketplaces they operate or sell through.",
+   "chg": "DAC6 analysis of cross-border arrangements, entity-by-entity CbCR notifications and part of the platform reporting should shrink, but only from 2029–2030: until then current obligations, including DAC6 and the first Pillar Two returns, apply in full. Tax compliance calendars, adviser fees and tax-tech budgets for 2028 onwards can be reviewed.",
+   "act": [
+    "Keep DAC6, CbCR and DAC7 reporting unchanged until the new dates apply",
+    "Map which group entities would benefit from the Pillar Two exemption and the single notification",
+    "Follow the Parliament opinion and formal adoption in 2027 before changing processes"
+   ],
+   "s": [
+    "European Commission · Commission welcomes Council agreement on the recast of the Directive on Administrative Cooperation (DAC)",
+    "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en"
+   ]
+  },
+  {
+   "id": "w50-douglas-fy",
+   "cat": "retail",
+   "t": "Douglas sells €4.60bn (+0.6%) but adjusted EBITDA falls 9.6%; guides on EBIT margin",
+   "what": "On 9 December 2026 Douglas, Europe's leading premium beauty retailer, reported its results for FY 2025/26 (October 2025 to September 2026). Group sales rose 0.6% to €4.60bn (−1.5% like-for-like): stores fell 0.2% to €3.07bn (−3.7% LFL) and e-commerce grew 2.4% to €1.54bn, 33.3% of sales. Adjusted EBITDA fell 9.6% to €694.8m, a 15.1% margin (16.8% the year before); adjusted EBIT fell 24.8% to €302.8m and adjusted net income 39.6% to €122.6m, while reported net income was −€15.4m. Free cash flow rose 3.0% to €474.6m, helped by working capital, and net leverage was 3.1x (2.3x before IFRS 16). For FY 2026/27 Douglas expects sales growth of 0% to 3%, an adjusted EBIT margin of 3.5% to 6.0% (its new guidance metric) and net leverage of 3.0x to 3.5x. New CEO Jean-Marc Bellaiche, in post since 1 November 2026, will present a strategy update in Q2 2027.",
+   "who": "CFOs and controllers of beauty and specialty retail groups, and brands selling through Douglas, that benchmark margins, channel mix and leverage.",
+   "chg": "Douglas shows the margin pressure of flat sales and price competition in premium beauty: sales held but adjusted EBITDA fell almost 10%. Guiding on adjusted EBIT margin from now on, which captures store-network depreciation, is a reminder that EBITDA flatters store-heavy models; strong working capital kept cash generation up despite lower earnings.",
+   "act": [
+    "Benchmark LFL, e-commerce share and adjusted EBITDA and EBIT margins against Douglas",
+    "Check whether your own KPIs and covenants rely on EBITDA before IFRS 16 or after it",
+    "Review trade terms and credit exposure if Douglas is a key customer"
+   ],
+   "s": [
+    "DOUGLAS Group (EQS) · DOUGLAS Group closes FY 2025/26 in line with guidance – E-Commerce is gaining momentum",
+    "https://www.tradingview.com/news/eqs:1e4aed5b7094b:0-douglas-group-closes-fy-2025-26-in-line-with-guidance-e-commerce-is-gaining-momentum/"
+   ]
+  }
+ ],
+ "es": [
+  {
+   "id": "w50-ias37-final",
+   "cat": "rep",
+   "t": "El IASB aprobará las modificaciones de la NIC 37 sobre provisiones, aplicables en 2029",
+   "what": "El 9 de diciembre de 2026, el IASB anunció que en su reunión de diciembre decidió aprobar con carácter definitivo las modificaciones puntuales de la NIC 37 Provisiones, pasivos contingentes y activos contingentes, tras el proyecto de norma Provisions—Targeted Improvements publicado en noviembre de 2024. Las modificaciones mejoran los requisitos sobre cuándo debe reconocerse una provisión, qué costes se incluyen en su valoración y qué tipo de descuento se utiliza para calcular el valor actual de los desembolsos futuros. A raíz de los comentarios recibidos, el IASB ha añadido además requisitos de aplicación para los gravámenes. Las modificaciones se aplicarán a los ejercicios anuales que comiencen a partir del 1 de enero de 2029 y se permite su aplicación anticipada. Se inicia ahora el proceso de votación y el IASB prevé publicar el texto definitivo en el segundo trimestre de 2027.",
+   "who": "Grupos de retail, moda y belleza que aplican NIIF con provisiones por desmantelamiento de tiendas, contratos onerosos, litigios o gravámenes.",
+   "chg": "No cambia nada en los cierres de 2026 y 2027, pero desde 2029 puede variar el momento de reconocimiento, los costes incluidos y el tipo de descuento de cada provisión. Los gravámenes, que hoy se reconocen según la CINIIF 21, tendrán requisitos de aplicación específicos. Conviene saber qué provisiones son sensibles al cambio antes de que llegue el texto definitivo en 2027.",
+   "act": [
+    "Inventariar las provisiones y gravámenes significativos con su hecho generador, base de costes y tipo de descuento actuales",
+    "Analizar el texto definitivo cuando se publique en el segundo trimestre de 2027 y estimar el impacto en 2029",
+    "Informar al auditor y a la comisión de auditoría del calendario y de una posible aplicación anticipada"
+   ],
+   "s": [
+    "IFRS Foundation · IASB decision from the December 2026 meeting",
+    "https://www.ifrs.org/news-and-events/news/2026/12/iasb-decision-from-the-december-2026-meeting/"
+   ]
+  },
+  {
+   "id": "w50-dac-recast",
+   "cat": "reg",
+   "t": "El ECOFIN pacta refundir la DAC: sin DAC6 para los grupos del Pilar Dos desde 2029",
+   "what": "El 11 de diciembre de 2026, el Consejo ECOFIN alcanzó una orientación general sobre la refundición de la Directiva de cooperación administrativa en el ámbito de la fiscalidad (DAC), que la Comisión propuso el 24 de junio de 2026 dentro de un paquete de simplificación fiscal. La refundición integra en un único texto las ocho modificaciones de la Directiva de 2011 y suprime obligaciones de información y notificación de escaso valor; la Comisión estima un ahorro para las empresas de unos 1.200 millones de euros anuales. Del 1 de enero de 2029 al 1 de enero de 2035, las sociedades de grupos multinacionales sujetos al Pilar Dos quedarán exentas de declarar mecanismos transfronterizos de planificación fiscal (unas 4.000 sociedades y unos 400 millones anuales), y desaparece la obligación ligada a las señas distintivas de la categoría A. Desde el 1 de enero de 2030, una única notificación cubrirá el informe país por país y la información del Pilar Dos, y sube el umbral de declaración de ventas de bienes a través de plataformas digitales. El dictamen del Parlamento Europeo se espera en el primer semestre de 2027; después, el Consejo podrá adoptar formalmente la Directiva.",
+   "who": "Grupos multinacionales de retail, moda y belleza de la UE sujetos al Pilar Dos, sus departamentos fiscales y los marketplaces que operan o en los que venden.",
+   "chg": "El análisis de mecanismos transfronterizos (DAC6), las notificaciones del informe país por país entidad a entidad y parte de la información de plataformas deberían reducirse, pero solo desde 2029–2030: hasta entonces se mantienen todas las obligaciones actuales, incluidas DAC6 y las primeras declaraciones del Pilar Dos. Se pueden revisar el calendario de cumplimiento, los honorarios de asesores y el presupuesto de herramientas fiscales a partir de 2028.",
+   "act": [
+    "Mantener sin cambios las declaraciones de DAC6, informe país por país y DAC7 hasta que se apliquen las nuevas fechas",
+    "Identificar qué sociedades del grupo se beneficiarían de la exención del Pilar Dos y de la notificación única",
+    "Seguir el dictamen del Parlamento y la adopción formal en 2027 antes de modificar procesos"
+   ],
+   "s": [
+    "European Commission · Commission welcomes Council agreement on the recast of the Directive on Administrative Cooperation (DAC)",
+    "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en"
+   ]
+  },
+  {
+   "id": "w50-douglas-fy",
+   "cat": "retail",
+   "t": "Douglas vende 4.600 M€ (+0,6%), pero su EBITDA ajustado cae un 9,6%; ahora guía por EBIT",
+   "what": "El 9 de diciembre de 2026, Douglas, primer distribuidor europeo de belleza premium, presentó sus resultados del ejercicio 2025/26 (octubre de 2025 a septiembre de 2026). Las ventas del grupo crecieron un 0,6%, hasta 4.600 M€ (−1,5% en términos comparables): las tiendas cayeron un 0,2%, hasta 3.070 M€ (−3,7% comparable), y el comercio electrónico creció un 2,4%, hasta 1.540 M€, el 33,3% de las ventas. El EBITDA ajustado bajó un 9,6%, hasta 694,8 M€, con un margen del 15,1% (16,8% el año anterior); el EBIT ajustado cayó un 24,8%, hasta 302,8 M€, y el beneficio neto ajustado un 39,6%, hasta 122,6 M€, mientras que el resultado neto contable fue de −15,4 M€. El flujo de caja libre aumentó un 3,0%, hasta 474,6 M€, gracias al circulante, y el apalancamiento neto se situó en 3,1x (2,3x sin NIIF 16). Para 2026/27, Douglas prevé un crecimiento de ventas de entre el 0% y el 3%, un margen EBIT ajustado del 3,5% al 6,0% (su nueva métrica de previsión) y un apalancamiento neto de 3,0x a 3,5x. El nuevo consejero delegado, Jean-Marc Bellaiche, en el cargo desde el 1 de noviembre de 2026, presentará una actualización estratégica en el segundo trimestre de 2027.",
+   "who": "CFO y controllers de grupos de belleza y retail especializado, y marcas que venden a través de Douglas, que comparan márgenes, mix de canales y apalancamiento.",
+   "chg": "Douglas refleja la presión en márgenes de unas ventas planas y la competencia en precios en la belleza premium: la cifra de negocios se mantiene, pero el EBITDA ajustado cae casi un 10%. Que a partir de ahora guíe por margen EBIT ajustado, que recoge la amortización de la red de tiendas, recuerda que el EBITDA favorece a los modelos con muchas tiendas; la buena gestión del circulante sostuvo la generación de caja pese al menor beneficio.",
+   "act": [
+    "Comparar ventas comparables, peso del canal online y márgenes EBITDA y EBIT ajustados con los de Douglas",
+    "Revisar si los KPI y covenants propios se basan en el EBITDA antes o después de la NIIF 16",
+    "Revisar condiciones comerciales y riesgo de crédito si Douglas es un cliente relevante"
+   ],
+   "s": [
+    "DOUGLAS Group (EQS) · DOUGLAS Group closes FY 2025/26 in line with guidance – E-Commerce is gaining momentum",
+    "https://www.tradingview.com/news/eqs:1e4aed5b7094b:0-douglas-group-closes-fy-2025-26-in-line-with-guidance-e-commerce-is-gaining-momentum/"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "w50-ias37-final",
+   "url": "https://www.ifrs.org/news-and-events/news/2026/12/iasb-decision-from-the-december-2026-meeting/",
+   "fact": "IFRS Foundation news of 9 December 2026: IASB decided to finalise targeted amendments to IAS 37 (recognition, costs in measurement, discount rate) following the November 2024 ED, with added application requirements for levies; effective for annual periods beginning on or after 1 January 2029, early application permitted; balloting starts, issue expected in Q2 2027.",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "w50-dac-recast",
+   "url": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
+   "fact": "Commission news of 11 December 2026: ECOFIN general approach on DAC recast on 11 December 2026; proposed 24 June 2026; consolidates eight amendments; ~€1.2bn annual savings; Pillar Two groups exempt from cross-border arrangement reporting 1 January 2029–1 January 2035 (~4,000 companies, ~€400m/year) and end of hallmark A reporting; single CbCR/Pillar Two notification and higher platform threshold for goods from 1 January 2030; EP opinion expected H1 2027 before formal adoption.",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "w50-douglas-fy",
+   "url": "https://www.tradingview.com/news/eqs:1e4aed5b7094b:0-douglas-group-closes-fy-2025-26-in-line-with-guidance-e-commerce-is-gaining-momentum/",
+   "fact": "Douglas AG EQS release of 9 December 2026, 17:01 CET: FY 2025/26 sales €4,604.6m (+0.6%, −1.5% LFL); stores €3,069.0m (−0.2%, −3.7% LFL); e-com €1,535.6m (+2.4%), 33.3% of sales; adj. EBITDA €694.8m (−9.6%), margin 15.1% (16.8%); adj. EBIT €302.8m (−24.8%); adj. net income €122.6m (−39.6%); reported net income −€15.4m; FCF €474.6m (+3.0%); net leverage 3.1x (2.3x pre-IFRS 16); FY 2026/27 guidance sales 0–3%, adj. EBIT margin 3.5–6.0%, leverage 3.0–3.5x; CEO Bellaiche since 1 Nov 2026, strategy update Q2 2027.",
+   "checked": "2026-12-14"
+  }
+ ]
+}
